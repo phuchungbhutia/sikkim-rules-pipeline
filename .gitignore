@@ -17,6 +17,7 @@ resources/
 .hugo_build.lock
 hugo/content/
 hugo/static/llms.txt
+hugo/static/original/
 hugo/data/categories.yaml
 
 # Secrets / local env

@@ -26,7 +26,17 @@ LINK_RE = re.compile(r"\]\((?!https?://|mailto:|#|/)([^)\s]+?)\.md(#[^)\s]*)?\)"
 
 def stage_text(text: str, stem: str) -> str:
     text = LINK_RE.sub(lambda m: f"]({m.group(1)}/{m.group(2) or ''})", text)
-    if not text.lstrip().startswith("---"):
+    if text.lstrip().startswith("---"):
+        # Hugo feeds a taxonomy from the PLURAL front matter key only; the
+        # archive contract uses `category:` (singular), so mirror it here.
+        parts = text.split("---", 2)
+        if len(parts) >= 3:
+            fm, body = parts[1], parts[2]
+            m = re.search(r'(?m)^category:\s*"?([^"\n]+?)"?\s*$', fm)
+            if m and "categories:" not in fm:
+                fm = fm.rstrip("\n") + f'\ncategories: ["{m.group(1).strip()}"]\n'
+            text = "---" + fm + "---" + body
+    else:
         m = re.search(r"(?m)^#\s+(.+)$", text)
         title = m.group(1).strip() if m else stem.replace("-", " ").replace("_", " ").title()
         title = title.replace('"', "'")
@@ -79,6 +89,10 @@ def main() -> None:
         dst = OUT / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_text(stage_text(src.read_text(encoding="utf-8", errors="ignore"), src.stem), encoding="utf-8")
+        # keep the original Markdown downloadable at /original/<same path>
+        original = STATIC_OUT / "original" / rel
+        original.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, original)
         count += 1
     sections = write_section_indexes(labels)
     llms = SRC / "llms.txt"

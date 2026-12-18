@@ -276,11 +276,12 @@
       "link_text": "Zilla Financial Rules.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "duplicate",
       "drive_id": "1NldTMuP3Ea-t0aD9fZFMEprFM5oookeD",
       "drive_folder": "Local Bodies",
       "drive_slug": "zilla financial rules",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "duplicate_of": "https://docs.google.com/document/d/1KwFBpHf_dZBB7hw0Lk9SNz8jSpiTma5wF_0H-Ilg3ao/edit"
     },
     "https://drive.google.com/file/d/1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy/view": {
       "source_id": "google_drive",
@@ -539,11 +540,12 @@
       "previous_urls": [
         "https://drive.google.com/file/d/0B-yqvfHwEiD7VWVqUmJZSDN1ZG8/view"
       ],
-      "status": "needs_review",
+      "status": "duplicate",
       "drive_id": "1XZfAyzkNkDrOv7cFzpA9fCmAFKhv2Yky",
       "drive_folder": "Old Documents",
       "drive_slug": "sikkim services pension rules 1990",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "duplicate_of": "https://drive.google.com/file/d/0B-yqvfHwEiD7RXpkakhjWk1hTlE/view"
     },
     "https://drive.google.com/file/d/14AouxVWgasFlEYrC9LM9PUOIqoyLf6Tj/view": {
       "source_id": "google_drive",
@@ -588,12 +590,13 @@
       "link_text": "sg_gpf.htm",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "0B-yqvfHwEiD7Z3RUUUJzWnJTcGs",
       "drive_folder": "Old Documents/htm",
       "drive_slug": "sg gpf",
       "extracted_path": "raw_downloads\\extracted\\google_drive__sg_gpf.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/pension-benefits/gpf-sikkim-1984-general-provident-fund-sikkim-services-rules-1984.md"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7OWJRelNlZUdVaGs/view": {
       "source_id": "google_drive",
@@ -1005,12 +1008,13 @@
       "link_text": "Sikkim Government Employees Rules,1993 gis.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "0B-yqvfHwEiD7alZQazBYbWJtcms",
       "drive_folder": "Old Documents/pdf",
       "drive_slug": "sikkim government employees rules 1993 gis",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Sikkim Government Employees Rules,1993 gis.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/pension-benefits/gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7bmdPUmkwS08zaWs/view": {
       "source_id": "google_drive",
@@ -2556,6 +2560,38 @@
       "url": "https://drive.google.com/file/d/19FzVIWLXZtrK5ZbJdLDki0_Tv_22wwFy/view",
       "file": "Gaz.No.412.pdf",
       "note": "Formatted to Markdown: sfr-amend-2026-sikkim-financial-amendment-rules-2026.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1NldTMuP3Ea-t0aD9fZFMEprFM5oookeD/view",
+      "file": "Zilla Financial Rules.pdf",
+      "note": "Content duplicate of https://docs.google.com/document/d/1KwFBpHf_dZBB7hw0Lk9SNz8jSpiTma5wF_0H-Ilg3ao/edit"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1XZfAyzkNkDrOv7cFzpA9fCmAFKhv2Yky/view",
+      "file": "Sikkim Services (Pension) Rules, 1990.pdf",
+      "note": "Content duplicate of https://drive.google.com/file/d/0B-yqvfHwEiD7RXpkakhjWk1hTlE/view"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7Z3RUUUJzWnJTcGs/view",
+      "file": "sg_gpf.htm",
+      "note": "Formatted to Markdown: gpf-sikkim-1984-general-provident-fund-sikkim-services-rules-1984.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7alZQazBYbWJtcms/view",
+      "file": "Sikkim Government Employees Rules,1993 gis.pdf",
+      "note": "Formatted to Markdown: gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md"
     }
   ]
 }

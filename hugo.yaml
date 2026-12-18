@@ -12,6 +12,10 @@ enableRobotsTXT: true
 enableGitInfo: true
 pluralizeListTitles: false
 
+taxonomies:
+  category: categories
+  tag: tags
+
 markup:
   goldmark:
     renderer:
