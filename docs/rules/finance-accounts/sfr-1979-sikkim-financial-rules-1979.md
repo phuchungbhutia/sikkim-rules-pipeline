@@ -7127,141 +7127,20 @@ Date:
 
 ### SCHEDULE - I
 
-(See Para 1 in Appendix 3A)
-(Rs. In lakhs)
-Sl.
-No.
-Class of Vehicle
-Life in
-lakh
-Kms.
-life in
-years
-Year
-wise
-Cummu-
-lative
-Ceiling
-on
-cost of
-Repairs
-Up to
-1st Yrs.
-Upto
-2nd
-Yrs.
-Upto
-3rd
-Yrs.
-Upto
-4th
-Yrs.
-Upto
-5th
-Yrs.
-Upto
-6th
-Yrs.
-Upto
-7th
-Yrs.
-Upto
-8th
-Yrs.
-Upto
-9th
-Yrs.
-Upto
-10th
-Yrs.
-NON-FUNCTIONAL
-A
-Car/Gypsy/Maruti
-Van
-1\.5
-10(ten)
-0\.1
-0\.16
-0\.4
-0\.52
-1\.2
-1\.35
-1\.63
-2\.07
-2\.34
-2\.54
-B
-Bolero/Jeep/Light
-Petrol/Diesel
-Vehicles
-1\.5
-10(ten)
-0\.2
-0\.32
-0\.8
-1\.04
-2\.4
-2\.7
-3\.26
-4\.14
-4\.68
-5\.08
-FUNCTIONAL
-A
-Jeep/Tata-Mobile
-/Pick-up Van/
-Matador/Diesel
-Vehicles
-1\.5
-10(ten)
-0\.12
-0\.32
-0\.8
-2\.06
-2\.3
-2\.78
-3\.04
-3\.58
-3\.96
-B
-Truck/Bus/Heavy
- Vehicles
-10(ten)
-0\.28
-0\.85
-1\.41
-1\.98
-2\.78
-4\.35
-4\.94
-5\.5
-6\.06
-7\.5
-C
-Motor Cycle
-0\.8
-0\.04
-0\.06
-0\.1
-0\.13
-0\.18
-0\.21
-0\.25
-0\.29
-D
-Tractor/Heavy
- Diesel Vehicle
-Hrs.
-0\.08
-0\.28
-0\.46
-0\.69
-0\.91
-1\.46
-1\.65
-1\.88
-2\.06
-2\.25
+*(See Para 1 in Appendix 3A)*
+
+*(Rs. In lakhs)*
+
+| Sl. No. | Class of Vehicle | Life in lakh Kms. | life in years | Up to 1st Yrs. | Up to 2nd Yrs. | Up to 3rd Yrs. | Up to 4th Yrs. | Up to 5th Yrs. | Up to 6th Yrs. | Up to 7th Yrs. | Up to 8th Yrs. | Up to 9th Yrs. | Up to 10th Yrs. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | **NON-FUNCTIONAL** |  |  |  |  |  |  |  |  |  |  |  |  |
+| A | Car/Gypsy/Maruti Van | 1.5 | 10(ten) | 0.1 | 0.16 | 0.4 | 0.52 | 1.2 | 1.35 | 1.63 | 2.07 | 2.34 | 2.54 |
+| B | Bolero/Jeep/Light Petrol/Diesel Vehicles | 1.5 | 10(ten) | 0.2 | 0.32 | 0.8 | 1.04 | 2.4 | 2.7 | 3.26 | 4.14 | 4.68 | 5.08 |
+|  | **FUNCTIONAL** |  |  |  |  |  |  |  |  |  |  |  |  |
+| A | Jeep/Tata-Mobile/Pick-up Van/Matador/Diesel Vehicles | 1.5 | 10(ten) | 0.12 | 0.32 | 0.8 | 2.06 | 2.3 | 2.78 | 3.04 | 3.58 | 3.96 |  |
+| B | Truck/Bus/Heavy Vehicles |  | 10(ten) | 0.28 | 0.85 | 1.41 | 1.98 | 2.78 | 4.35 | 4.94 | 5.5 | 6.06 | 7.5 |
+| C | Motor Cycle | 0.8 |  | 0.04 | 0.06 | 0.1 | 0.13 | 0.18 | 0.21 | 0.25 | 0.29 |  |  |
+| D | Tractor/Heavy Diesel Vehicle | Hrs. |  | 0.08 | 0.28 | 0.46 | 0.69 | 0.91 | 1.46 | 1.65 | 1.88 | 2.06 | 2.25 |
 
 GOVERNMENT OF SIKKIM
 FINANCE DEPARTMENT
@@ -7665,28 +7544,16 @@ indicated in Column 3, every five years.
 ### FORM – I
 
 (See Rule 133(2)(i)
-REGISTER OF FIXED ASSETS
+
+**REGISTER OF FIXED ASSETS**
+
 Name and description of the Fixed Assets _____________________________
-Particulars of supplier
-Sl.
-No
-.
-Date
-Particulars
-of Asset
-Name &
-Address
-Bill No.
-& date
-Cost of
-the
-Asset
-Location
-of the
-Asset
-Remarks
-NOTE: The items of similar nature but having significant distinctive features (e.g. study table, office table,
-computer table, etc.) should be accounted for separately in stock.
+
+| Sl. No. | Date | Particulars of Asset | Particulars of supplier: Name & Address | Bill No. & date | Cost of the Asset | Location of the Asset | Remarks |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |
+
+> **NOTE:** The items of similar nature but having significant distinctive features (e.g. study table, office table, computer table, etc.) should be accounted for separately in stock.
 
 
 ### FORM – V

@@ -5139,7 +5139,11 @@ Sl No Policy No. Name of Policy Holder Designation Monthly Premium rate April Ma
 
 Name and description of the Fixed Assets..........................................
 
-Date Particulars of Asset Particulars of supplier Cost of the Asset Location of the Asset Remarks Name and address Bill No. and date NOTE : The items of similar nature but having significant distinctive features (e.g. study table, office table, computer table, etc.) should be accounted for separately in stock.
+| Date | Particulars of Asset | Particulars of supplier: Name and address | Bill No. and date | Cost of the Asset | Location of the Asset | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |
+
+> **NOTE :** The items of similar nature but having significant distinctive features (e.g. study table, office table, computer table, etc.) should be accounted for separately in stock.
 
 ## FORM GFR 23
 
