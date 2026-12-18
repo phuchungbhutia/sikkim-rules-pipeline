@@ -261,9 +261,11 @@ FINANCE DEPARTMENT
 ### Rule 2: Definitions {#rule-2}
 
 In these rules, unless the context otherwise  requires-
+
 (i)  Accountant  General  means  the  head  of  the  office of audit and accounts
 subordinate to the Comptroller and Auditor General of India who keeps the accounts
 of  the  State  and  exercises  audit  functions  in relations to those accounts;
+
 (ii)  Administrative  approval  means  the  formal  acceptance   by   the
 administrative  department  concerned of the proposals for incurring any expenditure
 in the Public Works or Irrigation or Power Department  on  a work   initiated  by   or
@@ -271,15 +273,20 @@ connected  with  the  requirement  of  such administrative department.  It is, i
 an order to the Public Works or irrigation or  Power Department to execute certain
 specified works at a stated sum to meet the administrative needs of the department
 requiring the work.
+
 (iii) Advance payment :means(a) a payment made on a running account to a
 contractor for work done by him but not measured.(b) Payment of other advance by
 the department as specified in the subordinate rules.
+
 (iv) Appropriation means the assignments, to meet specified expenditure, of funds
 included in a primary unit of appropriation;
+
 (v) Bank means the State Bank of Sikkim or any other branch of the State Bank of
 Sikkim;
+
 (vi)  Director, Treasury, Pay & Accounts Office means the Director, Treasury, Pay
 & Accounts Office of the Government of Sikkim;
+
 (vii) Competent Authority  means the Government or any other authority to whom
 the relevant powers may be delegated by the Government;
 (vii)(a) Accounts Officer: Accounts Officer means the Accounts Officer/ Assistant
@@ -287,17 +294,21 @@ Director/Senior Accounts Officer / Deputy Director/Deputy Chief Pay & Accounts
 Officer/Joint Director/Chief Accounts Officer/Additional  Director/Director posted
 for performing Accounts and Finance  functions  from  the  Finance  and  Accounts
 Service  in   the Department.
+
 (viii) Comptroller and Auditor General means the Comptroller and Auditor
 General of India;
 
 (ix) Consolidated  Fund means the Consolidated Fund of the State referred to in
 Article 266(I) of the Constitution;
+
 (x) Constitution means the Constitution of India.
               Note:- Certain Articles of the Constitution which  are  referred  to  in
               these rules or otherwise relevant, are given in Appendix II.
+
 (xi) Contingency Fund means the Contingency Fund of the State established under
 the Sikkim Contingency Fund Act, 1975 in terms of Article 267 (2) of the
 Constitution;
+
 (xii)  Controlling  Officer  means  a  head  of  department   or   other departmental
 officer  who  is  entrusted  with  the  responsibility  of controlling the  incurring  of
 expenditure  and/or  the  collection  of revenue;
@@ -334,19 +345,27 @@ head  constitutes  a  primary  unit  of appropriation.  The primary unit may inc
 provision  for  both  voted and  charged  expenditure  and  in that case the amount of
 each is shown separately, some of the primary units  of  appropriation  are
 mentioned below:-
+
 (i)
 Salaries
+
 (ii)
 Wages
+
 (iii)
 Travel expenses
+
 (iv)
 Office  expenses
+
 (v)
 Rents,  Rates  and  Taxes
+
 (vi)
 Scholarships  and  stipends
+
 (vii)  Motor Vehicles
+
 (viii) Maintenance;
 (xxv) Public Account means Public Account of the State  referred  to  in Article
 266(2) of the Constitution;
@@ -444,17 +463,21 @@ propriety.  Every officer should also enforce financial order and  strict econom
 every step and see that all relevant financial rules and  regulations  are  observed  by
 his  own office and  by subordinate  disbursing officers.  Among the principles on
 which emphasis is generally laid are the following :-
+
 (i)
 Every officer is expected to exercise the same vigilance in respect of
 expenditure incurred  from  public  money  as  a  person  of  ordinary
 prudence would exercise in respect of expenditure of his own money.
+
 (ii)
 The expenditure should not be prima facie more than the  occasion
 demands.
+
 (iii)
 No authority should exercise its powers of sanctioning expenditure
 to  pass  an  order  which  will  be  directly  or  indirectly  to its own
 advantage.
+
 (iv)
 Expenditure from public money should not be incurred for  the
 benefit of  a particular person or a section of the people, unless
@@ -462,10 +485,12 @@ benefit of  a particular person or a section of the people, unless
 or
 (2) the expenditure is in pursuance of a recognised policy or
 custom.
+
 (v)
 The  amount  of allowances granted to meet expenditure of a
 particular  type should be so regulated that the allowances are not on
 the whole a  source of profit to the recipients.
+
 (vi)
 The responsibility  and  accountability  of   every   authority
 delegated  with  financial  powers  to procure any items or service on
@@ -812,41 +837,49 @@ All corrections and alterations in the total of a bill whether made in
 words or figure, should be attested by the full signature with date of
 the drawing officer as many times as such corrections and alterations
 are made.
+
 (iv)
 Erasures and overwriting in any bill should be  avoided; if any
 correction be necessary,  the  incorrect  entry  should  be  cancelled
 neatly and  the  correct entry inserted.  Each such correction, or any
 interpolation deemed necessary should be authenticated by the
 drawing officer setting his full signature with date against each.
+
 (v)
  The full accounts classification should be recorded on each bill by the
 drawing officer, the classification in the budget being taken as a guide.
 The classification should also show whether the expenditure is voted
 or charged (non-voted).
+
 (vi)
 Charges against two or more major heads should not be included in
 one   bill  as  the  items  require different action in the Pay and
 Accounts   Office, such as entry in different registers.
+
 (vii)
 In   case   of   pay   bills,  the  various  sections  comprising  the
 establishment (such as UDC, LDC, Junior Accountant, Accountant
 etc.) should  be shown  separately  the  description  of  each  section
 as well as the sanctioned numbers of posts included therein being
 prominently written in red ink at the top.
+
 (viii) The entries in all the money columns of the bill should be totaled
 separately under each section and the totals written in red ink.  The
 totals should be checked by the drawing officer  himself  or  by  some
 responsible person other than the clerk preparing the bill.
+
 (ix)
 When  bills  are  presented  on  account of charges incurred under any
 special orders, the orders sanctioning the charges should  be  quoted.
 Copies of sanctions accompanying a bill should be duly certified by a
 gazetted officer or by a responsible subordinate specially  authorised
 in this behalf by the head of the office.
+
 (x)
 The space left blank either in the money column or in the columns  for
 particulars  of  the  bills  should  invariably  be covered by oblique
 lines.
+
 (xi)
 A note to the effect that the amount of the bill is below a specified
 amount expressed in whole rupees which is slightly in  excess  of  the
@@ -1110,31 +1143,37 @@ proper authority.
 Save  as  otherwise  expressly  provided  in  these  rules  or  in any  authorised
 departmental regulations, the following rules shall  be  observed  by all the
 Government  officers  who  are required to receive and handle  cash:-
+
 (i)
 Every  officer receiving money on behalf of Government should
 maintain  a cash book in the prescribed form (Appendix 2).  The cash
 book should  be treated as one of  the  most  important  accounts
 records  of  the  department.
+
 (ii)
 All  monetary  transactions  should be entered in the cash book on the
 date on which they  actually  occur  and  strictly  in  the  order  of
 occurance  and  attested by the head of the department/office in token
 of check.
+
 (iii)
 The cash book should be closed regularly and completely checked.
 The  head  of the department/office should verify the totaling of the
 cash  book or have this done by some responsible subordinate other
 than  the  writer of the cash book and initial it as correct.
+
 (iv)
 At  the  end  of  each  month the head of the department/office should
 verify the cash balance in the cash book and record a signed and dated
 certificate to that effect.
+
 (v)
 When Government moneys in the custody of a Government officer are
 paid into the Bank, the head of the department / office making such
 payment should compare the Bank's receipt on the chalan or his pass
 book with the entry in the cash book before attesting it and satisfy
 himself that the amounts have been actually credited into the Bank.
+
 (vi)
 An erasure or overwriting of  an  entry  made  in  the  cash  book  is
 strictly prohibited.    If  a  mistake  is  discovered,  it  should be
@@ -1272,10 +1311,13 @@ showing the following information:-
 
 (i)
 Budget provision  on  account of the expenditure so far proposed.
+
 (ii)
 Expenditure so far  incurred
+
 (iii)
 Expenditure involved in the present proposal.
+
 (iv)
 Balance of funds provided for in the budget.
 
@@ -1288,12 +1330,15 @@ submit its observations and recommendations to Government for approval.
 
 The following general conditions shall be observed in the exercise  of  powers
 to sanction expenditure:-
+
 (i)
 It  is  primary condition of the exercise of all financial powers that
 public revenue should be spent only on legitimate public expenditure.
+
 (ii)
 A subordinate authority may sanction expenditure or advances of
 public  money in those cases only in which it is authorised to do so.
+
 (iii)
 No authority to which powers  are  delegated  shall  sanction  without
 previous  consent  of  the  Finance  Department  any expenditure
@@ -1340,16 +1385,19 @@ relating  to  expenditure,  revision  of  scales,  creation or abolition of appo
 etc.  against which audit is to be  conducted  are  communicated  to  the  Accountant
 General  and the Director, Treasury, Pay and Accounts Office in accordance with the
 following procedure:
+
 (i)
 If the order is issued by an authority subordinate to be Government to
 whom the power to sanction  has  been  delegated,  by  that  authority
 direct.
+
 (ii)
 If  the  order  is  issued  by  an  administrative  department  of the
 Government and to which the assent of the Finance Department is
 given,  the orders will be conveyed by the Secretary to the Government
 in  the  administrative  department concerned, who will also send a
 copy to the  Finance Department.
+
 (iii)
 In other cases the order issued with the concurrence  of  the  Finance
 Department  will be communicated by the Secretary to the
@@ -1539,17 +1587,21 @@ included separately against each name.
  Note :   Irrespective of the  date  on  which  an  increment  falls  due  in  a
 particular month, provision for the entire month should be made in the  budget
 proposals.
+
 (iii)
 Where saving are expected owing to the absence of incumbents or
 other causes, a lump sum deduction should be made from the total for
 establishment costs under the appropriate minor head.
+
 (iv)
 Recurring personal, local, conveyance and house rent allowances
 should be shown separately and immediately after the salary of  the
 official to whom the allowances has been granted.
+
 (v)
 Estimates  of  allowances  of a fluctuating nature should be framed as
 prescribed in        sub-rule(3).
+
 (vi)
 The  estimates  for  contingent  charges  should  not,  without special
 reasons to be clearly stated either in the  remarks  column  or  in  a
@@ -2284,9 +2336,11 @@ the expenditure involved does not exceed Rs.20,000 at a time.
 (i)
 In case of purchases costing  less  than  Rs.10000  at  a  time,  after
 reasonable market enquiry.
+
 (ii)
 For  purchase  costing  Rs.10000  to  Rs.20,000 by direct invitation of
 rates from a reasonable number of reliable firms.
+
 (iii)
 For purchase costing over Rs.20,000 normally through the State
 Trading  Corporation of Sikkim.
@@ -2335,20 +2389,24 @@ such charges should be quoted separately.
 
 (ii)
 Wherever possible, rates should be F.O.R. destination.
+
 (iii)
 The quotations or tenders should specify whether the rates  are
 inclusive  or exclusive of sales tax and other levies.
 Note :   Ordinarily  goods  should  be booked by rail at goods rate and for the
 transport  by  road,  by  the  vehicles  of  the  Sikkim  Nationalised  Transport.   For
 any  other  mode  of  transport, special sanction of  Government will be necessary.
+
 (iv)
 From the nearest Railway station in India, goods  will  invariably  be
 carried  by  the  Sikkim  Nationalised Transport or under arrangements
 authorised by it.
+
 (v)
 Transit risks to the place from delivery from suppliers outside Sikkim
 should be covered by insurance where ever considered necessary.
 Such  insurance shall ordinarily be required to be taken by the supplier.
+
 (vi)
 For purchasing high value plant, machinery, etc. of complex and
 technical nature, bids may be obtained in two parts as under:-
@@ -2362,11 +2420,14 @@ cover duly superscribed to be opened by the Purchase Committee. Late
 bids received after the specified date and time fixed for receipt of the
 bids shall not be considered.
 Procurement from a single source may be done in the following cases:-
+
 (a) It is to be confirmed by the Department that the only a particular
 Firm is the Manufacturer/Dealer of the goods required.
+
 (b) In case of emergency, the required goods may be purchased from a
 particular source duly recording the reasons for such decision with
 the approval of Competent Authority.
+
 (c) For standardized of Machinery/Equipment and to ensure that the
 parts
 purchased
@@ -2448,11 +2509,15 @@ stock suspense in the first instance, instead of to the final head of account.
 of goods and materials in stock have to be maintained so that it is possible to check
 and confirm the actual balances with book balances at any point of time. The accounts
 shall be maintained in the form prescribed separately for:-
+
 (i) Fixed Assets such as plant, machinery, equipment, furniture, fixtures, etc. in
 Form I.
+
 (ii) Consumables such as office stationeries, chemicals, maintenance spare parts, etc.
 in Form II.
+
 (iii) Library books in Form III.
+
 (iv) Assets of historical/artistic value in Form IV.
 
 ### VI.     ISSUE OF STORES
@@ -2635,10 +2700,13 @@ in imperative and also to have transparency in the mode of  transaction must
 confirm with laid down rules and procedures.
 1\.2 It is, therefore, directed that the following directives be followed to avoid the
 above stated lapses:-
+
 (a) Minimum time for tender notice in national papers, on no account, be less than
 30 days form the date of issue of notice inviting tender.
+
 (b) Preference may be given to the manufacturers and agencies holding rate
 contract with D.G.S. & D.
+
 (c) In the notice inviting tender it may invariably be mentioned that tender/
 quotation will also be received by registered post and considered, if received
 on or before the appointed date and time. The authority inviting
@@ -2886,10 +2954,12 @@ Group  C  Government  servant............Rs.2,50,000
 Group  D  Government  servant............Rs.1,50,000
 Note :  No difference or additional loan will be granted to the  Government
 employees who have already drawn the Housing Building Advance prior to  1.4.98.
+
 (ii) The  cost  of  the  house  to be built / purchased (including the cost of
 residential plot as mentioned in the  Sale/Lease  Deed  of  the  land / house)  should
 not  exceed  200  times  of  the  basic  pay + NPA + stagnation increment of the
 official, subject to a minimum of Rs.5.50 lakhs and a maximum of Rs.18.00  lakhs.
+
 (iii) Not more than one advance shall be sanctioned under these rules to a
 Government Servant during his/her entire service.
 (iv)Applicant may be granted not exceeding an amount equal to 50 times the
@@ -2901,11 +2971,14 @@ Rule 154 for each Group of Government servant whichever is less.
 
 In  calculating  the amount of loan the following facts shall be taken into
 account :-
+
 (i)
 Gratuity of the applicant which can be adjusted towards repayment.
+
 (ii)
 The amount of monthly instalment which the applicant can
 conveniently  pay.
+
 (iii)
 The remaining period of service to be completed for retirement.
 
@@ -3319,15 +3392,19 @@ be necessary, towards the  repayment  of  such  outstanding balance;
              provided that when the motor  conveyance is sold only in order that another
 motor conveyance may  be  purchased,  the  authority competent to sanction may
 accord permission  subject to the following conditions :-
+
 (i)
 The entire sale proceeds of the old motor conveyance should be
 applied  towards the purchase of another motor conveyance.
+
 (ii)
 The amount of advance outstanding should not be  permitted  to
 exceed  the cost of the newly purchased motor conveyance.
+
 (iii)
 The  amount outstanding should continue to be repaid at the rate fixed
 previously.
+
 (iv)
 If the sale proceeds of the motor conveyance  are  not  sufficient  to
 purchase  another  motor conveyance the amount of second advance
@@ -3338,6 +3415,7 @@ the  advance  so  granted together with the balance out-standing in
 respect of the first  advance  does  not  exceed  the  price  of  the
 newly purchased motor  conveyance, or the ceiling laid down in rule
 193, whichever is less.
+
 (v)
 The newly purchased motor conveyance should be comprehensively
 insured and mortgaged to the Governor.
@@ -3415,16 +3493,22 @@ instalments.
 A head of department may sanction an advance to a
 Government servant under his administrative control on the eve of  any  one of the
 following festivals:-
+
 (i)
 Durga Puja
+
 (ii)
 Laxmi Puja
+
 (iii)
 Lossong
+
 (iv)
 Christmas and New Year
+
 (v)
 Id-Ul-Fiter
+
 (vi)
 Tibetan New Years Day
 Exception :-  In  case  of  Police  personnel  upto  the  rank  of  Deputy
@@ -3556,18 +3640,23 @@ Government servant appointed to officiate.
 
 Notwithstanding anything contained in rule 217 security  need  not  be  required
 to be furnished in cases of —
+
 (a)
 Government servants who are entrusted with the custody of stores
 which  are not  considerable;
+
 (b)
 Government servants who are  entrusted  with  the  custody  of  office
 furniture, stationery   and   other  articles  required  for  office
 management, if there are satisfactory safeguards against loss  through
 pilferage;
+
 (c)
 Librarians and Library staff;
+
 (d)
 Drivers  of Government Vehicles; and
+
 (e)
 Government servants entrusted  with handling service postage
 stamps.
@@ -3676,22 +3765,28 @@ the following four subsidiaries           security from  a Government servant bu
 of  the General Insurance                   not from a private party. When a
 Corporation of  India:-                       Government servant has furnished
                                                            security  the departmental  authority
+
 (a)  National Insurance Company      authorised to   accept the security shall
  Limited.                                            see that the  Government  servant pays
+
 (b) New India Assurance                   the premia necessary to keep   it alive on
  Company Limited.                            the dates and continues to do so until he
+
 (c) Oriental Fire and General            vacates his office . If  the  Government
  Insurance  Company Limited.          servant  fails  to submit the premium
+
 (d) United India Fire and                   receipts in time, he shall not be allowed to
  General Insurance Company            perform  the  duties of his post and dealt
  Limited                                             with in accordance with the terms of  his
                       appointment.
+
 (vi)  Any other form of security        These securities may be  accepted only in
  approved  by Government for          accordance with the rules and conditions
  acceptance in any particular             laid  down  in the in relevant departmental
  department  such  as mortgages       regulations  or  by  special orders of
  on  real  property and personal         Government.
  security.
+
 (vii)   Cheques/drafts  issued  by        Cheques / drafts  may  be accepted as
  big Urban Banks whose working       security  from private contractors/
  capital  exceeds Rs.5  cores               suppliers.    When   a   contractor /
@@ -5348,13 +5443,16 @@ Expenditure
                     (2)
         (3)
 (4)
+
 (i)   During the first year
                     ......
        .......
 .....
+
 (ii)  During the subsequent year                 .......                 ......
 ....
        (year wise)
+
 (iii) Total expenditure on the  scheme        ......                  ......
 ..…
 4\.      State, briefly  the  estimated  yield  on  the  project  and  the  economic
@@ -5808,8 +5906,11 @@ OF MOTOR CONVEYANCES
 3\.  District and Station.
 4\.  Whether the applicant is a permanent or temporary Government servant.
 5\.  Pay-
+
 (i)   Substantive pay.
+
 (ii)  Officiating pay or pay drawn in temporary post.
+
 (iii) Special/personal pay.
          6.  Anticipated price of motor car/scooter/motor cycle.
 7\.  Amount of advance required.
@@ -6453,13 +6554,16 @@ ACCOUNT
 brought to account by rounding off to the nearest rupee  (fraction of 50 paise and above
 to be rounded off to the next higher rupee and fraction of less than 50 paise be ignored:-
 (1) Personal claims of Government servants and pensioners:-
+
 (a) All entitlements due to an individual employee by way of  H.R.A./D.A./T.A.,
 etc and all Inner Column’s deductions including from salary  bills on account of
 P.L.I./License fee/ Taxes, etc. including book  transactions shall be rounded off in whole
 rupees.
+
 (b) In the case of Travelling Allowance bills the rounding  shall be done only at
 the last stage and not in respect of each item,  e.g.  Railway fare, Mileage and daily
 allowance, comprising the claim of an individual.
+
 (c) Interest on loans and advances to an employee which is computed as a
 percentage of base amount and its recovery is effected  in instalments shall be made in
 whole rupee.
@@ -6467,6 +6571,7 @@ Note 1.  In the case of emoluments fixed by law, amounts which are in  fraction 
 rupee shall be rounded off to the next higher rupee.
 Note 2.  Payment on account of pension/relief on pension / D.C.R.G/ commuted value of
 pension shall be rounded off to the next rupee.
+
 (d) All Government transactions, whether involving actual  receipts/payments of
 book adjustment, involving fractions of rupee  shall be in whole rupee.
 (2) All transactions of P.A.Os./Banks through cheques and  B.R./Chalan
@@ -6824,11 +6929,13 @@ obtained prior to condemning any Government vehicle
 (9)The condemned vehicle may be disposed off by the concerned Department duly
 ensuring the best offer to the advantage of the Government and in accordance with the
 following instructions:-
+
 (a) Subject to any special rules or orders applicable to any particular department, report
 of the condemned vehicle may be declared as such and ordered to be disposed of by the
 authority delegated in this behalf, such authority shall also specify the manner in which
 the vehicles are to be disposed off after inviting quotations/tenders through wide
 publicity.
+
 (b) Each order declaring the condemnation shall specify the full reasons for declaring it
 as such and proper records of all such shall be maintained for watching disposal thereof
 within
@@ -6839,18 +6946,22 @@ condemnation
 of
 the
 vehicle.
+
 (c) All such vehicles, which are declared fit for condemnation and ordered for disposal
 shall be disposed off after inviting quotations/tenders and based on the highest offer
 received.
+
 (d) Head of Office or any other Gazetted Officer should invariably be present on the date
 of
 opening
 of
 tenders/quotations.
+
 (e) The report of the vehicle for disposal should be prepared in Form I attached to this
 Annexure. This report should be signed by the Head of Office or any other Gazetted
 Officer so delegated, after satisfying all formalities and approval of the Competent
 Authority.
+
 (f) A sale account should be prepared in Form II attached to this Annexure. The sale
 account shall be signed by the officers who have supervised the opening of the
 quotations/tenders comparing the entries made in the sales account with the report of
@@ -6858,6 +6969,7 @@ condemnation
 of
 the
 vehicle.
+
 (g) Wide publicity for disposal of the condemned vehicle shall be given.
 10\.
 Procurement
@@ -6916,8 +7028,11 @@ Schedule I to this Appendix but noted in the appropriate column of History Sheet
 relevant record of the vehicle.
 14\. Guarantees for repairs undertaken for the following major jobs shall be given by
 the Authorized Workshops and the Supplier of Spare parts as indicated below:-
+
 (a) Engine - 2 years from the date of repair.
+
 (b) Gear Box - 1 year from the date of repair.
+
 (c) Minor Engine repair - 1 year from the date of repair.
 
 

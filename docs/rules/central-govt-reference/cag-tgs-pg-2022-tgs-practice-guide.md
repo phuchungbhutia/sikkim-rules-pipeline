@@ -2531,4 +2531,3 @@ Briefly describe what should be the focus of TGS in the coming years drawing upo
 - **Last Verified:** 2026-12-17 (OCR applied: `false`)
 - **Disclaimer:** Unofficial Markdown archive. The official printed Gazette or authoritative departmental copy remains final.
 
-

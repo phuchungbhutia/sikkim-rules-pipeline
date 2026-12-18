@@ -31,178 +31,178 @@ review_notes: "Parsed verbatim from the official Gazette publication of the Sikk
 
 ## CONTENTS
 
-| Sections | Page Nos. |
+| Sections | Particulars |
 | :--- | :--- |
 | **PART I** | **PRELIMINARY** |
-| **CHAPTER I** | |
-| 1. Short title, extent and commencement | |
-| 2. Definitions | |
+| **CHAPTER I** |  |
+| 1. | Short title, extent and commencement |
+| 2. | Definitions |
 | **PART II** | **CONSTITUTION AND GOVERNMENT** |
 | **Chapter II** | **Constitution of Municipal Areas and Classification of Municipalities** |
-| 3. Declaration of intention to constitute a municipal area | |
-| 4. Publication of Declaration | |
-| 5. Consideration of objection | |
-| 6. Constitution of Municipal area | |
-| 7. Classification of municipal areas | |
-| 8. Power of State Government to determine the number of wards in municipal areas | |
-| 9. Power to abolish or alter limits of municipal area | |
-| 10. Power to exempt municipal area from operation of any provision of the Act unsuited thereto | |
+| 3. | Declaration of intention to constitute a municipal area |
+| 4. | Publication of Declaration |
+| 5. | Consideration of objection |
+| 6. | Constitution of Municipal area |
+| 7. | Classification of municipal areas |
+| 8. | Power of State Government to determine the number of wards in municipal areas |
+| 9. | Power to abolish or alter limits of municipal area |
+| 10. | Power to exempt municipal area from operation of any provision of the Act unsuited thereto |
 | **Chapter III** | **Municipality and Municipal Councillors** |
-| 11. The Municipality | |
-| 12. Constitution of Municipality | |
-| 13. Composition of Municipality | |
-| 14. Election of Councillors | |
-| 15. Reservation of seats of Councillors and Chief Councillor | |
-| 16. Oath of allegiance to the Constitution of India and oath of secrecy | |
-| 17. Term of Office of Councillors | |
-| 18. Disqualification for being a Councillor, if employed in a Municipality | |
-| 19. Remuneration and allowances of Councillors | |
+| 11. | The Municipality |
+| 12. | Constitution of Municipality |
+| 13. | Composition of Municipality |
+| 14. | Election of Councillors |
+| 15. | Reservation of seats of Councillors and Chief Councillor |
+| 16. | Oath of allegiance to the Constitution of India and oath of secrecy |
+| 17. | Term of Office of Councillors |
+| 18. | Disqualification for being a Councillor, if employed in a Municipality |
+| 19. | Remuneration and allowances of Councillors |
 | **Chapter IV** | **Municipal Authorities and Executive Authority** |
-| 20. Municipal authorities and Executive Authority | |
-| 21. Executive and financial powers of Municipality to be exercised by executive Authority | |
-| 22. Execution of works, sanction of estimates, and contracts | |
-| 23. Election of Chief Councillor and term of his office | |
-| 24. Chief Councillor | |
-| 25. Deputy Chief Councillor | |
-| 26. Area Sabha | |
-| 27. Constitution of Subject Committee, Ad-hoc Committee, or joint Committee | |
-| 28. First meeting of Municipality | |
+| 20. | Municipal authorities and Executive Authority |
+| 21. | Executive and financial powers of Municipality to be exercised by executive Authority |
+| 22. | Execution of works, sanction of estimates, and contracts |
+| 23. | Election of Chief Councillor and term of his office |
+| 24. | Chief Councillor |
+| 25. | Deputy Chief Councillor |
+| 26. | Area Sabha |
+| 27. | Constitution of Subject Committee, Ad-hoc Committee, or joint Committee |
+| 28. | First meeting of Municipality |
 | **Chapter V** | **Organizational Structure of Municipality** |
-| 29. Statutory Officers of Municipality, Establishment of Municipality and schedule of posts | |
-| 30. Salaries and allowances to Officers and other employees | |
+| 29. | Statutory Officers of Municipality, Establishment of Municipality and schedule of posts |
+| 30. | Salaries and allowances to Officers and other employees |
 | **Chapter VI** | **Functional Domain of Municipalities** |
-| 31. Core Municipal services and other functions | |
-| 32. Functions assigned by Government | |
-| 33. Other Functions | |
+| 31. | Core Municipal services and other functions |
+| 32. | Functions assigned by Government |
+| 33. | Other Functions |
 | **Chapter VII** | **Conduct of Business** |
-| 34. Transaction of business etc. by Municipality | |
-| 35. Councillor having pecuniary interest in any contract etc. with Municipality and disclosure of such interest | |
+| 34. | Transaction of business etc. by Municipality |
+| 35. | Councillor having pecuniary interest in any contract etc. with Municipality and disclosure of such interest |
 | **Chapter VIII** | **Power of State Government to give Direction to, and to Control and Dissolve, Municipality** |
-| 36. Power of State Government to give direction and to control | |
-| 37. Power of State Government to dissolve Municipality | |
-| 38. Effect of dissolution | |
+| 36. | Power of State Government to give direction and to control |
+| 37. | Power of State Government to dissolve Municipality |
+| 38. | Effect of dissolution |
 | **PART III** | **FINANCIAL MANAGEMENT OF MUNICIPALITIES** |
 | **Chapter IX** | **Municipal Fund** |
-| 39. Municipal Fund | |
-| 40. Grants and other financial assistance from State Government | |
-| 41. Revenue account and capital account to be maintained separately | |
-| 42. Application of Municipal Fund | |
-| 43. Payments not to be made out of Municipal Fund unless covered by budget grant | |
-| 44. Procedure when money, not covered by budget grant is paid | |
-| 45. Temporary payment from Municipal Fund for works urgently required in the public interest | |
-| 46. Power to incur expenditure beyond the limits of Municipality | |
-| 47. Exclusive use of Municipal Fund for particular purpose | |
-| 48. Operation of accounts | |
-| 49. Investment of surplus moneys | |
+| 39. | Municipal Fund |
+| 40. | Grants and other financial assistance from State Government |
+| 41. | Revenue account and capital account to be maintained separately |
+| 42. | Application of Municipal Fund |
+| 43. | Payments not to be made out of Municipal Fund unless covered by budget grant |
+| 44. | Procedure when money, not covered by budget grant is paid |
+| 45. | Temporary payment from Municipal Fund for works urgently required in the public interest |
+| 46. | Power to incur expenditure beyond the limits of Municipality |
+| 47. | Exclusive use of Municipal Fund for particular purpose |
+| 48. | Operation of accounts |
+| 49. | Investment of surplus moneys |
 | **Chapter X** | **Budget Estimates** |
-| 50. Budget estimate to be prepared separately for Revenue Account and Capital Account | |
-| 51. Preparation of budget estimate for Revenue Account of Municipality | |
-| 52. Report on services provided at subsidized rate | |
-| 53. Sanction of budget estimate of Municipality | |
-| 54. Power to alter budget grant | |
+| 50. | Budget estimate to be prepared separately for Revenue Account and Capital Account |
+| 51. | Preparation of budget estimate for Revenue Account of Municipality |
+| 52. | Report on services provided at subsidized rate |
+| 53. | Sanction of budget estimate of Municipality |
+| 54. | Power to alter budget grant |
 | **Chapter XI** | **Accounts and Audit** |
-| 55. Maintenance of accounts | |
-| 56. Preparation of Municipal Accounting Manual | |
-| 57. Financial statement | |
-| 58. Balance sheet | |
-| 59. Submission of financial statement and balance sheet to Auditor | |
-| 60. Power of Auditor | |
-| 61. Audit report | |
-| 62. Placing of audited accounts before Municipality | |
-| 63. Submission of audited accounts | |
-| 64. Power of State Government to enforce order upon audit report | |
-| 65. Special audit | |
-| 66. Internal audit | |
-| 67. Municipal Accounts Committee | |
+| 55. | Maintenance of accounts |
+| 56. | Preparation of Municipal Accounting Manual |
+| 57. | Financial statement |
+| 58. | Balance sheet |
+| 59. | Submission of financial statement and balance sheet to Auditor |
+| 60. | Power of Auditor |
+| 61. | Audit report |
+| 62. | Placing of audited accounts before Municipality |
+| 63. | Submission of audited accounts |
+| 64. | Power of State Government to enforce order upon audit report |
+| 65. | Special audit |
+| 66. | Internal audit |
+| 67. | Municipal Accounts Committee |
 | **Chapter XII** | **Borrowings** |
-| 68. Power of Municipality to raise loan | |
-| 69. Power of Municipality to open credit account with bank | |
-| 70. Power of Municipality to raise short-term loan | |
-| 71. Power of Municipality to reserve for investment a portion of debentures issued for raising loan. | |
-| 72. Manner of repayment of loans | |
-| 73. Form and effect of debentures | |
-| 74. Annual statement | |
-| 75. Issue of Municipal Bonds for development of urban infrastructure | |
-| 76. Credit rating of Municipal Bonds | |
-| 77. Pledging of municipal assets as security for Municipal Bonds | |
-| 78. Debt Service Reserve Fund | |
-| 79. Limit to encumbrances through future debt | |
-| 80. Use of proceeds from Municipal Bonds | |
+| 68. | Power of Municipality to raise loan |
+| 69. | Power of Municipality to open credit account with bank |
+| 70. | Power of Municipality to raise short-term loan |
+| 71. | Power of Municipality to reserve for investment a portion of debentures issued for raising loan. |
+| 72. | Manner of repayment of loans |
+| 73. | Form and effect of debentures |
+| 74. | Annual statement |
+| 75. | Issue of Municipal Bonds for development of urban infrastructure |
+| 76. | Credit rating of Municipal Bonds |
+| 77. | Pledging of municipal assets as security for Municipal Bonds |
+| 78. | Debt Service Reserve Fund |
+| 79. | Limit to encumbrances through future debt |
+| 80. | Use of proceeds from Municipal Bonds |
 | **Chapter XIII** | **Municipal Property** |
-| 81. Power to acquire and hold property | |
-| 82. Vesting of property | |
-| 83. Acquisition of property by Municipality by agreement, exchange, lease, grant, etc. | |
-| 84. Compulsory acquisition of land | |
-| 85. Special provision for acquisition of lands adjoining streets | |
-| 86. Disposal of property | |
-| 87. Inventory of properties of Municipality | |
+| 81. | Power to acquire and hold property |
+| 82. | Vesting of property |
+| 83. | Acquisition of property by Municipality by agreement, exchange, lease, grant, etc. |
+| 84. | Compulsory acquisition of land |
+| 85. | Special provision for acquisition of lands adjoining streets |
+| 86. | Disposal of property |
+| 87. | Inventory of properties of Municipality |
 | **PART IV** | **MUNICIPAL REVENUE** |
 | **Chapter XIV** | **Sources of Internal Revenues** |
-| 88. Implementation of report of Finance Commission | |
-| 89. Internal revenues of Municipality | |
-| 90. Power to levy taxes | |
-| 91. Power to levy user charges | |
-| 92. Power to levy fees and fines | |
-| 93. Levy of surcharge on tax or user charge or fee | |
-| 94. Power to levy development charge | |
-| 95. Realisation of tax, cess, fee, etc. under any other law | |
+| 88. | Implementation of report of Finance Commission |
+| 89. | Internal revenues of Municipality |
+| 90. | Power to levy taxes |
+| 91. | Power to levy user charges |
+| 92. | Power to levy fees and fines |
+| 93. | Levy of surcharge on tax or user charge or fee |
+| 94. | Power to levy development charge |
+| 95. | Realisation of tax, cess, fee, etc. under any other law |
 | **Chapter XV** | **Tax on Lands and Buildings and Related Taxes** |
 | **A.** | **Property tax on lands and buildings, surcharges and rebates** |
-| 96. Property tax on lands and buildings | |
-| 97. Property tax on Central Government properties | |
-| 98. Rate of property tax on any land, hut, or building in a slum | |
-| 99. Surcharge | |
-| 100. Additional surcharge | |
-| 101. Exemption of lands and buildings from property tax | |
-| 102. Exemption of diplomatic or consular mission of a foreign State from payment of any rate, tax, or fee | |
+| 96. | Property tax on lands and buildings |
+| 97. | Property tax on Central Government properties |
+| 98. | Rate of property tax on any land, hut, or building in a slum |
+| 99. | Surcharge |
+| 100. | Additional surcharge |
+| 101. | Exemption of lands and buildings from property tax |
+| 102. | Exemption of diplomatic or consular mission of a foreign State from payment of any rate, tax, or fee |
 | **B.** | **Classification of lands and buildings and determination of annual values** |
-| 103. Classification of lands and buildings and fixation of annual values | |
-| 104. Procedure for hearing objection to classification of lands and buildings | |
-| 105. Validity of unit area values and periodic revision thereof | |
-| 106. Locational characteristics | |
-| 107. Structural characteristics | |
-| 108. Annual value of land and building | |
-| 109. Deduction from annual value for repair etc. of building | |
-| 110. Determination of annual value of building where land is exempted from property tax | |
-| 111. Self-assessment | |
-| 112. Unit of assessment | |
+| 103. | Classification of lands and buildings and fixation of annual values |
+| 104. | Procedure for hearing objection to classification of lands and buildings |
+| 105. | Validity of unit area values and periodic revision thereof |
+| 106. | Locational characteristics |
+| 107. | Structural characteristics |
+| 108. | Annual value of land and building |
+| 109. | Deduction from annual value for repair etc. of building |
+| 110. | Determination of annual value of building where land is exempted from property tax |
+| 111. | Self-assessment |
+| 112. | Unit of assessment |
 | **C.** | **Municipal Valuation Committee and Municipal Assessment Tribunal** |
-| 113. Constitution of Municipal Valuation Committee | |
-| 114. Terms and conditions of service of Chairperson and other members | |
-| 115. Functions of Municipal Valuation Committee | |
-| 116. Constitution of Municipal Assessment Tribunal | |
+| 113. | Constitution of Municipal Valuation Committee |
+| 114. | Terms and conditions of service of Chairperson and other members |
+| 115. | Functions of Municipal Valuation Committee |
+| 116. | Constitution of Municipal Assessment Tribunal |
 | **D.** | **Assessment** |
-| 117. Submission of returns | |
-| 118. Periodic assessment | |
-| 119. Period of validity of assessment | |
-| 120. Revision of assessment | |
-| 121. Public notice and inspection of assessment list | |
-| 122. Objection | |
-| 123. Appointment of officer to hear objection | |
-| 124. Hearing of objections | |
-| 125. Appeal | |
-| 126. Final valuation | |
-| 127. Municipal Assessment Book | |
+| 117. | Submission of returns |
+| 118. | Periodic assessment |
+| 119. | Period of validity of assessment |
+| 120. | Revision of assessment |
+| 121. | Public notice and inspection of assessment list |
+| 122. | Objection |
+| 123. | Appointment of officer to hear objection |
+| 124. | Hearing of objections |
+| 125. | Appeal |
+| 126. | Final valuation |
+| 127. | Municipal Assessment Book |
 | **E.** | **Incidence of Property Tax** |
-| 128. Property tax and surcharge thereon to be first charge on lands and buildings and movables | |
-| 129. Incidence of property tax | |
-| 130. Incidence of surcharge | |
-| 131. Apportionment of surcharge | |
-| 132. Recovery of property tax on lands and buildings from occupiers | |
-| 133. Payment of property tax on land and building | |
-| 134. Self-assessment and submission of return | |
-| 135. Levy of surcharge on transfer of lands and buildings | |
-| 136. Tax on deficits of parking spaces in non-residential buildings | |
-| 137. Water tax | |
-| 138. Fire tax | |
+| 128. | Property tax and surcharge thereon to be first charge on lands and buildings and movables |
+| 129. | Incidence of property tax |
+| 130. | Incidence of surcharge |
+| 131. | Apportionment of surcharge |
+| 132. | Recovery of property tax on lands and buildings from occupiers |
+| 133. | Payment of property tax on land and building |
+| 134. | Self-assessment and submission of return |
+| 135. | Levy of surcharge on transfer of lands and buildings |
+| 136. | Tax on deficits of parking spaces in non-residential buildings |
+| 137. | Water tax |
+| 138. | Fire tax |
 | **Chapter XVI** | **Tax on Advertisements Other Than Advertisements in Newspapers, and Licence Fees for Advertisement Spaces** |
-| 139. Prohibition of advertisements without permission, in writing, of Chief Municipal Officer | |
-| 140. Licence for use of site for purpose of advertisement | |
-| 141. Tax on advertisement | |
-| 142. Permission of Chief Municipal Officer to be void in certain cases | |
-| 143. Licence for use of site for purpose of advertisement to be void in certain cases | |
-| 144. Presumption in case of contravention | |
-| 145. Power of Chief Municipal Officer in case of contravention | |
+| 139. | Prohibition of advertisements without permission, in writing, of Chief Municipal Officer |
+| 140. | Licence for use of site for purpose of advertisement |
+| 141. | Tax on advertisement |
+| 142. | Permission of Chief Municipal Officer to be void in certain cases |
+| 143. | Licence for use of site for purpose of advertisement to be void in certain cases |
+| 144. | Presumption in case of contravention |
+| 145. | Power of Chief Municipal Officer in case of contravention |
 ---
 | 146. Removal of poster, hoarding, etc. | |
 | **Chapter XVII** | **Other Taxes and Tolls** |
@@ -478,19 +478,25 @@ Committees.
 33. 
 (1) Every Municipality shall constitute the following Committees for the 
 efficient discharge of its functions:  
-(a) Subject-matter Committees, such as-  
-(i) Works and Planning Committee,  
-(ii) Public Health and Sanitation Committee,  
-(iii) Finance and Taxation Committee,  
-(iv) Education, Culture and Sports Committee,  
-(v) Poverty Alleviation and Social Welfare Committee, and  
+(a) Subject-matter Committees, such as-
+
+(i) Works and Planning Committee,
+
+(ii) Public Health and Sanitation Committee,
+
+(iii) Finance and Taxation Committee,
+
+(iv) Education, Culture and Sports Committee,
+
+(v) Poverty Alleviation and Social Welfare Committee, and
+
 (vi) Environment and Horticulture Committee;  
 (b) Ward Committees, for each ward or a group of wards, as the 
 Municipality may determine; and  
 (c) Such other Committees as the Municipality may consider necessary or 
 as the State Government may direct.  
 (2) The composition, tenure, powers, functions, and procedure of the Committees 
-referred to in sub-section (1) shall be such as may be prescribed.  
+referred to in sub-section (1) shall be such as may be prescribed.
 
 ---
 
@@ -925,8 +931,10 @@ Provided that no such sum exceeding such amount as may be prescribed shall be wr
 - **Department:** Local Bodies Department
 - **Statutory Notice:** This digitized version is formatted for reference and parsing purposes. The official printed Gazette and authorized notifications published by the Government of Sikkim remain the sole authoritative legal texts.
 
-(c) may execute, or cause to be executed, or
-may require the owner, lessee or occupier of
+(c) may execute, or cause to be executed, or
+
+may require the owner, lessee or occupier of
+
 any 
 building, 
 environmental 
@@ -949,8 +957,10 @@ agent,
 such 
 to 
 or 
-may execute, or cause to be executed, or
-may require the owner, lessee or occupier of
+may execute, or cause to be executed, or
+
+may require the owner, lessee or occupier of
+
 any building, 
 urban 
 environmental 
@@ -1067,20 +1077,24 @@ Drainage and Sewerage
 A. General 
 Definitions.  
 184.
-In this chapter, unless the context otherwise requires, -  
+In this chapter, unless the context otherwise requires, -
+
 (a)  
 "drain" includes a sewer, tunnel, pipe, ditch, gutter, 
 channel, and any other device for carrying of 
 storm-water, sullage, sewage, waste water, or rain 
-water, and any all appurtenant apparatus;  
+water, and any all appurtenant apparatus;
+
 (b)  
 "drainage work" includes construction, maintenance, 
 or operation of a drain, catch-pit, flushing tank, 
 grease-trap, and any other works pertaining to 
-drainage;  
+drainage;
+
 (c)  
 "sewer" means a closed conduit or pipe for carrying 
-sewage, sullage, foul water, or industrial waste;  
+sewage, sullage, foul water, or industrial waste;
+
 (d)  
 "sewage" means night-soil and other human waste, 
 trade effluent, and liquid waste arising from domestic, 
@@ -1203,7 +1217,7 @@ sewers,
 (d) maintenance and cleaning of drains, water-closets, privies, 
 urinals, and cesspools,  
 (e) prevention of pollution of drains and watercourses, and  
-(f) any other matter connected with drainage and sewerage.  
+(f) any other matter connected with drainage and sewerage.
 
 Chapter XXII 
 Solid Waste Management 
@@ -1696,10 +1710,13 @@ the Chief Municipal Officer may, by order, in writing, direct the person who has
 
 (1) A list of heritage buildings, heritage precincts and heritage natural features shall be prepared by the Chief Municipal Officer on the advice of the Heritage Conservation Committee. Such list shall be finalized only after invitation and consideration of objections and suggestions of the public.  
 
-**Explanation.** –  
-(a) When a building or group of buildings or natural features is listed, it shall automatically mean (unless otherwise indicated) that the entire property including its entire compound or plot boundary along with all subsidiary structures and artifacts within the compound or the plot boundary, as the case may be, are part of the list.  
-(b) Such list may be a graded list.  
-(c) Such list may include buildings (including, but not limited to, building artifacts and structures), precincts (including, but not limited to, streets, areas of historic, aesthetic, architectural and cultural value), and natural features of environmental significance and scenic beauty (including, but not limited to, sacred groves, hills, hillocks, water bodies, and the areas adjoining the same, open areas, wooded areas, points, walks, rides, and bridle paths).  
+**Explanation.** –
+
+(a) When a building or group of buildings or natural features is listed, it shall automatically mean (unless otherwise indicated) that the entire property including its entire compound or plot boundary along with all subsidiary structures and artifacts within the compound or the plot boundary, as the case may be, are part of the list.
+
+(b) Such list may be a graded list.
+
+(c) Such list may include buildings (including, but not limited to, building artifacts and structures), precincts (including, but not limited to, streets, areas of historic, aesthetic, architectural and cultural value), and natural features of environmental significance and scenic beauty (including, but not limited to, sacred groves, hills, hillocks, water bodies, and the areas adjoining the same, open areas, wooded areas, points, walks, rides, and bridle paths).
 
 (2) The Heritage Conservation Committee shall be appointed by the State Government in the manner prescribed.  
 

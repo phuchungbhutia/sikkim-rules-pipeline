@@ -11,3 +11,6 @@ Follow these rules:
 6. **Hierarchy & Anchors:** Use `#` for Title, `##` for Chapters/Parts, and `### Rule X: Heading {#rule-X}` for individual rules.
 7. **Amendments:** Prefix amended rules with `★`, add an inline `> **★ [Amended]:** ...` note, and wrap replaced text inside `<details><summary>Previous text before amendment</summary>...</details>`.
 8. **Footnotes & Attribution:** Put official notes in `>` blockquotes and close with `## References & Source Attribution` stating that the official printed Gazette/Department copy remains authoritative.
+9. **Block structure (never run blocks together):** every enumeration marker starts its own block/line - `(i)`, `(ii)`, `(1)`, `(2)`, `(a)`, `(b)`, `Note 1 :-`, `Note 2 :`. Never glue numbered sentences into one paragraph. Nested markers stay inside their parent item.
+10. **Tables for tabular matter:** schedules, registers, forms, rate tables, life tables and any grid of values must be valid Markdown tables even when the source extraction flattened them into running text. Where columns are uncertain, keep the printed reading order rather than inventing fields.
+11. **Table of contents:** page numbers are irrelevant - drop dot leaders and page numbers from contents entries, keep the entry text; never classify TOC lines as headings.

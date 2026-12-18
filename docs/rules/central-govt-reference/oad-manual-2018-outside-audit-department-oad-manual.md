@@ -1099,7 +1099,15 @@ In order to carry out the instructions mentioned above, any request for a copy o
 
 In IA &AD the restructuring of offices were made on the basis of services and Revenue in Sectoral Group which were made effective from April 2012. These sectors were Economic Sector, Social Sector, General Sector and Revenue Sector. In Sikkim one Deputy Accountant General post was sanctioned, so, all sectors will be supervised by the DAG/ Sr. DAG as per Headquarter letter no 84-91/NER/Restructure-Audit office/ 2012 dated 25.04.12.
 
-The departments of the State government were grouped in four sectors / groups. i.e. (i) Economic Sector (PSU & Non PSU), (ii) General Sector (PSU & Non PSU), (iii) Social Sector ( PSU & Non PSU), and (iv) Revenue Sector as detailed in Appendix III
+The departments of the State government were grouped in four sectors / groups. i.e.
+
+(i) Economic Sector (PSU & Non PSU),
+
+(ii) General Sector (PSU & Non PSU),
+
+(iii) Social Sector ( PSU & Non PSU), and
+
+(iv) Revenue Sector as detailed in Appendix III
 
 ### 2.10 Records of Smaller auditee units {#section-2-10}
 
@@ -1215,7 +1223,13 @@ The OAD (Hqrs) Section maintains the register shown in Appendix I under Chapter 
 
 #### 2.17.2 Potential Draft Para Register {#section-2-17-2}
 
-Three separate registers of Serious Irregularities should be maintained in the OAD (Hqrs.) Section for recording serious irregularities noticed during the local audit of (i) Civil (ii) Works and (iii) Revenue departments in form 11 as indicated under Appendix I. These Registers are intended to keep a note of the material which merits inclusion in the Audit Report. The Inspecting officer while submitting audit and inspection notes to the OAD (Hqrs) Section should indicate in the Covering Title Sheet the important paras which in their opinion merit inclusion in the Audit Report. After the approval of the note by the GO these paras will be transferred to the registers for further processing. The registers should be put up to the GO every month by the first week.
+Three separate registers of Serious Irregularities should be maintained in the OAD (Hqrs.) Section for recording serious irregularities noticed during the local audit of
+
+(i) Civil
+
+(ii) Works and
+
+(iii) Revenue departments in form 11 as indicated under Appendix I. These Registers are intended to keep a note of the material which merits inclusion in the Audit Report. The Inspecting officer while submitting audit and inspection notes to the OAD (Hqrs) Section should indicate in the Covering Title Sheet the important paras which in their opinion merit inclusion in the Audit Report. After the approval of the note by the GO these paras will be transferred to the registers for further processing. The registers should be put up to the GO every month by the first week.
 
 #### 2.17.3 Check register of weekly diaries of auditors {#section-2-17-3}
 
@@ -1841,9 +1855,15 @@ Summary of audit results
 
 - Name of the organization audited
 - Name of party personnel
-  - (i) Sr. Audit Officer/Audit Officer
-  - (ii) Asst. Audit Officer/Supervisor
-  - (iii) Senior Auditor/Auditor
+  -
+
+(i) Sr. Audit Officer/Audit Officer
+  -
+
+(ii) Asst. Audit Officer/Supervisor
+  -
+
+(iii) Senior Auditor/Auditor
 - Period of audit
 - Dates of commencement and completion of audit (Extension of time, if any, granted may be separately indicated)
 - Whether Entry Conference was held with the Audited Entity? If yes, enclose Minutes /Record of discussions. If no, provide reasons
@@ -2185,7 +2205,13 @@ Where the Inspection Reports are not received on time, reasons therefore shall b
 
 #### 4.2.3 {#section-4-2-3}
 
-The Control Register shall be submitted to the Branch Officer/Group Officer on the 15th of each month with a report indicating the number of Inspection Reports outstanding at the end of the previous month, the number of Inspection Report received during the month, the number of Inspection Reports issued and the number of Inspection Reports outstanding on the last day of the month, indicating (i) No. of reports under typing (ii) No. of reports with Ars/AAO/AO/DAG etc. (iii) No. of reports delayed for a month, two months etc.
+The Control Register shall be submitted to the Branch Officer/Group Officer on the 15th of each month with a report indicating the number of Inspection Reports outstanding at the end of the previous month, the number of Inspection Report received during the month, the number of Inspection Reports issued and the number of Inspection Reports outstanding on the last day of the month, indicating
+
+(i) No. of reports under typing
+
+(ii) No. of reports with Ars/AAO/AO/DAG etc.
+
+(iii) No. of reports delayed for a month, two months etc.
 
 ### 4.3 Processing of Inspection Report {#section-4-3}
 

@@ -756,9 +756,12 @@ Relevant bio data of the member:
 2. Designation & class
 3. Class of the member (i.e. lowest class) on initial joining the scheme on ……………..
 4. Year of acquiring membership of higher classes:
-   (i) Class III:
-   (ii) Class II:
-   (iii) Class I:
+
+(i) Class III:
+
+(ii) Class II:
+
+(iii) Class I:
 5. Date of retirement/death.
 6. Name of claimant/claimants
 

@@ -726,9 +726,15 @@ The main duties and responsibilities of the Director of Local Fund Audit are as 
 - To settle the audit objections within the ambit of law.
 - To bring to the notice of the respective Administrative Departments / Departmental Authorities of the local bodies concerned; all cases, in which loss of money, stock & stores and serious nature of financial irregularities have been detected and reported in course of audit for immediate Departmental action thereon.
 - To condone a payment made from a Local Fund or a short realisation of revenue which appears to him to be contrary to law and rules, provided that:
-  - (a) In his opinion there was no negligence or misconduct on the part of the person making or authorising such payment or short realisation of revenue.
-  - (b) Such payment or failure to realise the revenue was bonafide and a similar payment from the same local fund or short realisation of revenue had not been conducted before and
-  - (c) Such payment or short realisation does not exceed Rs.50.00.
+  -
+
+(a) In his opinion there was no negligence or misconduct on the part of the person making or authorising such payment or short realisation of revenue.
+  -
+
+(b) Such payment or failure to realise the revenue was bonafide and a similar payment from the same local fund or short realisation of revenue had not been conducted before and
+  -
+
+(c) Such payment or short realisation does not exceed Rs.50.00.
 - To verify the compliance to the audit reports submitted by the local authorities and to forward a copy of the compliance report to the Government offering his comments thereon para wise for further action in the matter of settlement of audit objections.
 - To order for a detailed up to date audit / special audit on the accounts of any local body considering the report of the auditor or any case of misappropriation of cash / embezzlement / fraud / loss of stock & stores / grave nature of financial irregularities detected or reasonably be inferred from any suspicious circumstances or irregularity in the accounts informing the Government of the circumstances rendering such audit necessary.
 - To order for an enquiry into / re-audit of expenditure or any item of work / special audit on any accounts of any local body on the allegation of any public organisation or on the request of any Departmental Authority of any local body for the purpose, if he considers it necessary.
@@ -2788,9 +2794,15 @@ The important Points to be seen during audit of schemes are as follows:
 - (i) Where funds are provided by the departments of PRIs for construction of departmental buildings and staff quarters etc. entrusted to works and engineering Department, it is to be ascertained whether the progress of works is properly monitored by the funding departments and suitable action is taken to get them completed on time.
 - (ii) In respect of incomplete, works, reasons for non-completion are to be ascertained, analysed and commented upon highlighting blocking of funds and wasteful expenditure.
 - Proper documents are maintained to prove that the beneficiaries under each scheme are properly selected by following the procedure laid down in the guidelines of the scheme and follow up action is taken to ascertain that benefits have been actually accrued to the intended beneficiaries.
-- (a) Expenditure statements or accounts with vouchers, certificates, statements etc. and progress reports are regularly submitted to the controlling officer and the other authorities by the due dates as prescribed.
-- (b) Such statements or accounts are correct and complete in all respect and their genuineness is variable from the original initial records maintained in the office.
-- (c) The expenditure figures are reconciled with the bank Pass Book figures and are not boosted by fictitious adjustments or by drawing huge amounts as Advances and not rendering detailed accounts within a reasonable period.
+-
+
+(a) Expenditure statements or accounts with vouchers, certificates, statements etc. and progress reports are regularly submitted to the controlling officer and the other authorities by the due dates as prescribed.
+-
+
+(b) Such statements or accounts are correct and complete in all respect and their genuineness is variable from the original initial records maintained in the office.
+-
+
+(c) The expenditure figures are reconciled with the bank Pass Book figures and are not boosted by fictitious adjustments or by drawing huge amounts as Advances and not rendering detailed accounts within a reasonable period.
 - Advances are not drawn and charged off as final expenditure in the scheme accounts, especially towards the end of the financial year.
 - If the accounts are to be rendered after getting them audited by the State Audit Agency or a Chartered Accountant, they are got audited and submitted with the prescribed audit certificates and other details by the due dates.
 - Proper utilization certificates in respect of assistance/grants received for implementing the schemes are furnished promptly.
@@ -3562,7 +3574,17 @@ Where important accounts records and registers of any local body have been seize
 
 The Eleventh Finance Commission, in its Report, stated that substantial amount of money are being sanctioned for various development works and poverty alleviation programmes in both Rural and Urban Sectors by the Union and State Governments. All these programmes are being implemented through the Rural and Urban Local Bodies of the States. The respective State Audit Authorities may not be in a position to check proper utilization of such huge funds for the purpose for which the same are provided. Further, it was also observed by the Commission that the accounting formats of these Local Bodies may not be uniform in all States. Therefore, it was recommended that the Director of Local Fund Audit of all the State Governments may be placed under the Technical Guidance and Supervision of the Comptroller and Auditor General of India over the audit of Local Bodies (Panchayati Raj Institutions and Urban Local Bodies only) conducted by the State Audit Agencies. In view of the above recommendations, the State Government decided to implement the same in the State and entrusted the Technical Guidance and Supervision over audit of the Panchayati Raj Institutions and Urban Local Bodies to the Comptroller and Auditor General of India vide Finance Department Letter No 6879/F dt.16.09.2003, Lr.No.2839/F dated 18.05.2004 and Lr. No.2534/F dt.07.04.2011
 
-(a) The terms and conditions for providing the Technical Guidance and Supervision over audit of the accounts of the Panchayati Raj Institutions are as follows. (i) (ii) (iii) (iv) (v) (vi)
+(a) The terms and conditions for providing the Technical Guidance and Supervision over audit of the accounts of the Panchayati Raj Institutions are as follows.
+
+(i)
+
+(ii)
+
+(iii)
+
+(iv)
+
+(v) (vi)
 
 (b) In addition to audit to be conducted by the statutory Auditors of P.R.Is and ULBs the C&AG of India will have the right to conduct such test check of the accounts and to comment on and supplement the report of the statutory auditor as he may deem fit The C&AG of India or any person appointed by him in connection with the audit shall have the same rights privileges and authority as the C&AG has in connection with the audit of Government accounts The results of audit may be communicated by C&AG or any person appointed by him, to the PRIs / ULBs the C&AG may also forward a copy of the report direct to the Government The scope extent and manner of conducting audit shall be as decided by the C&AG The C&AG or his representative will have the right to report to State Legislature, the results of audit at his discretion. The above terms and conditions will not affect in any way the CAG’s right to access the accounts and records of the PRIs and ULBs under other sections of the C&AG’s(Duties, Powers and Conditions of Service) Act,1971 and under other statutory process The C&AG may provide suitable Technical Guidance and Supervision to primary external auditors of PRIs and ULBs viz DLFA or any other such designated statutory agency, for the purpose of strengthening Public Finance Management and Accountability in PRIs and ULBs.
 
@@ -3891,4 +3913,3 @@ The tables below are reproduced from the tabular matter at the end of the source
 - **Official URL:** <https://drive.google.com/file/d/1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy/view>
 - **Last Verified:** 2026-12-17 (OCR applied: `false`)
 - **Disclaimer:** Unofficial Markdown archive. The official printed Gazette or authoritative departmental copy remains final.
-

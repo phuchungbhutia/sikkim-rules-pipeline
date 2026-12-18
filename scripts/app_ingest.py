@@ -293,6 +293,12 @@ def step2_approve_and_save(edited_md, session_meta, changelog_note, rebuild_inde
     target_file = target_dir / filename
     action = "updated" if target_file.exists() else "added"
     target_file.write_text(edited_md.strip() + "\n", encoding="utf-8")
+    # post-process the saved document (TOC page numbers, inline enumerations, notes)
+    subprocess.run(
+        [sys.executable, str(ROOT / "scripts/08_postprocess.py"), "--fix", str(target_file)],
+        check=False,
+        cwd=ROOT,
+    )
 
     state = load_state()
     src_url = (session_meta or {}).get("source_url") or meta.get("source_url") or "manual-input"

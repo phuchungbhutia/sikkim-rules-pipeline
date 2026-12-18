@@ -517,7 +517,13 @@ The Departments of the Central Government shall be responsible for the control o
 
 (4) To have effective control over expenditure by the Departments, Controlling and Disbursing Officers subordinate to them shall follow the procedure as given below:-
 
-(i) For drawl of money the Drawing and Disbursing Officer shall (a) Prepare and present bills for “charged” and “voted” expenditure separately. (b) Enter on each bill the complete accounts classifications from major head down to the object head of account. When a single bill includes charges falling under two or more object heads, the charges shall be distributed accurately over the respective heads. (c) Enter on each bill the progressive total of expenditure up-to-date under the primary unit of appropriation to which the bill relates, including the amount of the bill on which the entry is made.
+(i) For drawl of money the Drawing and Disbursing Officer shall
+
+(a) Prepare and present bills for “charged” and “voted” expenditure separately.
+
+(b) Enter on each bill the complete accounts classifications from major head down to the object head of account. When a single bill includes charges falling under two or more object heads, the charges shall be distributed accurately over the respective heads.
+
+(c) Enter on each bill the progressive total of expenditure up-to-date under the primary unit of appropriation to which the bill relates, including the amount of the bill on which the entry is made.
 
 (ii) All drawing and disbursing officers shall maintain separate registers in Form GFR 5, physically or electronically for allocation under each minor or sub-head of account with which they are concerned.
 
@@ -2035,7 +2041,11 @@ All profits and losses due to revaluation, stock-taking or other causes shall be
 
 (1) All contracts shall be made by an authority empowered to do so by or under the orders of the President in terms of Article 299 (1) of the Constitution of India.
 
-(2) All the contracts and assurances of property made in the exercise of the executive power of the Union shall be executed on behalf of the President. The words "for and on behalf of the President of India" should follow the designation appended below the signature of the officer authorized in this behalf. Note 1: The various classes of contracts and assurances of property, which may be executed by different authorities, are specified in the Notifications issued by the Ministry of Law from time to time. Note 2: [The powers of various authorities, the conditions under which such powers should be exercised and the general procedure prescribed with regard to various classes of contracts and assurances of property are laid down in [Rule 11] of the Delegation of Financial Powers Rules.]51
+(2) All the contracts and assurances of property made in the exercise of the executive power of the Union shall be executed on behalf of the President. The words "for and on behalf of the President of India" should follow the designation appended below the signature of the officer authorized in this behalf.
+
+Note 1: The various classes of contracts and assurances of property, which may be executed by different authorities, are specified in the Notifications issued by the Ministry of Law from time to time.
+
+Note 2: [The powers of various authorities, the conditions under which such powers should be exercised and the general procedure prescribed with regard to various classes of contracts and assurances of property are laid down in [Rule 11] of the Delegation of Financial Powers Rules.]51
 
 ### Rule 225: General principles for contract. {#rule-225}
 
@@ -3221,7 +3231,17 @@ The Ministry or Department may sanction the grant of an advance to a Government 
 
 1. Revenue receipts. - These comprise (i) Central taxes, duties and cesses administered by the Central Board of Direct Taxes and the Central Board of Excise and Customs; (ii) local taxes and duties and other receipts in relation to the Union Territories without Legislature; (iii) interest receipts of loans and advances by the Central Government as also interest charged to commercial departments, etc., (iv) notional receipts from adjustments based on principles of accounting like grant assistance from foreign Governments or International institutions; and (v) all other revenue receipts including dividends on equity investments of the Central Government, cesses collected by the Ministries and Departments, etc.
 
-2. Capital Receipts. These comprise (i) Internal debt (market loan, treasury bills, etc.); (ii) External debt; (iii) Repayment of loans and advances made by the Central Government; (iv) Disinvestment Receipts (v) Other Liabilities.
+2. Capital Receipts. These comprise
+
+(i) Internal debt (market loan, treasury bills, etc.);
+
+(ii) External debt;
+
+(iii) Repayment of loans and advances made by the Central Government;
+
+(iv) Disinvestment Receipts
+
+(v) Other Liabilities.
 
 3. (1)Estimates of receipts of Central Taxes and Duties and External Aid receipts are prepared within the Ministry of Finance by the Central Board of Direct Taxes, the Central Board of Excise and Customs and the Controller of Aid Accounts and Audit. Estimates of internal debt (market loans) receipts are framed by the Budget Division.
 
@@ -3253,9 +3273,17 @@ The Ministry or Department may sanction the grant of an advance to a Government 
 
 1. For purpose of Budget Estimates, expenditure from the Consolidated Fund –with the merger of Plan and Non-Plan from Budget 2017-18 will comprise of expenditure on revenue account and on capital account including loans and advances, and shown in the separate categories as applicable, comprising of I. Central Expenditure:
 
-(i) Secretariat Expenditure; (ii) Central Sector Schemes and (iii) Other Central Expenditure and II. Transfers:
+(i) Secretariat Expenditure;
 
-(i) Centrally Sponsored Schemes (ii) Finance Commission Transfers and (iii) Other Transfers. A.
+(ii) Central Sector Schemes and
+
+(iii) Other Central Expenditure and II. Transfers:
+
+(i) Centrally Sponsored Schemes
+
+(ii) Finance Commission Transfers and
+
+(iii) Other Transfers. A.
 
 **GENERAL GUIDELINES FOR PREPARING EXPENDITURE ESTIMATES**
 
@@ -5145,7 +5173,19 @@ Date of acquisition Source of acquisition Cost price, if any Particulars which m
 
 Name of Ministry / Department [ Rs. In crore ] SI. No. Beneficiary [Name of the PSU etc in whose favour guarantee is given] Loan Holder / Entity giving Loan Authority for Guarantee [MoF approval No. & Date] Period of validity [ MOF ID No., & date through which the guarantee was last extended] Purpose of Loan Class Sector Details of Reschedul e Details of Securities pledged Amount of Loan Extent of Guarantee Additions Deletions Invoked Outstanding Principal, interest etc at the end of the period Rate of Guarantee Fee/ Commi-ssion Guarantee Fee/ Commission Other conditions & compli-ance Principal Interest Total Dis-charged Not dis-charged Receiv-able Recei-ved NOTES - 1 : For the purpose of Column - 8 the sectors are as under :-
 
-(i) Power (ii) Cooperative (iii) Irrigation (iv) Roads & Transport (v) Urban Development & Housing (vi) Other Infrastructure (vii) Any other. 2 : For the purpose of Column - 7 the classification is indicated in Rule 281 (4).
+(i) Power
+
+(ii) Cooperative
+
+(iii) Irrigation
+
+(iv) Roads & Transport
+
+(v) Urban Development & Housing
+
+(vi) Other Infrastructure
+
+(vii) Any other. 2 : For the purpose of Column - 7 the classification is indicated in Rule 281 (4).
 
 ## FORM GFR 26
 

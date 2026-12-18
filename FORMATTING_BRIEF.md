@@ -79,6 +79,12 @@ review_notes: "<what you normalised, what stayed as printed, any source truncati
 5. **Rule anchors:** `### Rule N: Heading {#rule-N}` (use `{#section-N}`, `{#regulation-N}`, `{#article ...}`
    for acts/regulations). Keep the source's own numbering quirks as printed (`. `, `0.`, `a.`, `i.` markers);
    if numbering is irregular, preserve it and use title-based anchors to stay unique.
+5a. **Block structure:** every enumeration marker (`(i)`, `(ii)`, `(1)`, `(2)`, `(a)`, `(b)`, `Note 1 :-`,
+   `Note 2 :`) starts its own block/line - never glue numbered sentences into one paragraph. Nested markers
+   stay inside their parent item. `scripts/08_postprocess.py` enforces this after formatting.
+5b. **Tables for tabular matter:** schedules, registers, forms, rate/life tables and any grid of values must
+   be valid Markdown tables even when the extraction flattened them; keep printed reading order when columns
+   are uncertain. **Contents/TOC:** page numbers are irrelevant - drop dot leaders and page numbers.
 6. **Amendments:** an amendment is its own file (`document_type: Amendment`, `amends: <BASE-CODE>`).
    In the base rule, prefix amended headings with `★`, add `> **★ [Amended]:** ...` and wrap replaced text
    in `<details><summary>Previous text before amendment</summary>...</details>`.

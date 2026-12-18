@@ -21,6 +21,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -214,6 +215,11 @@ def main() -> int:
         out_dir.mkdir(parents=True, exist_ok=True)
         out_file = out_dir / f"{slugify(code)}-{slugify(title)[:60]}.md"
         out_file.write_text(md, encoding="utf-8")
+        # post-process the fresh document (TOC page numbers, inline enumerations, notes)
+        subprocess.run(
+            [sys.executable, str(Path(__file__).with_name("08_postprocess.py")), "--fix", str(out_file)],
+            check=False,
+        )
 
         meta["md_path"] = str(out_file).replace("\\", "/")
         meta["status"] = "done"

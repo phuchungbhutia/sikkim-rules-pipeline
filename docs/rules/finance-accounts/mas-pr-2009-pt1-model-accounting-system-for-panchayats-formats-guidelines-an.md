@@ -173,12 +173,24 @@ Shri Raghunandan, JS, MoPR stated that diversity and uniformity can co-exist. It
 PD (LB) added that the formats of accounts will depend upon the information needs of the users of the accounts and formats of accounts is distinct from system of accounts which can be cash based accrual or single entry or double entry.
 
 13. **Secretary MOPR concluded the discussions with the following observations:**
-- (i) Model format should to be developed by CAG based on the discussions/inputs today. We need a simple but robust accounting system having appropriate MIS/DSS window, covering both the agency and core functions of PRIs.
-- (ii) A sub-committee of this technical committee should be constituted which will go into various concerns such as requirements of RTI, capacities for accounting, review of the classification of accounts including equivalence of eleventh schedule with heads of account system, etc. The Sub-committee should come out with broad consensus on accounting principles and standards.
-- (iii) The format developed should be field tested in best of the states and worst of the states for ensuring that format is appropriate to the capacity & needs of Panchayats. NIC should be the nodal agency for software.
-- (iv) A major capacity building programme need to be launched for preparing the system & people for running the modified accounting & audit regime.
-- (v) While we may have cash accounting system to begin with, it should have inbuilt facility to move to accrual accounting.
-- (vi) Since sanction of the posts of Panchayat Accountants and then their recruitment & training may take long time, one way to put the urgently needed new system in place, would be outsourcing as done in Karnataka.
+-
+
+(i) Model format should to be developed by CAG based on the discussions/inputs today. We need a simple but robust accounting system having appropriate MIS/DSS window, covering both the agency and core functions of PRIs.
+-
+
+(ii) A sub-committee of this technical committee should be constituted which will go into various concerns such as requirements of RTI, capacities for accounting, review of the classification of accounts including equivalence of eleventh schedule with heads of account system, etc. The Sub-committee should come out with broad consensus on accounting principles and standards.
+-
+
+(iii) The format developed should be field tested in best of the states and worst of the states for ensuring that format is appropriate to the capacity & needs of Panchayats. NIC should be the nodal agency for software.
+-
+
+(iv) A major capacity building programme need to be launched for preparing the system & people for running the modified accounting & audit regime.
+-
+
+(v) While we may have cash accounting system to begin with, it should have inbuilt facility to move to accrual accounting.
+-
+
+(vi) Since sanction of the posts of Panchayat Accountants and then their recruitment & training may take long time, one way to put the urgently needed new system in place, would be outsourcing as done in Karnataka.
 
 14. Secretary, MoPR thanked Shri Raghubir Singh, DAI (LB) for readily agreeing to arrange the meeting at a very short notice and making the deliberations very pointed & purposeful.
 

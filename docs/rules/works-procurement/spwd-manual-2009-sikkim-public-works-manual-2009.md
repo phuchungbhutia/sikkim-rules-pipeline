@@ -285,9 +285,12 @@ is taken on Administrative and Financial matters.
 ### Rule 2.6 {#rule-2-6}
 
 The Principal Chief Engineer cum Secretary is also responsible for:-
+
 (a)   Compilation of accounts of receipts and expenditure and submission of the same to the State Government as per the time schedule fixed by the Government from time
 to time.
+
 (b) Reconciliation of accounts with Office of the Accountant General.
+
 (c) Relation with Audit, compliance of statutory requirement for smooth conduct of Audit  and necessary replies to Audit Inspection Reports and other objections
 raised by Audit.
 
@@ -431,11 +434,14 @@ prevent encroachment on Government lands in his charge. He should keep accurate
 plans of all such lands and take care that his subordinates make themselves acquainted
 with the boundaries and see that they are not encroached upon. The Divisional
 Engineer must keep on record in his office the following plans:
+
 (i)     Complete plan, sections and elevations of every building or other works under his
 charge as actually constructed and any subsequent alteration being carefully noted.
 The boundaries of the ground attached to any building should be distinctly shown.
+
 (ii) Plans of roads under his charge showing whence road metal and stone/sand are
 obtained.
+
 (iii)  Register of assets within the Division.
 
 ### Rule 2.24 {#rule-2-24}
@@ -947,17 +953,25 @@ executed at the request of the occupants. Additional license fee is to be charge
 
 Projects for the construction of new roads must be accompanied by the following
 documents:
+
 (a)   Report, including the necessity, demographic composition and the present economic
 situation in the area and likely impact to be created by developing means of communication.
+
 (b)     A brief note on the proposed gradients.
+
 (c)     Abstract estimate of cost.
+
 (d)     Index map showing the location of the road.
+
 (e)   A detailed survey including longitudinal section and cross section at suitable intervals
 which should show not only the existing ground levels but also proposed formation
 levels.
+
 (f)    Quarry charts showing the various quarries from where stone and sand are proposed to be obtained.
+
 (g)     Drawings of all masonry, concrete, iron or timber works in order in which they occur
 in the line of the road.
+
 (h)     Detailed estimate sheets.
 (i)    No objection certificate from land owners. Estimates for new lines of road should
 include the cost of inspection houses intended to be built along it for accommodation
@@ -1174,9 +1188,12 @@ Each set of measurement to be recorded should commence with entries stating:-
 (a)   Name of supplier.
 (b)   Number and date of supply order/agreement.
 (c)  Purpose of supply in one of the following forms as applicable to the case.
+
 (i)    Stock (for all supplies for stock purpose)
+
 (ii) “Purchase” for direct issue to the work (full name of the work
 as given in the estimate may be mentioned).
+
 (iii) “Purchase” (full name of work as given in the estimate) for issue to contractor …………….. on …………………
 (d)  Date of written order to commence the supply.
 (e)  Date of actual supply and (f)  Date of recording measurement.
@@ -1376,9 +1393,13 @@ attested by the dated initials of the checking Officer, with name and designatio
 ### Rule 6.41 {#rule-6-41}
 
 Collective record of all the checks carried out from time to time, will be prepared in each measurement book in the following tabular forms:-
+
 (a)  Date of check.
+
 (b)  Page recording measurement subject to test check.
+
 (c)  Value of measurements checked.
+
 (d)  Dated initials name and designation of the checking officer.
 
 #### Recording Measurement for Earth Leveling Work
@@ -1392,11 +1413,15 @@ like Measurement Books over and above the Measurement Book.
 ### Rule 6.43 {#rule-6-43}
 
 Before starting the earth work, the following steps should be taken:-
+
 (i) Original ground levels should be recorded in the level book in the presence  of the contractor.
+
 (ii) A suitable baseline should be fixed with permanent masonry pillars @ 100
 meters to provide a permanent reference line.
+
 (iii) Circuit should be closed by taking final levels of the starting point or any other
 point, the reduced level of which was previously determined.
+
 (iv) Plans showing initial levels, location of bench marks and reduced levels
 should be prepared and signed by both the parties and attached to the agreement. Works should be done according to the specifications.
 
@@ -1675,29 +1700,40 @@ circumstances:-
 outstanding in a suspense account or a debit head.
 3) In order to bring to account certain classes of transactions which do not pass
 through cash or stock accounts e.g.:-
+
 (i)  For credit to the suspense head on account of materials received for works from stock suspense.
+
 (ii)  For credit to “Public Works Deposits” on account of balances due to contractors
 on closed accounts
+
 (iii) For credit to revenue heads on account of revenue not recovered in cash
 including deposit.
+
 (iv) For credit to same work of on account of materials purchased from the same work
 head.
+
 (v)  For debit or credit to remittance heads based on transactions not appearing in Cash or Stock account e.g transfer of Tools and Plant to another Department of
 Government when the value is recoverable from them.
+
 (vi)  For credit to the revenue receipt head concerned towards percentage recoveries
 i.e those on account of agency charges, establishment, tools and plant and workshop charges.
+
 (vii)  In order to respond to a remittance transaction advised by the Accountant General
 or Department, if the corresponding debit or credit is not reflected in the accounts
 of the Department.
+
 (viii) In order to transfer from the accounts of the work in progress items which are not
 debitable to the work and suspense charges which can no longer be included in the account of the work. Such entries are necessary when the accounts of any
 contractor are to be closed or when any recoveries have to be effected by transfer
 of stores to other works or accounts.
+
 (ix) For every transfer entry there must be an authority in Form 53. Transfer Entry
 Order or order recorded on another document (e.g. Survey report, Form 18, and final bill of contractors’ closed account transferred to Public Works Deposit.)
 which sets forth all the necessary particulars.
+
 (x) There is no objection for preparing a transfer entry covering a number of adjustments or corrections provided full particulars like hire charge of machineries
 bill no and date, amount etc of such adjustments or corrections are given in the transfer entry order.
+
 (xi) Transfer entries prepared by Assistant Engineer should be submitted in triplicate
 so that two copies can be retained in the Circle Office by Drawing and Disbursing
 Officer and one copy can be sent to the Pay and Accounts Office for compilation
@@ -1906,8 +1942,11 @@ an agreement should be competent to make such an agreement.
 
 For the purpose of an agreement, there must be a communication of intention between
 the parties thereto.  Hence, in the form of a contract there is:
+
 (a)  A proposal.
+
 (b)  Communication of the proposal.
+
 (c)  A communication of the acceptance of the proposal.
 
 ### Rule 9.5 {#rule-9-5}
@@ -2251,8 +2290,11 @@ opening of the financial bids.
 
 The time limits between the date of NIT and the date of opening of the tenders are
 laid down but the period may be extended at the discretion of the officer competent to accept the tender in case on need as:
+
 (a) Minimum one week in the case of works costing upto Rupees Ten Lakhs.
+
 (b)  Minimum two weeks in the case of works costing between Rupees Ten Lakhs to Rupees One Crore.
+
 (c)  Minimum four weeks in the case of works costing over Rupees One Crore.
 
 ### Rule 11.10 {#rule-11-10}
@@ -2272,8 +2314,16 @@ Preliminary
 
 ### Rule 12.1 {#rule-12-1}
 
-Tender documents comprising of (i) Tender form, (ii) Contract Agreement Form (iii)
-General Directions and Conditions of Contract and (iv) Schedule of Rates and Quantities should be prepared and kept ready for sale to the contractors before the
+Tender documents comprising of
+
+(i) Tender form,
+
+(ii) Contract Agreement Form
+
+(iii)
+General Directions and Conditions of Contract and
+
+(iv) Schedule of Rates and Quantities should be prepared and kept ready for sale to the contractors before the
 Notice is actually sent to the press or is pasted on the Notice Board and every
 contractor desiring to tender shall be asked to make a written request.  It is the responsibility of the Tender Calling Authority and the Accounts Officer(s) to see that
 tender documents are made available to the contractors as soon as the application is
@@ -2571,23 +2621,29 @@ authorities competent to accept it.
 ### Rule 13.31 {#rule-13-31}
 
 The following instructions should be scrupulously followed:-
+
 (i) The tenderers are not expected to make any post tender modifications. Any
 such case should be viewed seriously and action taken under the provision of rules for enlistment of contractors and matter should be reported to the
 Registration/Enlistment Authority for disciplinary action. In any case, the contractors should not be allowed any undue advantage when the tenders are
 under examination; no other authority should make queries or call for reports/clarifications from the tenderers except with the approval of the
 accepting authority.
+
 (ii) Tenders with any condition including conditional rebates, shall be rejected.
 However,   tenders with unconditional rebate will be acceptable.
+
 (iii) Incase, after receipt of tenders, it becomes necessary to forward the tenders to the higher authority for acceptance due to the tender going beyond the power
 of NIT approving authority on account of higher quoted rates , while
 forwarding tenders to the higher authority , details like (a) validity period of the tender (b) time already taken for scrutiny, (c) balance period available,
 should prominently  be indicated to ensure that there is no delay in processing
 of tenders and decisions are taken well in time.
+
 (iv) In case of tender where validity period has already expired, decision to accept
 the same should be taken only after validity period is extended with the consent of the tenderer.
+
 (v) The authority of the Departmental Officers to accept tenders is restricted to cases where the tenders are upto AT PAR involving no additional financial
 implication. Higher tenders involving additional financial implication will
 require approval/acceptance of the Government through proper channel.
+
 (vi) When tender exceeds the amount technically sanctioned for the work by an
 amount greater than the power of the technical sanctioning authority, revised
 technical sanction is required to be issued by the next higher authority after
@@ -2595,8 +2651,10 @@ acceptance of tender by competent authority.
 
 (vii) The reasons for accepting or rejecting a tender should be recorded on a
 separate sheet which should be attached to the comparative statement and removed before the case goes back into the office.
+
 (viii) This sheet should be kept in the custody of the accepting authority and should
 not be sent into the office. It may be shown to the Gazetted Officer of the Audit on inspection, if desired by him.
+
 (ix) If the bid of the lowest Tenderer / Bidder is seriously unbalanced in relation to the workability rate worked out for the work by the Department, the tender
 accepting authority shall direct the lowest / Bidder Tenderer to produce
 detailed price analysis for any or all items of the schedule of quantity, to demonstrate the internal consistency of those prices with the construction
@@ -2606,13 +2664,16 @@ Losses in the event of default of the successful tenderers to complete the work.
 The amount of the increased earnest money shall be decided by the Principal
 Chief Engineer cum Secretary / Head of Department, which shall be final,
 binding and conclusive on the Tenderer/ Bidder.
+
 (x) The additional Earnest Money / Performance Security shall be in the form of Temporary Deposit Receipt or Fixed Deposit Receipts from any scheduled
 Bank within Sikkim and no other forms of security shall be entertained.
+
 (xi) If the lowest Tenderer backs out after the tender, the earnest money deposited
 by the lowest Tenderer who has backed out shall be forfeited to the Revenue
 Receipt and the contractor shall be debarred from taking part in tenders in the State Government for a period of at least two year. Thereafter, the work
 should be re-tendered in a transparent and fair manner. In such a situation,
 authority may call for limited or short notice tender, if so justified, in the interest of work and take decision on the basis of the lowest tender.
+
 (xii)        It is not enough to accept the lowest tender with the stipulation of additional
 earnest money alone. The department shall have to verify the performance of the lowest bidder with due consideration to the number of works completed
 satisfactorily by him in last three years and his capacity to undertake the work.
@@ -2958,9 +3019,12 @@ constituted by the Chief Engineer.
 The committee will review all agreements for which final bill has been paid at least 10
 years earlier and will decide which of those are to be weeded out considering the points given in (a),(b) and (c) below. The committee will record the following
 certificate before weeding out/destruction of such records:
+
 (a)  The agreements are not required to be preserved for legal references, such as
 arbitration/court cases or any other claims of Contractor/Department.
+
 (b)  The agreements are not required to be preserved for any pending Statutory Audit / Internal Audit paras or Settlement of any accounts affecting the exchequer
+
 (c)  The Committee is satisfied that these records are no more required for any other
 referred cases etc., and no claims in respect of such records are likely to arise in future.
 
@@ -3380,20 +3444,24 @@ should check the cement register at least fortnightly.
 indicating the opening balance on a particular date, receipt during the day,
 issue during the day and closing balance at the end of the day. The entries for receipts and issues shall be updated immediately on physical receipt and
 physical issue and also at the end of the day.
+
 (b)    While issuing an indent for fresh cement/steel, the balance material available
 at the site should be checked. The Assistant Engineer must record on the body
 of the indent, which should be taken into account by the Divisional Engineer
 before signing the indent.
+
 (c)    At the time of receipt of the materials, not only the date but also the time of receipt may be mentioned in the cement register as well as in the MAS
 register. The entries should be made separately for each truck giving the gate
 pass number. The gate pass should be countersigned by the Assistant Engineer
 for all qualities of cement received against indents of 10 tones and above.
+
 (d)   The cement/steel and other materials received from Stores/Local purchase etc.
 on any particular day, shall not be used in the work or transferred to any other
 work for 24 hours from the time of receipt at site, for physical check and verification by the Assistant Engineer. Cement already available in the Store
 should be consumed first, before issue from the new consignment. Similarly,
 new steel items should be stacked in countable shape before these are issued to facilitate physical check. The principle of first in and first out in issuing
 cement bags should be strictly followed.
+
 (e) The recovery from the contractor shall be regulated as per clause 40 of the agreement.
 
 ### Rule 19.17 {#rule-19-17}
@@ -3634,9 +3702,13 @@ and plant are issued only on execution of agreement in the form at the Annexure.
 As a matter of principle, only such plant and machinery should be issued to contractors, Government bodies, such as Municipalities or others as can be spared
 without inconvenience to the Department. The hire charges are worked out to cover
 the following elements.
+
 (a)    Ownership charges (depreciation)
+
 (b)   Operational charges (maintenance and repair).
+
 (c)   Overhead.
+
 (d)  Running charges. Fuel and lubricants for the operation at the user site are to be
 provided by the user.
 
@@ -3650,10 +3722,15 @@ before signing the agreement.
 
 The hire charges shall be recovered at the prescribed rates from and inclusive of the date the plant and machine is made over up to and inclusive of the date of, its return in
 good order excluding the transportation period to and fro worksite and unless the machine remains idle due to the following reasons:
+
 (a)  Defects in the machine.
+
 (b)  All gazetted holidays.
+
 (c)   Local holidays.
+
 (d)  Absence of operator.
+
 (e)  Rainy days: If the machine is engaged after the rain stops, hire charges for half
 day should be recovered.
 
@@ -4953,16 +5030,21 @@ its head will comprise the Assistant Engineer (along with his J.E. for laborator
 whose main job is quality assurance.
 (a) In order that the role of the Superintending Engineer / Assistant Engineer  (QA) is
 effective in the process of Quality Control, the following points are essential: -
+
 (i) The periodicity of visit of works should be such that the process control at various
 stages is possible.
+
 (ii) There should be minimum delay between inspection of work and communication of inspection information to Field formation.
+
 (iii) The Superintending Engineer/ Assistant Engineer  (QA)should carry out his tasks in work that relates operationally to the quality specifications and standards laid down
 for the work and to the control actions that can be applied to the construction
 process.  Thus, the Engineer in-charge of QA Cell should assess those aspects which
 are important to the overall quality of the finished work.
+
 (iv) The data received from Superintending Engineer/ Assistant Engineer (QA) should be
 analyzed and organized by Superintending Engineer (QA) to evaluate significant
 facts not only about the finished work but also the process leading to it.
+
 (v) The analyzed and organized data should be presented to the Field Formation in a
 form that enables them to see immediately its significance for control and necessary
 action.
@@ -4970,19 +5052,25 @@ action.
 ### Rule 36.8 {#rule-36-8}
 
 The functions of Quality Assurance Team at State level are as under:
+
 (i) Every Superintending Engineer (QA) should carry out minimum 10 visits to different
 works every month.
+
 (ii) In pre-dominantly construction division, where maintenance work exists, at least 10%
 of such visits should be of maintenance works.
+
 (iii) Superintending Engineer (QA) should prepare his programme and take approval of Chief Engineer.  The programme should be sent to site in advance of inspection.
 
 ### Rule 36.9 {#rule-36-9}
 
 During periodical visits, efforts of the Superintending Engineer/ Assistant
 Engineer (QA) should be directed at:
+
 (i) To check the quality of materials used in the work.
+
 (ii) In respect of the quality of finished items also, random checks shall be applied by the Superintending Engineer/ Assistant Engineer (QA), with the help of handy
 instruments like Impact Hammer, penetro-meter, moisture meter, etc.
+
 (iii) The Superintending Engineer/ Assistant Engineer (QA) shall also carry out a
 systematic check on the field test carried out by the Field staff during the progress
 of the work.  This is to be with particular reference to the mandatory tests laid
@@ -4991,14 +5079,18 @@ abnormal test results coming to his notice, the Superintending Engineer/ Assista
 
 Engineer (QA), with the approval of Chief Engineer, shall send samples of such
 items to the laboratory for repeat tests.
+
 (iv) The Superintending Engineer/ Assistant Engineer (QA) is to also provide
 guidance to the field staff in case of any problem relating to routine field tests.
+
 (v) Finally, on the basis of these observations with regard to the quality of works,
 general adherence to the quality control procedure and the standard of progress,
 he shall submit an overall assessment report to the Superintending Engineer of the Circle.  Superintending Engineer shall forward the report with minimum delay to
 the Sub- Division and Division.
+
 (vi) The report of the Superintending Engineer/ Assistant Engineer  (QA) while being
 comprehensive should be simple and clear so that when communicated to the field formation, the necessary control actions, become evident.
+
 (vii) In case any new technology or material is being used at a site and if any defect is
 noticed during site inspections, Superintending Engineer/ Assistant Engineer
 (QA)) shall send a report to the Chief Engineer and Principal Chief Engineer cum
@@ -5115,20 +5207,26 @@ defending the arbitration cases.
 (i) As soon as a contractor applies for arbitration, Circle Office should arrange to prepare
 a detailed history sheet containing the data regarding estimates, designs and drawing,
 NIT, agreements and substituted items, reduction statements, extension of time/notices issued under clause 2.
+
 (ii) List out important letters in respect of the issues raised by the contractor or the important notices by the contractor or the important notices issued to the contractor
 and places these originals in a separate file. In the routine file true copies of these
 documents may be placed.
+
 (iii) Keep original agreements, plans, designs including the calculations for these if
 available, and details of measurements and analysis of rates attached to the technically
 sanctioned estimates, all the Measurement Books connected with the work. Cash
 books, site order book, cement register in safe custody of Superintending Engineer
 along with the originals listed in (ii) above.
+
 (iv)   Measurement books should be closed.
+
 (v) All the files connected with the work should be properly page numbered stitched and sealed and kept by the Superintending Engineer along with the above record.
+
 (vi) If there are important situations or circumstances which are not available on the file
 but are only known to the Executive Staff, their signed statements regarding the factual information should be obtained and kept on record, as after a lapse of time,
 they may not be available for personal discussions, or they may be unable to recall
 past events.
+
 (vii)     The Superintending Engineer may call the Executive staff in charge of the work from their new stations for any information that he may need to collect by personal
 discussions but only under orders from the Chief Engineer.
 
@@ -5151,10 +5249,14 @@ negotiating the Contractor’s claim.
 
 The Superintending Engineer shall send one copy of the application of contractor to the Chief Engineer, with the under mentioned information, without waiting for a
 reference from the Chief Engineer within 15 days from the date of receipt of contractor’s application in his office.
+
 (a)   An attested copy of relevant arbitration clause.
+
 (b)  A note regarding verification of factual data furnished by the contractor in the application form.
+
 (c)  Brief comments on each claim of the Contractor while giving such comments the admissibility of the claims in the light of arbitration clause and limitation act will be
 kept in view and commented upon.
+
 (d)    Statement of counter claims of the Department if any. However, if counter claims are
 not readily enlisted or available, comments on contractor’s claims should not be
 delayed.
@@ -5347,10 +5449,15 @@ following documents should be sent invariably with all awards:
 3. A statement in the Proforma.
 
 (i) Claim no.
+
 (ii) Brief description of claim/counter claim as justified by the arbitrator.
+
 (iii) Amount of claim.
+
 (iv) Amount of award.
+
 (v) Recommendations (Superintending Engineer)
+
 (vi) Recommendations (Chief Engineer).
 
 #### Period of Limitation
@@ -5415,10 +5522,13 @@ action taken or to be taken for its defence or its successful prosecution.
 To enable him to discharge properly the responsibility that has been placed upon him
 in the matter of defence of court cases, the Superintending Engineer should observe
 the following instructions:
+
 (i) He will collect all the relevant records and compile it for the benefit of the counsel.
+
 (ii) If it is considered necessary to obtain the advice of higher authorities at any
 stage the Superintending Engineer should refer the matter immediately to the Chief Engineer for advice either personally or in writing, according to the
 needs of the occasion.
+
 (iii) All defence statements to be filed by the Superintending Engineer should be
 approved by the Chief Engineer and the Counsel before the statement is filed.
 
@@ -5477,10 +5587,13 @@ be communicated at least a day before the date of hearing.
 ### Rule 37.48 {#rule-37-48}
 
 The costs and expenses incurred on civil suits in connection with the execution of government works may be divided into three categories given below:
+
 (i) The amount of the claim for which a decree is given.
+
 (ii)   The amount of incidental costs incurred by the executing Department in connection
 with a work financed from its own Departmental head of expenditure e.g. when the Public Works Department carried out a work chargeable to the Public Works
 Heads of Expenditure, and.
+
 (iii)   The amount of incidental costs incurred by the executing Department in connection
 with a work financed from a different head of expenditure, for instance the Public
 Works Department executes a work the cost of which is debitable to the head of account other than the Public Works Heads.
@@ -6293,9 +6406,13 @@ Reg. No
 Forest Compensation
 Date of Commencement
 Others
+
 (i) Due date of completion
+
 (ii) State Share Rs.
+
 (iii) C.S.S./NLCPR/NEC/NABARD SHARE Rs.
+
 (iv) Taxs
 &
 CESS
@@ -6656,25 +6773,34 @@ execution of Civil Engineering works in the State of Sikkim, namely:-
 Gazette.
 2. Definitions
 In these rules, unless the context otherwise requires:-
+
 (a) “Contractor” means any individual or proprietorship firm/company/Co-operative
 Society registered under Society Act etc., as defined under Sub-rule (21) of rule 2
 of Sikkim Public Works Code. It also includes contractor, personal representative,
 successor, assignees; but does not include Government servant or public
 representative.
+
 (b) “Contract” means the Conditions of Contract, specifications drawings, schedule of
 quantities and rates and agreements, if completed.
+
 (c) “Class” means the grade of enlistment.
 “Enlistment Authority” means or committee of officers appointed or designated by
 the State Government as below:-
+
 (i) PCE-cum- Secretary, Roads and Bridges Department
 - Chairman
+
 (ii) PCE-cum-Secretary, Building and Housing Department
 - Member
+
 (iii) PCE-cum-Secretary, Water Security and PHE Department -Member
+
 (iv) Secretary, Irrigation and Flood Control Department
 -Member
+
 (v) PCE-cum-Secretary, Energy and Power Department
 -Member
+
 (vi) Chief Engineer (Civil), Roads and Bridges Department -Member Secretary
 (e)   “Government” means State Government of Sikkim;
 (f) “Up-gradation” means promotion of eligible contractor from one class to next
@@ -6699,24 +6825,31 @@ However, preference shall be given to local candidate. The enlisted contractors
 have to abide by all the rules.
 2. Enlistment Procedure
 (1) In case of new enlistment-
+
 (a) The contractor shall submit an application in the prescribed form in Annexure- I
 to the enlistment authority. Along with all document as per Annexure- II.
+
 (b) The book containing the enlistment rules along with the approved forms can be
 obtained from the Enlisting Authority on production of non-refundable Bank
 receipt of Rs. 500.00 (Rupees five hundred) only, duly deposited in the State
 Bank of Sikkim under Head “0059-80-800-Roads and Bridges  as cost of
 enlistment form”.
+
 (c) Incomplete applications and applications not accompanied with necessary
 documents are liable to be rejected.
+
 (d) Subject to the eligibility criteria and other conditions laid down in these rules. If
 the decision regarding enlistment is not conveyed within six months of the date
 of receipt of application for any reason it shall be deemed that the enlistment has
 not been granted.
+
 (e)  The enlistment authority shall have the right to verify independently, the details
 furnished by the contractor by way of inspecting the works done by the
 contractor and/or to get such other reports as may be considered necessary.
+
 (f)   If the enlistment authority finds the contractor suitable for enlistment, it shall
 issue the enlistment order.
+
 (g)   The decision of the enlistment authority shall be final and binding on the
 applicant.
 (2)   In case of existing enlistment, the Contractor /Firms/Co-Operative Societies etc.,
@@ -6799,9 +6932,12 @@ minimum
 experience of 3 yrs.
 Minimum Ownership required
 for:
+
 (i) Concrete mixers of full bag
 capacity-2 nos
+
 (ii) Vibrators-3nos(2needle)
+
 (iii) Truck/ Tipper -2 no
 iv) Steel centering and
 shuttering 2000sqm
@@ -6847,11 +6983,15 @@ Buildings and bridges
 
 (viii) Bull Dozer D50 and D80
 -1 each –own/hire
+
 (ix) Vibrators 2 needle -3 nos
+
 (x)  Excavator/JCB - 2 – nos-
 own/hire
+
 (xi) Diesel Roller 8/10 ton – 1
 no – own/hire
+
 (xii)   Air Compressor with
 Drilling Machine-own/hire ,
 xiii) Paver- 1no – own/hire
@@ -7033,16 +7173,20 @@ nos-own
 (iv)Vibrator Road
 Roller 20T  Capacity   -1
 no - own
+
 (v) Road Roller 80/10
 Tone  Capacity   -1 no -
 own
+
 (vi) Hot-mix Plant of
 30MT / hr- 1 no own /
 hire
+
 (vii) Steel Centering &
 Shuttering  2000sqm for
 both Buildings &
 bridges
+
 (viii) Bull Dozer D50 &
 D80 -1 each –own/hire
 (xix) Vibrators 2 needle
@@ -7065,10 +7209,12 @@ The enlistment shall be open to review by the enlistment authority and liable to
 termination, suspension or any other such actions at any time, if considered necessary,
 by the enlistment authority after issue of show cause notice.
 8.   Disqualification
+
 (a)  An individual or a firm having such individual as one of its partners who is a
 dismissed Government servant or removed from thee approved list of contractors
 or having business banned/suspended by any Government in the past or convicted
 by a Court of Law shall not be entitled for enlistment.
+
 (b)   No Engineer or any other official employed in engineering cell in the works
 Department of the Government of Sikkim is allowed to work either as contractor
 or as employee of a contractor for a period of two years after his retirement from
@@ -7077,8 +7223,10 @@ Sikkim to do so. Even after enlistment, if either the contractor or any of his
 employees is found to be a person who had not obtained the prior permission of
 the Government as aforesaid, the name of the contractor shall be removed from
 the lists of enlisted contractors and suitable legal action initiated against him.
+
 (c)  A contractor is not permitted to have enlistment in more than one category at a
 time.
+
 (d) A partner of a Firm or a Director of a company or enlisted as an individual
 contractor, cannot be a partner/director in any other enlisted firm /company.
 9.   Jurisdiction and Tendering Limits:
@@ -7122,6 +7270,7 @@ purpose, the enlistment authority shall have the power to review the approved li
 of contractors periodically.
 13.  The validity of initial enlistment of the contactor shall be for a period of three
 years.
+
 (a) It shall, however, be revalidated on merits if desired by the contractor. Only
 the contractor, who has participated in the tendering process of at least one
 work of appropriate magnitude in the State Government during the period of
@@ -7129,6 +7278,7 @@ enlistment or last revalidation period of enlistment, as the case may be shall b
 considered for revalidation. A work completed /secured as an associate
 contractor of the main contractor to whom a composite contract was/has been
 awarded, shall NOT qualify for consideration of revalidation.
+
 (b) The contractor shall apply for revalidation of his enlistment in the prescribed
 form (Annexure-VII) along-with all documents as per Annexure- IX and
 revalidation fees prescribed, so as to reach the enlistment authority at least 6
@@ -7136,6 +7286,7 @@ revalidation fees prescribed, so as to reach the enlistment authority at least 6
 be paid in the State Bank of Sikkim through a Bank Challan duly authorized
 by the Enlistment Authority. The fee shall be credited to the Revenue Head
 “0059-80-800-PW (Roads) – Fee for Renewal of Enlistment.
+
 (c) Revalidation fee shall be as follow:-
 Class
 Amount.
@@ -7360,9 +7511,13 @@ size
 Photograph
 
 (ii) Class and Category……………………………………………
+
 (iii) Enlistment authority and address……………………………
+
 (iv) Enlistment No and Date………………………………
+
 (v)  Date of validity…………………………………………………
+
 (vi) Tendering limit………………………………………………………..
 15. ENLISHMENT / UPGRADATION fee, enclosed
 Receipt.
@@ -7423,11 +7578,15 @@ applicant is the sole proprietor of the firm/ karta of
 HUF.
 (b) In case of partnership firm: /Co- operative
 (Submit attested copies)
+
 (i)  Partnership deed attested by Notary Public.
+
 (ii) Form “A” or equivalent form issued by Registrar
 of firms
+
 (iii) Form “B” or equivalent form issued by Registrar
 of firms
+
 (iv) Form “C”  or equivalent form issued by Registrar
 of firms
 (c)  In case of Private Ltd Co. Article of Association
@@ -7701,11 +7860,17 @@ For class category applied for
 YES                         NO
 14.    (a) Whether already enlisted with any other  Department.  YES                   NO
 (b) If yes give details:-
+
 (i)  Name of the Department…………………………………………
+
 (ii) Class and Category……………………………………………
+
 (iii) Enlistment authority and address……………………………
+
 (iv) Enlistment No and Date………………………………
+
 (v)  Date of validity…………………………………………………
+
 (vi) Tendering limit………………………………………………………..
 15. Enlistment revalidation fee, enclosed
 Receipt. No.
@@ -8944,17 +9109,22 @@ In every case in which by virtue of the provisions of the Sikkim Labour protecti
 Act, and Government shall be at liberty or to recover such amount or any part
 thereof by deducting it from the security deposit or from any sum due by
 Government to the contractor whether under this contract or otherwise.
+
 (i)  The Contractor must employ local people or people whose nationality is not in
 about for execution of works in Sikkim. Hiring of labourers from outside the State
 should be resorted to only when it is inevitable.
+
 (ii) The labours employed by the contractor must be of Indian Origin only.
+
 (iii) The contractor here obtain a certificate of Registration under the Sikkim Labour
 Protection Act, 2005 (20 to 2005) and the Rules made there under and contractor
 other protections of the Act and the Rules as may to time regarding materials of
 wages and others
+
 (iv)  No labour below the age of fourteen years shall be employed on the work and the
 contractor shall pay not less than the fair wages to labourer engaged by him on the
 work
+
 (v) The contractor shall comply with the provisions of the payment of Wages act,
 1936, Minimum Wages Act, 1948, Employees Labour (Regulation and Abolition)
 Act 1970, or the modifications thereof or any other laws relating thereto and the
@@ -9963,8 +10133,11 @@ for the work and quantities etc. as detailed below.
 1. Name of Work………………………….
 2. Name of Contractor ……………………
 3. Details of Stock requested for Self Procurement……………………….
+
 (a) Cement………………….
+
 (b) Steel…………………….
+
 (c) G. I. Wire……………….
 4. I shall not make extra claim for difference of cost or otherwise on this account.
 5. The Department may recover 5% storage charge as incorporated in the Analysis of
@@ -10027,22 +10200,29 @@ file
 no………………………
 nsp……………
 Terms and Conditions
+
 (i) The contractor shall procure 33 grade (conforming to 43 grade (conforming to ISI 8112) ordinary
 Portland Cement as required in the work from reputed and authorized dealers of cement,
 manufactured by ACC, Ultra Tech, JP Rewa, Vikram shri Cement, Birla Jute and Cement
 Corporation of India etc. holding license to use ISI certificate mark for their product whose name
 shall be got approved from Engineer - in- Charge.
+
 (ii) Supply of cement shall be taken in 50 kg bags bearing manufactures name and ISI marking.
 Authorized Specifications for Steel:
+
 (iii) The contractors shall procure steel reinforcement bars conforming to   IS ………. and of sizes and
 quantities specified by the Engineer- in- Charge.
 Authorized specifications for G.I. wire:-
+
 (iv) The G.I. Wire (gauge 08 BWG) should be manufactured by reputed companies and to conforming
 ISI ………..specifications.
+
 (v) The contractor is required to produce document of Tax Invoice of such purchase and should be
 verified by the Engineer – in- charge.
+
 (vi) The contractor shall not be entitled to any difference in cost of material for such purchases. No
 recovery shall be made from the contractor bill for such stock materials.
+
 (vii) The Department shall recover the 5% store charges incorporated in SOR while calculating the
 rates.
 Divisional Engineer / Superintending Engineer
@@ -10368,4 +10548,3 @@ For and on behalf of the Governor of Sikkim
 - **Official URL:** <https://drive.google.com/file/d/1Rr5zB1DU9h0fcrLIc_NdnBSO3JyweM1u/view>
 - **Last Verified:** 2026-12-17 (OCR applied: `false`)
 - **Disclaimer:** Unofficial Markdown archive. The official printed Gazette or authoritative departmental copy remains final.
-

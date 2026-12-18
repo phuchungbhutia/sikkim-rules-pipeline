@@ -122,7 +122,12 @@ It is expected that the revised 14th Edition of CSMOP, which has a lesser number
 (19) *'Docketing'* – Making of entries in the notes portion of a file about the serial number assigned to each item of correspondence (whether receipt or issue) for its identification.
 
 (20) *'File'* – a collection of papers on a specific subject, assigned a number and consisting of one or more of the following parts:
-(a) Notes; (b) Correspondence; (c) Appendices to Notes/ correspondence.
+
+(a) Notes;
+
+(b) Correspondence;
+
+(c) Appendices to Notes/ correspondence.
 
 (21) *'Fresh Receipt (FR)'* – Any subsequent receipt on a case which brings in additional information.
 
@@ -810,14 +815,21 @@ All Central Government Ministries/Departments/Offices/PSUs should have a Website
 ### Rule 64: Citizen’s/Client’s Charter {#rule-64}
 Citizen’s/Client’s Charter are required to be maintained by all the Ministries/Departments/Offices of the Government of India and the State/Union Territory Governments also and prominently display it on the Website, on a Notice Board of the Information Facilitation Centre. Citizen’s Charter is a document which represents a systematic effort to focus on the commitments of the Organization towards its Citizens in respect of the Standards of services, information, choice & consultation, non-discrimination & accessibility, redress courtesy and value for money. It is also said as a tool for facilitating delivery of services to citizens with specified standards, quality and time frame etc. with commitments of the organization towards its clients. 
 
-A good Citizen’s Charter should have the following components:- 
-(i) Vision and Mission Statement of the Organization. 
-(ii) Details of the Business transacted by the Organization. 
-(iii) Details of ‘Citizens’ or ‘Clients’. 
-(iv) Statement of service including standards, quality, time frame etc. provided to each Citizen/Client group separately and how/where to get the services. 
-(v) Details of Grievance Redress Mechanism and how to access it. 
-(vi) Expectations from the ‘Citizens’ or ‘Clients’. 
-(vii) Additional commitments such as compensation in the event of failure of service delivery. 
+A good Citizen’s Charter should have the following components:-
+
+(i) Vision and Mission Statement of the Organization.
+
+(ii) Details of the Business transacted by the Organization.
+
+(iii) Details of ‘Citizens’ or ‘Clients’.
+
+(iv) Statement of service including standards, quality, time frame etc. provided to each Citizen/Client group separately and how/where to get the services.
+
+(v) Details of Grievance Redress Mechanism and how to access it.
+
+(vi) Expectations from the ‘Citizens’ or ‘Clients’.
+
+(vii) Additional commitments such as compensation in the event of failure of service delivery.
 
 The format for preparing Citizen Charter is available on the SEVOTTAM Manual of the Department of Administrative Reforms & Public Grievances (www.darpg.in).  
 

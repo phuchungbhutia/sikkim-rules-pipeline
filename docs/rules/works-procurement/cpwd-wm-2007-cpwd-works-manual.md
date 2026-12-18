@@ -88,643 +88,643 @@ The general approach in drafting this Manual has been to assist the honest and w
 ## Contents
 CHAPTER  I  
 WORKS  
-SECTION 1 : CLASSIFICATION OF FUNCTIONS OF CPWD ................................................. 1-5  
-1.1 Functions ................................................................................................................................ 1  
-1.2 Procedures for execution of works................................................................. ................... 1  
-1.3 Classification of works.......... ................................................................................................ 1  
-1.4 Classification as per funding of works .................................................................................. 1  
-Annexure :  Extract of GFR 2005 ......................................................................................... 3  
-SECTION 2 : STAGES FOR EXECUTION OF WORKS ........................................................... 6-12  
-2.1 Pre-requisites for execution of works .................................................................................... 6  
-2.2 Works of inescapable nature.................................................................................................. 6  
-2.3 Administrative Approval........ ............................................................................................... 6  
-2.4 Expenditure Sanction ............................................................................................................. 7  
-2.5 Technical Sanction ................................................................................................................. 8  
-2.6 Appropriations and re-appropriation ..................................................................................... 9  
-2.7 ‘Pre-construction’ and ‘construction’ stages ....................................................................... 10  
-2.8 Completion of works............................................................................................................11  
-SECTION 3 : DEPOSIT WORKS ................................................................................................ 13-15  
-3.1 Definition ..............................................................................................................................13  
-3.2 Taking up of deposit works ................................................................................................. 13  
-3.3 Powers to undertake deposit works ..................................................................................... 13  
-3.4 Realization of deposits .........................................................................................................13  
-3.5 Transfer of deposits..............................................................................................................14  
-3.6 Execution of deposit works and settlement of accounts ..................................................... 14  
-SECTION 4 : PREPARATION OF ESTIMATES ...................................................................... 16-30  
-4.1 Preliminary Estimate ............................................................................................................16  
-4.2 Detailed Estimate..................................................................................................................18  
-4.3 Schedule of Rates .................................................................................................................19  
-4.4 Recasting of Estimate ...........................................................................................................20  
-4.5 Supplementary Estimate.......................................................................................................20  
-4.6 Revised Estimate ..................................................................................................................20  
-4.7 Estimates for additions and alterations ................................................................................ 20  
-4.8 Estimates for petty works .....................................................................................................21  
-4.9 Estimates for road works......................................................................................................21  
-4.10 Estimates for furniture..........................................................................................................21  
-4.11 Estimates for purchase of buildings .................................................................................... 22  
-4.12 Estimates for repairs to leased and requisitioned properties............................................... 22  
-4.13 Hiring of accommodation .................................................................................................... 22  
-4.14 Powers for hiring accommodation....................................................................................... 23  
+SECTION 1 : CLASSIFICATION OF FUNCTIONS OF CPWD
+1.1 Functions
+1.2 Procedures for execution of works
+1.3 Classification of works
+1.4 Classification as per funding of works
+Annexure :  Extract of GFR 2005
+SECTION 2 : STAGES FOR EXECUTION OF WORKS
+2.1 Pre-requisites for execution of works
+2.2 Works of inescapable nature
+2.3 Administrative Approval
+2.4 Expenditure Sanction
+2.5 Technical Sanction
+2.6 Appropriations and re-appropriation
+2.7 ‘Pre-construction’ and ‘construction’ stages
+2.8 Completion of works
+SECTION 3 : DEPOSIT WORKS
+3.1 Definition
+3.2 Taking up of deposit works
+3.3 Powers to undertake deposit works
+3.4 Realization of deposits
+3.5 Transfer of deposits
+3.6 Execution of deposit works and settlement of accounts
+SECTION 4 : PREPARATION OF ESTIMATES
+4.1 Preliminary Estimate
+4.2 Detailed Estimate
+4.3 Schedule of Rates
+4.4 Recasting of Estimate
+4.5 Supplementary Estimate
+4.6 Revised Estimate
+4.7 Estimates for additions and alterations
+4.8 Estimates for petty works
+4.9 Estimates for road works
+4.10 Estimates for furniture
+4.11 Estimates for purchase of buildings
+4.12 Estimates for repairs to leased and requisitioned properties
+4.13 Hiring of accommodation
+4.14 Powers for hiring accommodation
 Annexure 1 :  
 Assessment/Re-assessment of fair rent relating to private buildings  
-taken on lease by the Central Government Departments ...................24  
-Authority to issue rent reasonableness certificate ............................... 24  
+taken on lease by the Central Government Departments
+Authority to issue rent reasonableness certificate
 Annexure IA :  
 Model Format For Issue Of Rent Reasonableness Certificate  
 If Rent According To The Prevailing Market Rent Is Less Than  
-That As Per Recognised Principles Of Valuation. .............................. 29  
+That As Per Recognised Principles Of Valuation
 Annexure IIA :  
 Model Format For Issue Of Rent Reasonableness Certificate If Rent  
 According To The Prevailing Market Rent Is More Than As Per  
-Recognised Principles Of Valuation. ................................................... 30  
-SECTION 5 : EXECUTION OF ORIGINAL WORKS ............................................................. 31-33  
-5.1 Preliminaries..... .... ..............................................................................................................31  
-5.2 Inspection of works..............................................................................................................31  
-5.3 Deviation from architectural drawings ................................................................................ 32  
+Recognised Principles Of Valuation
+SECTION 5 : EXECUTION OF ORIGINAL WORKS
+5.1 Preliminaries
+5.2 Inspection of works
+5.3 Deviation from architectural drawings
 5.4 Critical situations  
-.... ..........................................................................................................32  
-5.5 Progress reports – submission by they contractors ............................................................. 32  
-5.6 Specialised works to be executed through specialized agencies........................................ 33  
-SECTION 6 : MISCELLANEOUS ............................................................................................... 34-37  
-6.1 Expenditure on survey work................................................................................................ 34  
-6.2 Expenditure on exhibitions .................................................................................................. 34  
-6.3 Expenditure on inauguration ............................................................................................... 34  
-6.4 Expenditure on architectural models ................................................................................... 34  
-6.5 Register of Buildings............................................................................................................34  
-6.6 Safety of buildings / structures ............................................................................................ 34  
-6.7 Disposal of Government buildings ...................................................................................... 35  
-6.8 Fixing Reserve Prices ...........................................................................................................35  
-6.9 Disposal of purely temporary structures ............................................................................. 35  
-6.10 Powers for acceptance of tenders for disposal of government buildings...........................35  
-6.11 Consultations with Department of Archaeology for new constructions ............................ 35  
-6.12 Consultation with other Departments .................................................................................. 36  
-6.13 Engagement of Private Consultants ..................................................................................... 36  
-6.14 Procedure for appointment of consultants .......................................................................... 36  
-6.15 Checking of Drawing prepared by Consultants .................................................................. 36  
-6.16 Grievances Redressal Mechanism ....................................................................................... 36  
-6.17 Maintenance of specialized E&M Systems by Manufacturers/Authorised Agencies ........37  
+
+5.5 Progress reports – submission by they contractors
+5.6 Specialised works to be executed through specialized agencies
+SECTION 6 : MISCELLANEOUS
+6.1 Expenditure on survey work
+6.2 Expenditure on exhibitions
+6.3 Expenditure on inauguration
+6.4 Expenditure on architectural models
+6.5 Register of Buildings
+6.6 Safety of buildings / structures
+6.7 Disposal of Government buildings
+6.8 Fixing Reserve Prices
+6.9 Disposal of purely temporary structures
+6.10 Powers for acceptance of tenders for disposal of government buildings
+6.11 Consultations with Department of Archaeology for new constructions
+6.12 Consultation with other Departments
+6.13 Engagement of Private Consultants
+6.14 Procedure for appointment of consultants
+6.15 Checking of Drawing prepared by Consultants
+6.16 Grievances Redressal Mechanism
+6.17 Maintenance of specialized E&M Systems by Manufacturers/Authorised Agencies
 CHAPTER II  
 WORK ACCOUNTS  
-SECTION 7 : MEASUREMENT BOOKS (MB’s)....................................................................... 38-47  
-7.1 General ................................................................................................................................. 38  
-7.2 Writing of Measurement Book ............................................................................................ 38  
-7.3 Register of Measurement Books .......................................................................................... 38  
-7.4 Transfer of Measurement Books.......................................................................................... 39  
-7.5 Recording of measurements ................................................................................................ 39  
+SECTION 7 : MEASUREMENT BOOKS (MB’s)
+7.1 General
+7.2 Writing of Measurement Book
+7.3 Register of Measurement Books
+7.4 Transfer of Measurement Books
+7.5 Recording of measurements
 7.6 Notice to the contractors before recording measurements action to be taken if he fails  
-to respond .............................................................................................................................40  
-7.7 Preparation of bill .................................................................................................................41  
-7.8 Movement of Measurement Books ...................................................................................... 41  
-7.9 Recording measurements of supply/issue/laying of steel ................................................... 41  
-7.10 Test checking of measurements........................................................................................... 42  
-7.11 Recording measurements for earth levelling work ............................................................. 44  
-7.12 Computerised Measurement Books (CMB’s) and bills to be submitted by the contractor. .....45  
-7.13 Review of Measurement Books ........................................................................................... 47  
-7.14 Loss of Measurement Books................................................................................................ 47  
-SECTION 8 : STANDARD MEASUREMENT BOOKS (SMB’s).............................................. 48-49  
-8.1 Purpose ................................................................................................................................. 48  
-8.2 Preparation and accounting of Standard Measurement Books ........................................... 48  
-8.3 Writing of Standard Measurement Books ........................................................................... 48  
-8.4 Computerised SMB’s ...........................................................................................................48  
-8.5 Check by superior officers................................................................................................... 48  
-8.6 Submission of certificates .................................................................................................... 49  
-SECTION 9 : PREPARATION AND PASSING BILLS FOR PAYMENTS ............................ 50-51  
-9.1 Preparation and passing of bills ........................................................................................... 50  
-9.2 Payment of bill .....................................................................................................................50  
-9.3 Forms of bill for payment and vouchers ............................................................................. 50  
-9.4 Authorities to pass the bills .................................................................................................. 51  
-9.5 Payment for work done........................................................................................................51  
-SECTION 10 : DOCUMENTATION OF ACCOUNTS ............................................................. 52-57  
+to respond
+7.7 Preparation of bill
+7.8 Movement of Measurement Books
+7.9 Recording measurements of supply/issue/laying of steel
+7.10 Test checking of measurements
+7.11 Recording measurements for earth levelling work
+7.12 Computerised Measurement Books (CMB’s) and bills to be submitted by the contractor
+7.13 Review of Measurement Books
+7.14 Loss of Measurement Books
+SECTION 8 : STANDARD MEASUREMENT BOOKS (SMB’s)
+8.1 Purpose
+8.2 Preparation and accounting of Standard Measurement Books
+8.3 Writing of Standard Measurement Books
+8.4 Computerised SMB’s
+8.5 Check by superior officers
+8.6 Submission of certificates
+SECTION 9 : PREPARATION AND PASSING BILLS FOR PAYMENTS
+9.1 Preparation and passing of bills
+9.2 Payment of bill
+9.3 Forms of bill for payment and vouchers
+9.4 Authorities to pass the bills
+9.5 Payment for work done
+SECTION 10 : DOCUMENTATION OF ACCOUNTS
 10.1 Bills Register  
-..............................................................................................................52  
-10.2 Contractor’s Ledger .............................................................................................................52  
+
+10.2 Contractor’s Ledger
 10.3 Register of Works  
-..............................................................................................................52  
+
 10.4 Materials Account  
-..............................................................................................................53  
+
 10.5 Cement Register  
-..............................................................................................................54  
-10.6 Hire charges of Plant and Machinery .................................................................................. 54  
-10.7 Dismantled materials account .............................................................................................. 54  
-10.8 Losses of Government assets ............................................................................................... 55  
+
+10.6 Hire charges of Plant and Machinery
+10.7 Dismantled materials account
+10.8 Losses of Government assets
 SECTION 11 : ACCOUNTING PROCEDURE FOR WORKS EXECUTED BY CPWD  
-OUTSIDE INDIA ................................................................................................ 58-61  
+OUTSIDE INDIA
 11.1 General  
-..............................................................................................................58  
-11.2 Procedure for obtaining finance to meet the expenditure ................................................... 58  
+
+11.2 Procedure for obtaining finance to meet the expenditure
 11.3 Cash Book  
-..............................................................................................................58  
-11.4 Drawal from banks ..............................................................................................................58  
-11.5 Classification of RBI drafts .................................................................................................. 58  
-11.6 Accounting and clearance of transactions relating to RBI drafts ....................................... 59  
-11.7 Accounting of expenditure on works .................................................................................. 59  
-11.8 Accounting of expenditure on establishment ..................................................................... 59  
-11.9 Cash balance with the local bank – Reconciliation statement to be prepared ...................59  
-11.10 Levy of charges for works abroad....................................................................................... 60  
-11.11 Delegation of powers ...........................................................................................................60  
-Annexure : From No. CPWA 77B ...................................................................................... 61  
-SECTION 12 : GENERAL DEPARTMENTAL CHARGES ..................................................... 62-65  
+
+11.4 Drawal from banks
+11.5 Classification of RBI drafts
+11.6 Accounting and clearance of transactions relating to RBI drafts
+11.7 Accounting of expenditure on works
+11.8 Accounting of expenditure on establishment
+11.9 Cash balance with the local bank – Reconciliation statement to be prepared
+11.10 Levy of charges for works abroad
+11.11 Delegation of powers
+Annexure : From No. CPWA 77B
+SECTION 12 : GENERAL DEPARTMENTAL CHARGES
 12.1 General  
-..............................................................................................................62  
-12.2 Rates of departmental charges ............................................................................................. 62  
-12.3 Departmental charges for preparation of plans, design and estimates ............................... 62  
-12.4 Levy of charges for works abroad....................................................................................... 63  
-12.5 Departmental charges for Fair Rent Certificate ................................................................... 64  
-12.6 Departmental charges for coal mines works and other agencies ....................................... 65  
-12.7 Departmental charges for works in Bhutan ......................................................................... 65  
-12.8 Departmental charges for works of National Capital Territory of Delhi ............................ 65  
-12.9 Departmental charges for Horticultural works .................................................................... 65  
-12.10 Departmental charges for Local bodies............................................................................... 65  
-12.11 Levy of fees by the CPWD Consultancy Services .............................................................. 65  
+
+12.2 Rates of departmental charges
+12.3 Departmental charges for preparation of plans, design and estimates
+12.4 Levy of charges for works abroad
+12.5 Departmental charges for Fair Rent Certificate
+12.6 Departmental charges for coal mines works and other agencies
+12.7 Departmental charges for works in Bhutan
+12.8 Departmental charges for works of National Capital Territory of Delhi
+12.9 Departmental charges for Horticultural works
+12.10 Departmental charges for Local bodies
+12.11 Levy of fees by the CPWD Consultancy Services
 CHAPTER III  
 CONTRACTS  
-SECTION 13 : CONTRACTS AND FORMS .............................................................................. 66-70  
-13.1 What is a contract? ..............................................................................................................66  
-13.2 Forms to be used for contracts............................................................................................. 66  
-SECTION 14 : AWARD OF WORK WITHOUT CALL OF TENDERS ................................ 71-72  
-14.1 Procedure................ .............................................................................................................71  
-14.2 Restrictions in delegated powers ......................................................................................... 71  
-14.3 Award of works to Registered Labour Co-operative Societies .......................................... 71  
+SECTION 13 : CONTRACTS AND FORMS
+13.1 What is a contract?
+13.2 Forms to be used for contracts
+SECTION 14 : AWARD OF WORK WITHOUT CALL OF TENDERS
+14.1 Procedure
+14.2 Restrictions in delegated powers
+14.3 Award of works to Registered Labour Co-operative Societies
 14.4 Award of works to contractors belonging to Schedule Castes and  
 Schedule Tribes  
-.... ..........................................................................................................72  
-SECTION 15 : PREPARATION OF TENDER DOCUMENTS ................................................ 73-76  
+
+SECTION 15 : PREPARATION OF TENDER DOCUMENTS
 15.1 Preparatory works  
-..............................................................................................................73  
-15.2 Invitation of tenders for component parts ........................................................................... 74  
-15.3 Composite tenders ..............................................................................................................74  
-15.4 Preparation of Notice Inviting Tenders ............................................................................... 76  
-SECTION 16 : PUBLICITY OF TENDERS ............................................................................... 77-81  
-16.1 Wide publicity......................................................................................................................77  
-16.2 Economy in press advertisement ......................................................................................... 77  
-16.3 Guidelines regarding publicity of tenders ........................................................................... 77  
-16.4 Duty of Head Clerk ..............................................................................................................78  
-16.5 Time limit for publicity of tenders....................................................................................... 78  
-16.6 Procedure for proper publicity of tenders ........................................................................... 78  
-16.7 Action in case of poor response to tenders ......................................................................... 79  
-16.8 Formalities for re-invitation of tenders ................................................................................ 79  
-16.9 All notices in the name of  the President ............................................................................. 79  
-16.10 Pre-bid conference ..............................................................................................................79  
+
+15.2 Invitation of tenders for component parts
+15.3 Composite tenders
+15.4 Preparation of Notice Inviting Tenders
+SECTION 16 : PUBLICITY OF TENDERS
+16.1 Wide publicity
+16.2 Economy in press advertisement
+16.3 Guidelines regarding publicity of tenders
+16.4 Duty of Head Clerk
+16.5 Time limit for publicity of tenders
+16.6 Procedure for proper publicity of tenders
+16.7 Action in case of poor response to tenders
+16.8 Formalities for re-invitation of tenders
+16.9 All notices in the name of  the President
+16.10 Pre-bid conference
 16.11 Restricted tenders  
-..............................................................................................................79  
-16.12 Tenders with two/three envelope system ............................................................................ 80  
-Annexure:  Register of NIT’s issued during the year ........................................................ 81  
-SECTION 17 : SALE OF TENDER DOCUMENTS ................................................................... 82-87  
-17.1 General...................... ..........................................................................................................82  
-17.2 Sale of tender documents for specialized jobs .................................................................... 82  
-17.3 Sale of tender documents to registered contractors (for normal works) ............................ 83  
-17.4 Supply of duplicate set of tender documents ...................................................................... 84  
-17.5 Sale of tender documents for balance works ...................................................................... 84  
-17.6 Time interval between sale of tender documents and opening of tenders .........................84  
-17.7 Scale of charges for tender documents ............................................................................... 84  
-17.8 Accounting of tender documents......................................................................................... 85  
-Annexure I :    List of specialised items/jobs for civil works ............................................ 86  
-Annexure II :   List of specialised items/jobs for electrical works .................................... 87  
-SECTION 18 : EARNEST MONEY............................................................................................. 88-90  
-18.1 Necessity for earnest money ................................................................................................ 88  
-18.2 When to be deposited?.........................................................................................................88  
-18.3 Rates of earnest money ........................................................................................................88  
+
+16.12 Tenders with two/three envelope system
+Annexure:  Register of NIT’s issued during the year
+SECTION 17 : SALE OF TENDER DOCUMENTS
+17.1 General
+17.2 Sale of tender documents for specialized jobs
+17.3 Sale of tender documents to registered contractors (for normal works)
+17.4 Supply of duplicate set of tender documents
+17.5 Sale of tender documents for balance works
+17.6 Time interval between sale of tender documents and opening of tenders
+17.7 Scale of charges for tender documents
+17.8 Accounting of tender documents
+Annexure I :    List of specialised items/jobs for civil works
+Annexure II :   List of specialised items/jobs for electrical works
+SECTION 18 : EARNEST MONEY
+18.1 Necessity for earnest money
+18.2 When to be deposited?
+18.3 Rates of earnest money
 18.4 Mode of deposit  
-..............................................................................................................88  
-18.5 Refund of earnest money .....................................................................................................88  
-18.6 Earnest money is not security deposit ................................................................................. 89  
-18.7 Earnest money stipulation in work/supply to be awarded after call of quotations ............89  
-18.8 Forfeiture of earnest money ................................................................................................. 89  
-SECTION 19 : RECEIPT, OPENING AND ACCEPTANCE OF TENDERS ....................... 91-100  
+
+18.5 Refund of earnest money
+18.6 Earnest money is not security deposit
+18.7 Earnest money stipulation in work/supply to be awarded after call of quotations
+18.8 Forfeiture of earnest money
+SECTION 19 : RECEIPT, OPENING AND ACCEPTANCE OF TENDERS
 19.1 Receipt of tenders  
-..............................................................................................................91  
-19.2 Scrutiny of tenders ..............................................................................................................92  
-19.3 Processing of tenders ...........................................................................................................94  
-19.4 Acceptance of tenders..........................................................................................................94  
-19.5 Re-invitation of tenders........................................................................................................97  
-19.6 Central Works Board............................................................................................................97  
-Annexure I  : Sample letter of acceptance of tender.......................................................... 99  
-Annexure II : Sample letter for commencement of work ................................................100  
-SECTION 20 : SECURITY DEPOSIT AND PERFORMANCE GUARANTEE................. 101-107  
-20.1 Performance Guarantee......................................................................................................101  
+
+19.2 Scrutiny of tenders
+19.3 Processing of tenders
+19.4 Acceptance of tenders
+19.5 Re-invitation of tenders
+19.6 Central Works Board
+Annexure I  : Sample letter of acceptance of tender
+Annexure II : Sample letter for commencement of work
+SECTION 20 : SECURITY DEPOSIT AND PERFORMANCE GUARANTEE
+20.1 Performance Guarantee
 20.2 Security deposit  
 ..................................................................................................................  
-20.3 Forms of Security Deposit ................................................................................................. 101  
-20.4 Repayment/Retransfer of Security Deposit .......................................................................104  
-20.5 FDR’s as Security Deposit ................................................................................................. 105  
-Annexure: Form of Performance Guarantee/Bank Guarantee Bond ...............................106  
+20.3 Forms of Security Deposit
+20.4 Repayment/Retransfer of Security Deposit
+20.5 FDR’s as Security Deposit
+Annexure: Form of Performance Guarantee/Bank Guarantee Bond
 SECTION 21 : REFUND OF SECURITY DEPOSIT AND PERFORMANCE GUARANTEE 108-109  
-21.1 Conditions for refund of security deposit and performance guarantee ............................108  
-21.2 Refund of security deposit in cases of delay in final bill..................................................108  
-21.3 Effecting of recoveries .......................................................................................................109  
-21.4 Time limit on claims for refund of security deposit ..........................................................109  
-21.5 Refund of security deposit regarding specialized items of work .....................................109  
+21.1 Conditions for refund of security deposit and performance guarantee
+21.2 Refund of security deposit in cases of delay in final bill
+21.3 Effecting of recoveries
+21.4 Time limit on claims for refund of security deposit
+21.5 Refund of security deposit regarding specialized items of work
 21.6 Divisional Accountant’s responsibility for prompt refund of  
-security deposit..............................................................................................................109  
-SECTION 22 : ESSENTIAL FEATURES OF AGREEMENTS/CONTRACTS .................. 110-114  
-22.1 General principles and guidelines .....................................................................................110  
-22.2 Execution of agreements.................................................................................................... 110  
-22.3 Supply of copies of contracts to contractors .....................................................................111  
-22.4 Certification and safe custody of agreements ...................................................................111  
-22.5 Weeding out of old agreements .........................................................................................112  
-22.6 Supplementary agreements ................................................................................................ 112  
-22.7 Completion of Agreements ................................................................................................ 113  
-Annexure : Proforma for weeding out and destruction of old agreements .....................114  
-SECTION 23 : EXTRA, SUBSTITUTED AND DEVIATED ITEMS OF WORK .............. 115-116  
+security deposit
+SECTION 22 : ESSENTIAL FEATURES OF AGREEMENTS/CONTRACTS
+22.1 General principles and guidelines
+22.2 Execution of agreements
+22.3 Supply of copies of contracts to contractors
+22.4 Certification and safe custody of agreements
+22.5 Weeding out of old agreements
+22.6 Supplementary agreements
+22.7 Completion of Agreements
+Annexure : Proforma for weeding out and destruction of old agreements
+SECTION 23 : EXTRA, SUBSTITUTED AND DEVIATED ITEMS OF WORK
 23.1 Deviations  
-............................................................................................................115  
-23.2 Extra/Substituted Items ......................................................................................................115  
-23.3 Determination of rates for deviated/extra/substituted items .............................................116  
-23.4 Measurements for inadmissible items ...............................................................................116  
+
+23.2 Extra/Substituted Items
+23.3 Determination of rates for deviated/extra/substituted items
+23.4 Measurements for inadmissible items
 23.5 Rates for extra items allowing overheads on stipulated material supplied to contractor.116  
-SECTION 24 : SITE ORDER BOOKS AND INSPECTION REGISTERS ......................... 117-119  
-24.1 Maintenance of Site Order Books ......................................................................................117  
-24.2 Maintenance of Inspection Register ..................................................................................118  
-Annexure : Inspection Register.........................................................................................119  
-SECTION 25 : ISSUE OF MATERIALS TO CONTRACTORS .......................................... 120-125  
+SECTION 24 : SITE ORDER BOOKS AND INSPECTION REGISTERS
+24.1 Maintenance of Site Order Books
+24.2 Maintenance of Inspection Register
+Annexure : Inspection Register
+SECTION 25 : ISSUE OF MATERIALS TO CONTRACTORS
 25.1 Issue of materials  
-............................................................................................................120  
-25.2 Issue of materials when not stipulated ..............................................................................121  
-25.3 Issue and recovery of cost of Materials.............................................................................122  
-25.4 Issue rates and recovery of cost.........................................................................................123  
-25.5 Return of surplus materials ................................................................................................ 124  
-25.6 Instructions regarding storage of cement in godowns ......................................................125  
-25.7 Issue of next half day’s cement requirements ...................................................................125  
-SECTION 26 : MATERIALS ARRANGED BY THE CONTRACTOR .............................. 126-128  
-26.1 Special conditions for cement ............................................................................................ 126  
-26.2 Special conditions for steel ................................................................................................ 127  
-26.3 Removal of rejected/sub-standard materials .....................................................................128  
-26.4 Periodical checking of cement........................................................................................... 128  
-SECTION 27 : ISSUE OF TOOLS AND PLANT ................................................................... 129-130  
-27.1 Conditions for issue ...........................................................................................................129  
-27.2 Calculation of hire charges ................................................................................................ 129  
-27.3 Recovery of hire charges ................................................................................................... 129  
-SECTION 28 : EXTENSION OF TIME AND COMPENSATION FOR DELAY .............. 131-134  
+
+25.2 Issue of materials when not stipulated
+25.3 Issue and recovery of cost of Materials
+25.4 Issue rates and recovery of cost
+25.5 Return of surplus materials
+25.6 Instructions regarding storage of cement in godowns
+25.7 Issue of next half day’s cement requirements
+SECTION 26 : MATERIALS ARRANGED BY THE CONTRACTOR
+26.1 Special conditions for cement
+26.2 Special conditions for steel
+26.3 Removal of rejected/sub-standard materials
+26.4 Periodical checking of cement
+SECTION 27 : ISSUE OF TOOLS AND PLANT
+27.1 Conditions for issue
+27.2 Calculation of hire charges
+27.3 Recovery of hire charges
+SECTION 28 : EXTENSION OF TIME AND COMPENSATION FOR DELAY
 28.1 General principles  
-............................................................................................................131  
-28.2 Requirements of clause 5 ................................................................................................... 131  
-28.3 Powers of officers for grant of extension of time..............................................................131  
-28.4 Grant of extension of time without application .................................................................131  
-28.5 Form of application for extension of time .........................................................................132  
-28.6 Action on belated application for extension of time .........................................................132  
-28.7 Recording of hindrances .................................................................................................... 132  
-28.8 Processing cases of extension of time ...............................................................................133  
-28.9 Extension of time without levy of compensation..............................................................133  
-28.10 Compensation under clause 2 ............................................................................................ 133  
-28.11 Section 74 of the Indian Contract Act, 1872.....................................................................133  
-28.12 Proforma for intimating compensation under clause 2 .....................................................133  
-Annexure : Proforma For Hindrance Register ..................................................................134  
-SECTION 29 : PAYMENTS TO CONTRACTORS ............................................................... 135-138  
-29.1 Requirement of clause 7 .................................................................................................... 135  
+
+28.2 Requirements of clause 5
+28.3 Powers of officers for grant of extension of time
+28.4 Grant of extension of time without application
+28.5 Form of application for extension of time
+28.6 Action on belated application for extension of time
+28.7 Recording of hindrances
+28.8 Processing cases of extension of time
+28.9 Extension of time without levy of compensation
+28.10 Compensation under clause 2
+28.11 Section 74 of the Indian Contract Act, 1872
+28.12 Proforma for intimating compensation under clause 2
+Annexure : Proforma For Hindrance Register
+SECTION 29 : PAYMENTS TO CONTRACTORS
+29.1 Requirement of clause 7
 29.2 Final payments  
-............................................................................................................135  
-29.3 Time schedule for payment of bills ...................................................................................135  
-29.4 Inspection of works and issue of completion certificate...................................................136  
-29.5 Payment through bank .......................................................................................................137  
-29.6 Deduction of income tax at source ....................................................................................137  
-29.7 Deduction of VAT and cess (Building and other Worker’s Cess Act 1996) ...................138  
-SECTION 30 : PAYMENT FOR SUB-STANDARD WORK ................................................ 139-142  
-30.1 Avoidance of sub-standard work.......................................................................................139  
-30.2 Acceptance of sub-standard work .....................................................................................139  
+
+29.3 Time schedule for payment of bills
+29.4 Inspection of works and issue of completion certificate
+29.5 Payment through bank
+29.6 Deduction of income tax at source
+29.7 Deduction of VAT and cess (Building and other Worker’s Cess Act 1996)
+SECTION 30 : PAYMENT FOR SUB-STANDARD WORK
+30.1 Avoidance of sub-standard work
+30.2 Acceptance of sub-standard work
 Annexure I  :  
 Specimen of Letter by the Executive Engineer to the contractor for  
-provisional reduction in rate for sub-standard work .............................141  
+provisional reduction in rate for sub-standard work
 Annexure II  : Specimen of letter of contractor’s acceptance of provisional reduction  
-of rate for sub-standard work .................................................................142  
-SECTION 31 : ADVANCE PAYMENTS................................................................................. 143-146  
-31.1 Advance payment for work done and measured ..............................................................143  
-31.2 Advance payment for work done but not measured.........................................................143  
+of rate for sub-standard work
+SECTION 31 : ADVANCE PAYMENTS
+31.1 Advance payment for work done and measured
+31.2 Advance payment for work done but not measured
 31.3 Advance payment to private firms/autonomous bodies for chemical analysis and  
-testing of materials. ............................................................................................................144  
-31.4 Secured advances...............................................................................................................144  
+testing of materials
+31.4 Secured advances
 31.5 Grant of mobilization advance to the contractors for executing capital intensive works 144  
-31.6 Grant of advance for plant and machinery and for shuttering material ...........................145  
-SECTION 32 : GENERAL GUIDANCE FOR OPERATION OF CONTRACT CLAUSES.... 147-158  
-32.1 Clause 2 of CPWD Forms No. 7 & 8 and clause 16 of the CPWD Form No. 12 ............147  
-32.2 Clause 2A of CPWD Forms No. 7 and 8 (Incentive for early completion) .....................147  
-32.3 Clause 3 of CPWD Forms No. 7 and 8 and clause 17 of CPWD Form No. 12 ...............148  
-32.4 Clause 3A of CPWD Forms No. 7 and 8 (Closure of the contract)..................................148  
-32.5 Clause 5 of Form No. CPWD 7 and 8 clause 4 of Form No. CPWD 9 ............................148  
-32.6 Clause 7 of Form No. CPWD 7 and 8 ...............................................................................150  
-32.7 Clause 8 of Form No. CPWD 7 and 8 ...............................................................................150  
-32.8 Clause 10(C) of Form No. CPWD 7 and 8........................................................................151  
-32.9 Clause 10(CA) of Form No. CPWD 7 and 8 .....................................................................151  
-32.10 Clause 10(CC) of Form No. CPWD 7 and 8 .....................................................................152  
-32.11 Clause 12 of Forms No. CPWD 7 and 8 ...........................................................................154  
-32.12 Clause 16 of Forms No. CPWD 7 and 8 ...........................................................................155  
-32.13 Clause 21 of Forms No. CPWD 7 and 8 and clause 20 of Form No. CPWD 12 .............155  
-32.14 Clause 36 of Forms No. CPWD 7 and 8 ...........................................................................156  
-32.15 Clause 42 of Forms No. CPWD 7 and 8 ...........................................................................156  
-Annexure : Specimen Notice ............................................................................................ 158  
+31.6 Grant of advance for plant and machinery and for shuttering material
+SECTION 32 : GENERAL GUIDANCE FOR OPERATION OF CONTRACT CLAUSES
+32.1 Clause 2 of CPWD Forms No. 7 & 8 and clause 16 of the CPWD Form No. 12
+32.2 Clause 2A of CPWD Forms No. 7 and 8 (Incentive for early completion)
+32.3 Clause 3 of CPWD Forms No. 7 and 8 and clause 17 of CPWD Form No. 12
+32.4 Clause 3A of CPWD Forms No. 7 and 8 (Closure of the contract)
+32.5 Clause 5 of Form No. CPWD 7 and 8 clause 4 of Form No. CPWD 9
+32.6 Clause 7 of Form No. CPWD 7 and 8
+32.7 Clause 8 of Form No. CPWD 7 and 8
+32.8 Clause 10(C) of Form No. CPWD 7 and 8
+32.9 Clause 10(CA) of Form No. CPWD 7 and 8
+32.10 Clause 10(CC) of Form No. CPWD 7 and 8
+32.11 Clause 12 of Forms No. CPWD 7 and 8
+32.12 Clause 16 of Forms No. CPWD 7 and 8
+32.13 Clause 21 of Forms No. CPWD 7 and 8 and clause 20 of Form No. CPWD 12
+32.14 Clause 36 of Forms No. CPWD 7 and 8
+32.15 Clause 42 of Forms No. CPWD 7 and 8
+Annexure : Specimen Notice
 SECTION 33 : FAIR WAGE CLAUSE AND CPWD CONTRACTOR’S LABOUR  
-REGULATIONS.............................................................................................. 159-161  
-33.1 Provision of Act.... ............................................................................................................159  
-33.2 Acts/Omissions.............. .................................................................................................... 159  
-33.3 Fair wages............. ............................................................................................................159  
-33.4 Responsibilities of field officers ........................................................................................160  
-33.5 Responsibilities of contractor............................................................................................. 160  
-33.6 Deduction to be made from contractor’s bills ...................................................................160  
-33.7 Procedure in case of accidents to contract labour .............................................................161  
-SECTION 34 : RULES FOR ENLISTMENT OF CONTRACTORS ................................... 162-166  
-34.1 General.................... ..........................................................................................................162  
-34.2 Dismissed Govt/Servants cannot be enlisted.....................................................................162  
-34.3 Composite category ...........................................................................................................162  
-34.4 Concessions to SC/ST contractors .....................................................................................162  
-34.5 Availability of Enlistment/Revalidation Forms .................................................................162  
-34.6 Inspection of works............................................................................................................162  
+REGULATIONS
+33.1 Provision of Act
+33.2 Acts/Omissions
+33.3 Fair wages
+33.4 Responsibilities of field officers
+33.5 Responsibilities of contractor
+33.6 Deduction to be made from contractor’s bills
+33.7 Procedure in case of accidents to contract labour
+SECTION 34 : RULES FOR ENLISTMENT OF CONTRACTORS
+34.1 General
+34.2 Dismissed Govt/Servants cannot be enlisted
+34.3 Composite category
+34.4 Concessions to SC/ST contractors
+34.5 Availability of Enlistment/Revalidation Forms
+34.6 Inspection of works
 34.7 Inspection Teams  
-............................................................................................................162  
-34.8 Advisory Committee ..........................................................................................................163  
+
+34.8 Advisory Committee
 34.9 Scrutiny of cases  
-............................................................................................................164  
-34.10 Endorsement of copy of ‘letter of acceptance of tender’..................................................164  
+
+34.10 Endorsement of copy of ‘letter of acceptance of tender’
 34.11 Time schedule for completion and submission of Annual confidential report of  
-contractors (ACRC)...........................................................................................................164  
-34.12 Change in jurisdiction and Enlistment authority ...............................................................164  
-34.13 Registers of Enlisted Contractors .......................................................................................164  
-Annexure : Proforma for Inspection Report .....................................................................166  
-SECTION 35 : ARBITRATION AND LITIGATION CASES .............................................. 167-183  
-35.1 Dispute Redressal Committee ............................................................................................ 167  
-35.2 Application of arbitration clause 25 of standard contract form ........................................167  
-35.3 Application for appointment of Arbitrator ........................................................................168  
-35.4 Preparation for arbitration cases ........................................................................................168  
-35.5 Processing of contractor’s application ..............................................................................169  
-35.6 Appointment of Arbitrator ................................................................................................. 169  
-35.7 Action subsequent to appointment of Arbitrator...............................................................169  
-35.8 Engagement of lawyers other than Department Counsel..................................................170  
-35.9 Engagement of Departmental Counsel (Junior/Senior/Standing/Private).........................170  
-35.10 Techno-Legal Units............................................................................................................171  
+contractors (ACRC)
+34.12 Change in jurisdiction and Enlistment authority
+34.13 Registers of Enlisted Contractors
+Annexure : Proforma for Inspection Report
+SECTION 35 : ARBITRATION AND LITIGATION CASES
+35.1 Dispute Redressal Committee
+35.2 Application of arbitration clause 25 of standard contract form
+35.3 Application for appointment of Arbitrator
+35.4 Preparation for arbitration cases
+35.5 Processing of contractor’s application
+35.6 Appointment of Arbitrator
+35.7 Action subsequent to appointment of Arbitrator
+35.8 Engagement of lawyers other than Department Counsel
+35.9 Engagement of Departmental Counsel (Junior/Senior/Standing/Private)
+35.10 Techno-Legal Units
 35.11 Production of official documents before Court/Arbitrator and claiming ‘Privilege  
-concerning the same’ .........................................................................................................171  
-35.12 Default of a party...... .........................................................................................................172  
-35.13 Issue of award ........ ...........................................................................................................172  
-35.14 Filing of award........ ...........................................................................................................172  
-35.15 Acceptance/Challenge of award ........................................................................................173  
-35.16 Setting aside of the award .................................................................................................. 174  
-35.17 Award amount not to be deposited in court ......................................................................175  
-35.18 Period of Limitation ...........................................................................................................175  
-35.19 Court cases........................... ............................................................................................. 176  
-35.20 Judgment in Court cases .................................................................................................... 177  
-35.21 Law charges on civil suits .................................................................................................. 177  
-35.22 General......................... .....................................................................................................178  
-35.23 Jurisdiction of Courts .........................................................................................................179  
-Annexure  I   : Notice for appointment of Arbitrator .....................................................180  
+concerning the same’
+35.12 Default of a party
+35.13 Issue of award
+35.14 Filing of award
+35.15 Acceptance/Challenge of award
+35.16 Setting aside of the award
+35.17 Award amount not to be deposited in court
+35.18 Period of Limitation
+35.19 Court cases
+35.20 Judgment in Court cases
+35.21 Law charges on civil suits
+35.22 General
+35.23 Jurisdiction of Courts
+Annexure  I   : Notice for appointment of Arbitrator
 Annexure  II  : Specimen form of undertaking to be obtained from the contractor on  
-stamped paper for acceptance of award ................................................181  
+stamped paper for acceptance of award
 Annexure  III : Specimen letter asking for undertaking from the contractor for  
-acceptance of award ...............................................................................182  
+acceptance of award
 Annexure  IV : Quarterly statement showing position of pending arbitration  
-cases (numbers only) for the quarter ending .........................................183  
+cases (numbers only) for the quarter ending
 CHAPTER IV  
 STORES  
-SECTION 36 : ACQUISITION OF STORES ......................................................................... 184-185  
-36.1 Classification of stores .......................................................................................................184  
-36.2 Reserved stock/stores .........................................................................................................184  
-36.3 Road metal.............. ...........................................................................................................185  
-36.4 Tools and Plant.............. .................................................................................................... 185  
-36.5 Special Tools and Plant ......................................................................................................185  
-SECTION 37 : PURCHASES OF STORES............................................................................. 186-190  
-37.1 Bulk purchases.......... ........................................................................................................186  
-37.2 Central stores........... ..........................................................................................................186  
-37.3 Procedure for Purchase of Materials..................................................................................186  
-37.4 Delegation of Powers for purchase of materials ...............................................................187  
-37.5 Realistic Procurement ........................................................................................................187  
-37.6 Purchase through DGS&D................................................................................................. 187  
-37.7 Direct Demanding Officers ................................................................................................ 187  
-37.8 Precautions on drafting of indents .....................................................................................188  
-37.9 Financial sanction........ ......................................................................................................188  
-37.10 Careful filling of the indent form .......................................................................................189  
-37.11 Cancellations and change in the indent.............................................................................189  
-37.12 Delay in supplies................................................................................................................189  
-37.13 Inspection of stores ordered through DGS&D ..................................................................190  
-37.14 Purchase of Plant and Machinery ......................................................................................190  
-37.15 Advance Payments............................................................................................................ 190  
-SECTION 38 : PAYMENT FOR THE SUPPLIES ................................................................. 191-192  
-38.1 General...................... ........................................................................................................191  
-38.2 Payments against rate contract orders and insurance charges ..........................................191  
-38.3 Payment for steel & iron .................................................................................................... 191  
-38.4 Payment for cement ...........................................................................................................191  
-38.5 Short/non-receipt of stores ................................................................................................. 191  
-38.6 Advance payments for purchase of stores ........................................................................191  
-SECTION 39 : INSURANCE .................................................................................................... 193-194  
-39.1 General...................... ........................................................................................................193  
-39.2 Inland transit insurance ......................................................................................................193  
-39.3 Insurance of imported stores in transit ..............................................................................194  
-SECTION 40 : LOSSES OR DAMAGES OF/TO STORES ................................................... 195-198  
-40.1 Booking of stores...... .........................................................................................................195  
-40.2 Taking delivery of consignment ........................................................................................195  
-40.3 Responsibility for loss in transit.........................................................................................196  
-Annexure : Draft specimen for additional conditions in the carriage contract ...............198  
-SECTION 41 : RECEIPT OF STORES ........................................................................................... 199  
-SECTION 42 : SAFE CUSTODY OF STORES ..............................................................................200  
-SECTION 43 : ISSUE OF STORES ......................................................................................... 201-203  
-43.1 Preparation of indents ........................................................................................................201  
-43.2 Issue of materials from stores/Central Stores ....................................................................201  
-43.3 Issue of materials to contractors ........................................................................................203  
-SECTION 44 : DISPOSAL OF SURPLUS STORES ......................................................................204  
-44.1 Excessive stocking of stores .............................................................................................. 204  
-44.2 Transfer to other Divisions/Departments...........................................................................204  
-44.3 Disposal of surplus stores .................................................................................................. 204  
-44.4 Sale of stores to private parties ..........................................................................................204  
-SECTION 45 : LOSSES ON STORES AND THEIR WRITE OFF ...................................... 205-206  
-45.1 Unserviceable stores ..........................................................................................................205  
-45.2 Losses of stock .............................. .................................................................................205  
-45.3 Losses relating to DGS&D contracts .................................................................................205  
-45.4 Powers to write off ............... ............................................................................................ 206  
-45.5 Expeditious disposal of obsolete/surplus/unserviceable stores/ T&P items .....................206  
-SECTION 46 : STOCK TAKING.....................................................................................................207  
-46.1 Physical verification of stores ............................................................................................ 207  
-46.2 Physical verification of MAS account and dismantled materials account ..........................207  
-46.3 Physical verification of T&P .............................................................................................. 207  
-46.4 Report on physical verification..........................................................................................207  
+SECTION 36 : ACQUISITION OF STORES
+36.1 Classification of stores
+36.2 Reserved stock/stores
+36.3 Road metal
+36.4 Tools and Plant
+36.5 Special Tools and Plant
+SECTION 37 : PURCHASES OF STORES
+37.1 Bulk purchases
+37.2 Central stores
+37.3 Procedure for Purchase of Materials
+37.4 Delegation of Powers for purchase of materials
+37.5 Realistic Procurement
+37.6 Purchase through DGS&D
+37.7 Direct Demanding Officers
+37.8 Precautions on drafting of indents
+37.9 Financial sanction
+37.10 Careful filling of the indent form
+37.11 Cancellations and change in the indent
+37.12 Delay in supplies
+37.13 Inspection of stores ordered through DGS&D
+37.14 Purchase of Plant and Machinery
+37.15 Advance Payments
+SECTION 38 : PAYMENT FOR THE SUPPLIES
+38.1 General
+38.2 Payments against rate contract orders and insurance charges
+38.3 Payment for steel & iron
+38.4 Payment for cement
+38.5 Short/non-receipt of stores
+38.6 Advance payments for purchase of stores
+SECTION 39 : INSURANCE
+39.1 General
+39.2 Inland transit insurance
+39.3 Insurance of imported stores in transit
+SECTION 40 : LOSSES OR DAMAGES OF/TO STORES
+40.1 Booking of stores
+40.2 Taking delivery of consignment
+40.3 Responsibility for loss in transit
+Annexure : Draft specimen for additional conditions in the carriage contract
+SECTION 41 : RECEIPT OF STORES
+SECTION 42 : SAFE CUSTODY OF STORES
+SECTION 43 : ISSUE OF STORES
+43.1 Preparation of indents
+43.2 Issue of materials from stores/Central Stores
+43.3 Issue of materials to contractors
+SECTION 44 : DISPOSAL OF SURPLUS STORES
+44.1 Excessive stocking of stores
+44.2 Transfer to other Divisions/Departments
+44.3 Disposal of surplus stores
+44.4 Sale of stores to private parties
+SECTION 45 : LOSSES ON STORES AND THEIR WRITE OFF
+45.1 Unserviceable stores
+45.2 Losses of stock
+45.3 Losses relating to DGS&D contracts
+45.4 Powers to write off
+45.5 Expeditious disposal of obsolete/surplus/unserviceable stores/ T&P items
+SECTION 46 : STOCK TAKING
+46.1 Physical verification of stores
+46.2 Physical verification of MAS account and dismantled materials account
+46.3 Physical verification of T&P
+46.4 Report on physical verification
 CHAPTER V  
 BUDGET  
-SECTION 47 : BUDGET........... ............................................................................................... 208-218  
-47.1 General ................. ............................................................................................................208  
-47.2 Definitions............................... .........................................................................................208  
-47.3 Budget Heads of CPWD .................................................................................................... 209  
-47.4 Preparation of Budget for CPWD ......................................................................................211  
-Annexure I  :    Plan/Non-Plan Residential/Non-Residential ...........................................217  
-Annexure II :    Plan/Non-Plan Residential/Non-Residential ..........................................218  
-SECTION 48 : SAVINGS, EXCESSES AND SUPPLEMENTARY DEMANDS .............. 219-222  
-48.1 Surrenders of savings .........................................................................................................219  
-48.2 Supplementary demands .................................................................................................... 219  
-48.3 Appropriation Account ......................................................................................................219  
-48.4 Re-appropriation..... ...........................................................................................................220  
-48.5 Restrictions on appropriations/re-appropriations ..............................................................220  
-48.6 Powers to re-appropriate .................................................................................................... 221  
-48.7 Supplementary Grant .........................................................................................................221  
-SECTION 49 : DISTRIBUTION OF GRANTS ...................................................................... 223-224  
-49.1 Allotment of funds ............................ ...............................................................................223  
-49.2 Review of Grants.... ...........................................................................................................223  
-49.3 Control of expenditure .......................................................................................................224  
-SECTION 50 : RECONCILIATION OF ACCOUNTS.......................................................... 225-226  
-SECTION 51 : REGULARISATION OF EXCESS ........................................................................227  
-51.1 Avoiding of Excess ............................................................................................................227  
-51.2 Sanctions to regularize excesses ........................................................................................227  
+SECTION 47 : BUDGET
+47.1 General
+47.2 Definitions
+47.3 Budget Heads of CPWD
+47.4 Preparation of Budget for CPWD
+Annexure I  :    Plan/Non-Plan Residential/Non-Residential
+Annexure II :    Plan/Non-Plan Residential/Non-Residential
+SECTION 48 : SAVINGS, EXCESSES AND SUPPLEMENTARY DEMANDS
+48.1 Surrenders of savings
+48.2 Supplementary demands
+48.3 Appropriation Account
+48.4 Re-appropriation
+48.5 Restrictions on appropriations/re-appropriations
+48.6 Powers to re-appropriate
+48.7 Supplementary Grant
+SECTION 49 : DISTRIBUTION OF GRANTS
+49.1 Allotment of funds
+49.2 Review of Grants
+49.3 Control of expenditure
+SECTION 50 : RECONCILIATION OF ACCOUNTS
+SECTION 51 : REGULARISATION OF EXCESS
+51.1 Avoiding of Excess
+51.2 Sanctions to regularize excesses
 CHAPTER VI  
 QUALITY OF WORKS  
-SECTION 52 : CHIEF TECHNICAL EXAMINER’S ORGANISATION........................... 228-231  
-52.1 Functions........................................................................................................................... 228  
-52.2 Returns............................. ................................................................................................. 228  
-52.3 Inspection by CTE ................................. .........................................................................228  
-52.4 Recoveries of overpayments pointed out by the CTE ......................................................229  
+SECTION 52 : CHIEF TECHNICAL EXAMINER’S ORGANISATION
+52.1 Functions
+52.2 Returns
+52.3 Inspection by CTE
+52.4 Recoveries of overpayments pointed out by the CTE
 Annexure I :  
 Statement showing the quarterly progress of original works for the  
-quarter ending .........................................................................................230  
+quarter ending
 Annexure II :  
 Statement showing the quarterly progress of supply/purchase contracts  
-for the quarter ending .............................................................................230  
+for the quarter ending
 Annexure III : List of Documents considered essential for inspections by CTE and  
-which may be called for examination of a work ...................................231  
-SECTION 53 : QUALITY ASSURANCE AND TECHNICAL AUDIT WING................... 232-258  
-53.1 Introduction.................... ................................................................................................... 232  
-53.2 Quality Assurance Plan ......................................................................................................232  
-53.3 Methods statement .................................. ........................................................................232  
-53.4 Responsibility for Quality Assurance ................................................................................233  
-53.5 Quality Assurance set up ................................................................................................... 233  
-53.6 Organisational set up of Quality Assurance Unit ..............................................................233  
-53.7 Responsibilities of the construction staff and Engineer-in-charge ...................................233  
-53.8 Quality Assurance team at Circle level .............................................................................235  
-53.9 Action by SE on AE (QA) Report .....................................................................................236  
-53.10 Regional Q.A. units and their functions ............................................................................236  
-53.11 The role and functions of Q.A. units under the Region....................................................236  
-53.12 The Core Wing and its functions .......................................................................................237  
-53.13 Calender of returns....................................... ...................................................................237  
-53.14 Issue of Inspection Reports by Core Wing/Regional TLCQA units.................................238  
+which may be called for examination of a work
+SECTION 53 : QUALITY ASSURANCE AND TECHNICAL AUDIT WING
+53.1 Introduction
+53.2 Quality Assurance Plan
+53.3 Methods statement
+53.4 Responsibility for Quality Assurance
+53.5 Quality Assurance set up
+53.6 Organisational set up of Quality Assurance Unit
+53.7 Responsibilities of the construction staff and Engineer-in-charge
+53.8 Quality Assurance team at Circle level
+53.9 Action by SE on AE (QA) Report
+53.10 Regional Q.A. units and their functions
+53.11 The role and functions of Q.A. units under the Region
+53.12 The Core Wing and its functions
+53.13 Calender of returns
+53.14 Issue of Inspection Reports by Core Wing/Regional TLCQA units
 and follow-up action  
-53.15 Action in Divisions on the Inspection Report of Core Wing/Regional QA unit ..............239  
-53.16 Action in Circle Office on Inspection Reports of QA units ..............................................239  
-53.17 Responsibility for quality ................................................................................................... 240  
-53.18 Field testing laboratories .................................................................................................... 240  
-53.19 Central laboratory............... ............................................................................................... 240  
-53.20 Outside/Independent Testing Facilities .............................................................................240  
-Annexure I     : List of Equipment for field testing laboratory........................................241  
-Annexure II   : Field testing instruments .........................................................................243  
-Annexure III : Proforma For Mandatory Tests To Be Attached With Running Bills ........244  
-Annexure IV  : Check Lists For Various Items ...............................................................245  
+53.15 Action in Divisions on the Inspection Report of Core Wing/Regional QA unit
+53.16 Action in Circle Office on Inspection Reports of QA units
+53.17 Responsibility for quality
+53.18 Field testing laboratories
+53.19 Central laboratory
+53.20 Outside/Independent Testing Facilities
+Annexure I     : List of Equipment for field testing laboratory
+Annexure II   : Field testing instruments
+Annexure III : Proforma For Mandatory Tests To Be Attached With Running Bills
+Annexure IV  : Check Lists For Various Items
 Annexure V   : Central Public Works Department Proforma For Quality Control  
-Inspection By Circle Office QA Team ..............................................249  
-Annexure VI  : Quarterly Statement Of Works ...............................................................252  
+Inspection By Circle Office QA Team
+Annexure VI  : Quarterly Statement Of Works
 Annexure VII : Proforma For Preparing Observations By core Wing/Regional QA  
-Units.................................................................................................... 253  
-Annexure VIII: Responsibility for quality...... ..................................................................256  
+Units
+Annexure VIII: Responsibility for quality
 CHAPTER VII  
 SECTION 54 : DEPARTMENTALISATION OF ACCOUNTS-AGs INSPECTION AND INTERNAL  
 AUDIT BY CHIEF  CONTROLLER OF ACCOUNTS ATTACHED TO MINISTRY  
-(PERTAINING TO CPWD) ............................................................................. 259-270  
-54.1 General......................... .....................................................................................................259  
-54.2 Chief Accounting Authority .............................................................................................. 259  
-54.3 Accounts formation of Central CPWD ..............................................................................260  
-54.4 Procedure regarding accounts in respect of Divisional offices ........................................260  
-54.5 Post-Check by Accounts Officers ......................................................................................260  
-54.6 Compilation of accounts .................................................................................................... 260  
-54.7 Final consolidation and submission of accounts...............................................................260  
-54.8 CPWD organization ...........................................................................................................261  
-54.9 AG/Director of Audit inspection........................................................................................261  
-54.10 Central Audit................... .................................................................................................. 261  
-54.11 Inspection ............................................. ..........................................................................261  
-54.12 Inspection Reports............. ................................................................................................ 262  
-54.13 Removal of objections .......................................................................................................262  
-54.14 Control Register.............................. .................................................................................263  
-54.15 Time limit for disposal .......................................................................................................264  
-54.16 Procedure in Circle office .................................................................................................. 264  
+(PERTAINING TO CPWD)
+54.1 General
+54.2 Chief Accounting Authority
+54.3 Accounts formation of Central CPWD
+54.4 Procedure regarding accounts in respect of Divisional offices
+54.5 Post-Check by Accounts Officers
+54.6 Compilation of accounts
+54.7 Final consolidation and submission of accounts
+54.8 CPWD organization
+54.9 AG/Director of Audit inspection
+54.10 Central Audit
+54.11 Inspection
+54.12 Inspection Reports
+54.13 Removal of objections
+54.14 Control Register
+54.15 Time limit for disposal
+54.16 Procedure in Circle office
 54.17 Guidelines for Internal Audit of the Departmental Accounts Organisations issued  
-by Controller General of Accounts....................................................................................265  
+by Controller General of Accounts
 Annexure I :  
 Register Showing Particulars of Paid Vouchers Furnished to Internal/  
-Statutory Audit Parties ............................................................................270  
+Statutory Audit Parties
 Annexure II :  
 Register to watch settlement of Audit objections included in the Test  
-Audit Notes ............................................................................................. 270  
+Audit Notes
 CHAPTER VIII  
-SECTION 55 : PUBLIC ACCOUNTS COMMITTEE ........................................................... 271-276  
-55.1 General........................... ................................................................................................... 271  
-55.2 Scope of functions.......... ................................................................................................... 271  
-55.3 Role of Comptroller and Auditor General .........................................................................272  
-55.4 Draft Audit Para................................................................................................................272  
-55.5 Action required to be taken in Zonal/Circle/Divisional offices ........................................272  
-55.6 Production of documents to Audit .....................................................................................273  
-55.7 Audit Report............. .........................................................................................................273  
-55.8 Time Limit for Disposal of Audit Report ..........................................................................274  
-55.9 Presenting the case before the P.A.C. ...............................................................................275  
-55.10 Time limit for examination of a case by the P.A.C. ..........................................................275  
-55.11 Memorandum for P.A.C..................................................................................................... 275  
+SECTION 55 : PUBLIC ACCOUNTS COMMITTEE
+55.1 General
+55.2 Scope of functions
+55.3 Role of Comptroller and Auditor General
+55.4 Draft Audit Para
+55.5 Action required to be taken in Zonal/Circle/Divisional offices
+55.6 Production of documents to Audit
+55.7 Audit Report
+55.8 Time Limit for Disposal of Audit Report
+55.9 Presenting the case before the P.A.C
+55.10 Time limit for examination of a case by the P.A.C
+55.11 Memorandum for P.A.C
 55.12 Audit Paras regarding disciplinary action taken against officers responsible for  
-irregularities etc. ................................................................................................................. 275  
-55.13 Written minutes of important meetings where decisions are taken .................................. 276  
-55.14 Procedure for obtaining legal advice................................................................................. 276  
-Appendix 1 Financial Powers Delegated to CPWD Officers .................................................... 277  
-Appendix 2 Proformae ............................................................................................................... 287  
-Appendix 3 Letter of Acceptance of Deposit Works ................................................................ 297  
+irregularities etc
+55.13 Written minutes of important meetings where decisions are taken
+55.14 Procedure for obtaining legal advice
+Appendix 1 Financial Powers Delegated to CPWD Officers
+Appendix 2 Proformae
+Appendix 3 Letter of Acceptance of Deposit Works
 Appendix 4 Proforma For Particulars To Be Furnished By Administrative Departments  
 When Initiating Building Projects Which Are To Be Executed By The CPWD .. 299  
-Appendix 5 Revised Scale of Plinth Area.................................................................................. 314  
-Appendix 6 History Sheet of Estimate ....................................................................................... 316  
-Appendix 7 Details of Measurements ........................................................................................ 317  
-Appendix 8 Abstract of Cost - Original Estimate ...................................................................... 318  
+Appendix 5 Revised Scale of Plinth Area
+Appendix 6 History Sheet of Estimate
+Appendix 7 Details of Measurements
+Appendix 8 Abstract of Cost - Original Estimate
 Appendix 9 Abstract of Original And Revised Estimates With Explanations of Difference  
-in Quantities And Rates ......................................................................................... 319  
-Appendix 10    Proforma For Write Off of Lost MB’s ................................................................ 320  
-Appendix 11   Authorities Empowered to Prepare, Verify and Pass the Bills ........................... 321  
-Appendix 12   Bill Book of.......... The Division for the Year .................................................... 322  
-Appendix 13   Register of Dismantled Materials ........................................................................ 323  
+in Quantities And Rates
+Appendix 10    Proforma For Write Off of Lost MB’s
+Appendix 11   Authorities Empowered to Prepare, Verify and Pass the Bills
+Appendix 12   Bill Book of.......... The Division for the Year
+Appendix 13   Register of Dismantled Materials
 Appendix 14   Statement Showing the Rates of Departmental Charges Leviable on CPWD  
-Works  and their Break-up.................................................................................. 324  
-Appendix 15   Departmental Charges for Coal Mines Works .................................................... 325  
-Appendix 16   Fees for Consultancy Services ............................................................................ 326  
-Appendix 17   Standard Schedule of Contract Periods for Buildings Works ............................ 327  
-Appendix 18   General Guidelines For Fixing Requirement of Techinal Staff For A Work ..... 328  
-Appendix 19   Speciman of Press Notice to be Issued As A Combined Advertisement ........... 330  
-Appendix 20   Guidelines For Fixing Eligibility Criteria For Two/Three Envelope System ..... 331  
-Appendix 21   Application Form ................................................................................................. 344  
-Appendix 22   Sample Guarantee Bond ...................................................................................... 345  
-Appendix 23   Time Schedule for Scrutiny of Tenders .............................................................. 346  
-Appendix 24   Memo Forwarding Tenders to Central Works Board ......................................... 347  
+Works  and their Break-up
+Appendix 15   Departmental Charges for Coal Mines Works
+Appendix 16   Fees for Consultancy Services
+Appendix 17   Standard Schedule of Contract Periods for Buildings Works
+Appendix 18   General Guidelines For Fixing Requirement of Techinal Staff For A Work
+Appendix 19   Speciman of Press Notice to be Issued As A Combined Advertisement
+Appendix 20   Guidelines For Fixing Eligibility Criteria For Two/Three Envelope System
+Appendix 21   Application Form
+Appendix 22   Sample Guarantee Bond
+Appendix 23   Time Schedule for Scrutiny of Tenders
+Appendix 24   Memo Forwarding Tenders to Central Works Board
 Appendix 25   Guarantee to be Executed by Contractors for Removal of Defects  
-After Completion in Respect of Water Proofing Works .................................... 350  
-Appendix 26   Form of Supplementary Agreement .................................................................... 351  
-Appendix 27   Sample Form for Site Orders Book ..................................................................... 352  
-Appendix 28   Cement Register ................................................................................................... 353  
-Appendix 29   Form of Application by the Contractor for Seeking Extension of Time............ 354  
-Appendix 30   Proforma for Extension of Time ......................................................................... 356  
+After Completion in Respect of Water Proofing Works
+Appendix 26   Form of Supplementary Agreement
+Appendix 27   Sample Form for Site Orders Book
+Appendix 28   Cement Register
+Appendix 29   Form of Application by the Contractor for Seeking Extension of Time
+Appendix 30   Proforma for Extension of Time
 Appendix 31   Proforma for Intimating the Contractor regarding Levy of  
-Compensation under Clause 2 ............................................................................ 357  
-Appendix 32   Show Cause Notice under Clause 3 of the Agreement ...................................... 358  
-Appendix 33   Notice on Final Action under Clause 3 of the Agreement ................................. 359  
-Appendix 34   Rules for Enlistment of Contractors in CPWD, 2005 ......................................... 360  
+Compensation under Clause 2
+Appendix 32   Show Cause Notice under Clause 3 of the Agreement
+Appendix 33   Notice on Final Action under Clause 3 of the Agreement
+Appendix 34   Rules for Enlistment of Contractors in CPWD, 2005
 Annexure-I:  
-Application for Enlistment as Contractor ............................................................ 367  
-Annexure-II:   Documents attached for Enlistment..................................................................... 369  
+Application for Enlistment as Contractor
+Annexure-II:   Documents attached for Enlistment
 Annexure-III:  (1) In case of enlistment- Works Completed, in Progress & Secured During the Last  
 Five Years or (2) In case of revalidation- List of Works Complete, in Progress &  
-Secured During Last Enlistment/Revalidation Period ...................................... 370  
-Annexure-IV:  Client’s Certificate Reg. Performance of Contractor .......................................... 371  
-Annexure-V:   Form of Banker’s Certificate From a Scheduled Bank....................................... 372  
+Secured During Last Enlistment/Revalidation Period
+Annexure-IV:  Client’s Certificate Reg. Performance of Contractor
+Annexure-V:   Form of Banker’s Certificate From a Scheduled Bank
 Annexure-VI:  For Change of Constitution List of Documents/Information  
-required to be submitted ..................................................................................... 373  
-Annexure-VII: Confidential Performance Report of Contractor (ACRC) .................................. 374  
-Annexure-VIII :Application for Revalidation of Enlistment ...................................................... 376  
-Annexure-IX:  Documents attached for Revalidation ................................................................. 378  
+required to be submitted
+Annexure-VII: Confidential Performance Report of Contractor (ACRC)
+Annexure-VIII :Application for Revalidation of Enlistment
+Annexure-IX:  Documents attached for Revalidation
 Annexure-X:    Calculation Sheet For Evaluation of Contractor’s Performance in CPWD  
-For Revalidation .................................................................................................. 379  
-Appendix 35   Model Form of Letter of Appointment of Arbitrator .......................................... 396  
+For Revalidation
+Appendix 35   Model Form of Letter of Appointment of Arbitrator
 Appendix 36   Model Form of Letter of Appointment of Substitute Arbitrator due to Transfer  
-or Vacation of Offfice by the Arbitrator ............................................................ 397  
-Appendix 37   Register of Materials at Site Accounts ................................................................ 398  
-Appendix 38 Rules for Conducting Departmental Auction ...................................................... 399  
-Appendix 39 Performa for Maintaining Record of Conducting Departmental Auction .......... 401  
-Appendix 40 Estimate for Establishment Charges .................................................................... 402  
-Appendix 41  Revenue Receipts...................................................................................................... 403  
+or Vacation of Offfice by the Arbitrator
+Appendix 37   Register of Materials at Site Accounts
+Appendix 38 Rules for Conducting Departmental Auction
+Appendix 39 Performa for Maintaining Record of Conducting Departmental Auction
+Appendix 40 Estimate for Establishment Charges
+Appendix 41  Revenue Receipts
 Appendix 42  Estimates of Foreign Grants Concerning The……… ……….Ministry/ ..................  
-Department of ………............................................................................................... 404  
-Appendix 43  Estimates of Interest Receipts & Loan Repayments ................................................ 405  
+Department of
+Appendix 43  Estimates of Interest Receipts & Loan Repayments
 Appendix 44  Statement of Accepted Estimates of Plan Expenditure of Ministry/Department of 406  
 Appendix 45  Register of Observation Memos received from the Chief  
-Technical Examiner .................................................................................................. 407  
+Technical Examiner
 Appendix 46  Register showing overpayment assessed/pointed out by C.T.E.  
-Organisation and subsequent recoveries effected .................................................... 408  
+Organisation and subsequent recoveries effected
 Appendix 47  List of various Records which are Examined by Inspection Party  
-during Local Inspection ............................................................................................ 409  
+during Local Inspection
 Appendix 48  Proforma of the Control Register to be Maintained in the  
-Divisional Office to watch disposal of Audit Inspection Reports ........................... 411  
+Divisional Office to watch disposal of Audit Inspection Reports
 Appendix 49  Proforma of Abstract of the Control Register to be Maintained in  
-the Divisional Office to watch disposal of Audit Inspection Reports ..................... 412  
+the Divisional Office to watch disposal of Audit Inspection Reports
 
 ## Changes made in Works Manual — at a glance
 **Section 1**: Works
@@ -991,14 +991,18 @@ Rule 134. Review of Projects : After a project costing Rupees ten crores or abov
 
 #### 2.1 Pre-requisites for execution of works {#para-2-1}
 
-(1) There are four main stages as follows in the execution of a work:  
-(i)   Administrative approval  
-(ii)  Expenditure sanction  
-(iii) Technical sanction  
+(1) There are four main stages as follows in the execution of a work:
+
+(i)   Administrative approval
+
+(ii)  Expenditure sanction
+
+(iii) Technical sanction
+
 (iv) Availability of funds.  
 (2) No work should normally be commenced or any liability thereon incurred until an administrative  
 approval has been obtained, a properly prepared detailed estimate has been technically sanctioned  
-and where necessary expenditure sanction has been accorded and allotment of funds made.  
+and where necessary expenditure sanction has been accorded and allotment of funds made.
 
 #### 2.2 Works of inescapable nature (Ref. rule 129 (2) of GFR-2005) {#para-2-2}
 
@@ -2509,7 +2513,13 @@ Payment for work done or supplies made on running account should be made periodi
 
 (3) The Contractors’ Ledger should be written up and maintained up-to-date.
 
-(4) The Ledger accounts should be closed and balanced monthly. The closing balance of each personal account should be detailed so as to show in respect of each separate work or account (stock or purchases) the amount outstanding, if any, under each of the three suspense accounts i.e. (i) Advance payments (ii) Secured Advances and (iii) Other transactions.
+(4) The Ledger accounts should be closed and balanced monthly. The closing balance of each personal account should be detailed so as to show in respect of each separate work or account (stock or purchases) the amount outstanding, if any, under each of the three suspense accounts i.e.
+
+(i) Advance payments
+
+(ii) Secured Advances and
+
+(iii) Other transactions.
 
 (5) The Divisional Accountant is responsible for correctness of entries in the Contractors’ Ledger and balances at the closing of the month. All the personal accounts in the Ledger should be examined to see that:
 
@@ -3640,11 +3650,15 @@ Any tender form which is issued either for sale or for office use should be issu
 
 #### 17.7 Scale of charges for tender documents {#para-17-7}
 
-(1) The following will be the scale of charges for the sale of tender forms to contractors:—  
-(a) Works costing upto Rs.1 lakh: ……………………………………….…  Rs.150  
-(b) Works costing between Rs.1 lakh and Rs.50 lakhs………………….   Rs. 500  
-(c) Works costing more than Rs.50 lakhs and upto Rs.2 crore…....…….. Rs.1000  
-(d) Works costing above Rs.2 crores: ………………………………...…... Rs.1500  
+(1) The following will be the scale of charges for the sale of tender forms to contractors:—
+
+(a) Works costing upto Rs.1 lakh: ……………………………………….…  Rs.150
+
+(b) Works costing between Rs.1 lakh and Rs.50 lakhs………………….   Rs. 500
+
+(c) Works costing more than Rs.50 lakhs and upto Rs.2 crore…....…….. Rs.1000
+
+(d) Works costing above Rs.2 crores: ………………………………...…... Rs.1500
 
 (2) Authorities competent to approve NIT’s have got the discretion to add to the prices mentioned above any additional cost of drawing to be supplied along with tender documents depending on the labour actually involved in their preparation.
 
@@ -3710,9 +3724,12 @@ roofing.
 (25) Water treatment plants.  
 (26) Structural glazing work,  
 (27) Fiber glass doors.  
-(28) Stone works such as:  
-(a) Ashlar stone masonry work.  
-(b) Stone jali work.  
+(28) Stone works such as:
+
+(a) Ashlar stone masonry work.
+
+(b) Stone jali work.
+
 (c) Italian marble work.  
 (29) Pre-fabricated structures and portable units such as sentry posts, toilets, temporary office or  
 residential accommodation, etc.  
@@ -3730,7 +3747,7 @@ residential accommodation, etc.
 (41) Signages  
 (42) Stainless steel Water tanks  
 (43) *Bamboo work  
-*Applicable for works in and around Delhi only.  
+*Applicable for works in and around Delhi only.
 
 ```text
 Annexure II
@@ -6839,10 +6856,14 @@ months   months
 
 #### 36.1 Classification of stores {#para-36-1}
 
-(1) The stores of the Central PWD are divided into the following classes:  
-(i) Stores or general stores;  
-(ii) Tools and plant;  
-(iii) Road metal; and  
+(1) The stores of the Central PWD are divided into the following classes:
+
+(i) Stores or general stores;
+
+(ii) Tools and plant;
+
+(iii) Road metal; and
+
 (iv) Material charged direct to works.  
 (2) The Tools and Plant of a Division are further divided into following kinds:  
 (a) General or ordinary tools and plant, i.e. those required for the general use of the Division.  
@@ -6851,7 +6872,7 @@ months   months
 Head “Tools and Plant’’ under the Head “2059 Public Works’’, whereas similar charges of class  
 (b) are borne by the work concerned. In both cases, the cost is charged in the accounts against  
 sanctioned estimates in the same way as expenditure on works, though for the purpose of sanction,  
-it is treated as expenditure on Tools and Plant.  
+it is treated as expenditure on Tools and Plant.
 
 #### 36.2 Reserved stock/stores {#para-36-2}
 
@@ -7506,7 +7527,13 @@ The budget is prepared under various Heads of Account depending upon the nature 
 
 47.3.1 Main Heads: For expenditure on all non-residential buildings in respect of (a) functions/organizations falling under “General Services”, except India Security Press, Currency Notes Press, Bank Note Press, Security Paper Mill and Mints, and (b) all general purpose office and administrative buildings,  irrespective of the functions they relate to. The capital expenditure on functional buildings relating to  “General Services”, i.e. police station, court buildings, would be classified under Sub-Major Head “Other Buildings” under this Major Head. All major (original) works/projects relating to Government residential buildings, i.e. General Pool accommodation, police housing, etc. All major (original works) related to labour &  employment All major (original works) related to shipping Capital Outlay on Public Works - Office buildings construction Capital Outlay on Housing Capital Outlay on Labour & Employment Capital Outlay on Shipping 1. Capital Expenditure budget
 
-2. Revenue Expenditure Budget Major Head  2059 – Public Works Minor Head Direction and Administration All expenditure on “Direction”, “Execution”, “Architectural Planning”, “Structural Planning” etc. for which distinct sub-heads may be opened. Construction All Minor (original) works relating to non-residential general purpose office and administrative buildings falling under “General Services”. All expenditure on temporary structure whether falling under the of “Major works”, or “Minor works” could becategory classified under “Other expenses”. Maintenance and Repairs All expenditure on maintenance or repairs of all non- residential buildings, whether functional or adminis- trative. No distinction to be made between “Ordinary repairs” and “Special repairs”. Lease charges All expenditure on (a) Rates and taxes (Municipal) in respect of non-residential buildings, (b) Rent paid by CPWD for non-residential buildings leased for their own use, and (c) Rent paid by CPWD for non- residential buildings hired, requisitioned or leased by them for requirements of other departments. Workshops The expenditure on Establishment of PW Workshops, Plant and Machinery, and their maintenance, etc. Machinery and Equipment All expenditure on purchase and repairs of “Tools and Plant” for execution of various works of capital and revenue nature. Suspense All expenditure on account of purchase of materials required for stock to be ultimately charged to works. Expenditure on “Miscellaneous Works Advances” and “Workshop Suspense” for manufacturing oper- ations in departmental workshops for ultimate transfer
+2. Revenue Expenditure Budget Major Head  2059 – Public Works Minor Head Direction and Administration All expenditure on “Direction”, “Execution”, “Architectural Planning”, “Structural Planning” etc. for which distinct sub-heads may be opened. Construction All Minor (original) works relating to non-residential general purpose office and administrative buildings falling under “General Services”. All expenditure on temporary structure whether falling under the of “Major works”, or “Minor works” could becategory classified under “Other expenses”. Maintenance and Repairs All expenditure on maintenance or repairs of all non- residential buildings, whether functional or adminis- trative. No distinction to be made between “Ordinary repairs” and “Special repairs”. Lease charges All expenditure on
+
+(a) Rates and taxes (Municipal) in respect of non-residential buildings,
+
+(b) Rent paid by CPWD for non-residential buildings leased for their own use, and
+
+(c) Rent paid by CPWD for non- residential buildings hired, requisitioned or leased by them for requirements of other departments. Workshops The expenditure on Establishment of PW Workshops, Plant and Machinery, and their maintenance, etc. Machinery and Equipment All expenditure on purchase and repairs of “Tools and Plant” for execution of various works of capital and revenue nature. Suspense All expenditure on account of purchase of materials required for stock to be ultimately charged to works. Expenditure on “Miscellaneous Works Advances” and “Workshop Suspense” for manufacturing oper- ations in departmental workshops for ultimate transfer
 
 (debits) to works concerned. 3. Revenue Expenditure Budget Major Head 2216 – Housing Minor Head Government residential buildings Expenditure on Minor (original) works on Government – “Construction” residential buildings Government residential buildings For all expenditure on maintenance and repairs of Maintenance and Repairs Government residential buildings. “Ordinary Repairs” and “Special Repairs” to be shown under distinct sub-heads as “Special Repairs” add to the capital cost of the buildings and thus be a determining factor in assessing the “Standard Rent” of the building. Rates and Taxes (Municipal) are to be provided under it. Government residential For all expenditure on lease charges paid by the buildings - Lease charges CPWD in respect of residential accommodation hired, requisitioned or leased by them Government residential For all expenditure on table fans, refrigerators, buildings - Furnishings furniture, etc. provided for residences being maintained by the Government.
 
@@ -8227,9 +8254,12 @@ Annexure - III
 List of documents considered essential for inspections by CTE and which may be  
 called for examination of a work  
 [Reference para 52.3(1)]  
-(1) (a) Press Cuttings, including extended dates, if any  
-(i) For pre-qualification of architects/consultants.  
-(ii) For pre-qualifications of contractors.  
+(1) (a) Press Cuttings, including extended dates, if any
+
+(i) For pre-qualification of architects/consultants.
+
+(ii) For pre-qualifications of contractors.
+
 (iii) Call of tenders.  
 (b) Register of sale of tenders,  
 (c) Register of opening of tender.  
@@ -8237,9 +8267,12 @@ called for examination of a work
 Preliminary estimate.  
 (3) Copy of detailed estimate and its technical sanction by competent technical authority.  
 (4) Approved N.I.T. (Notice Inviting Tenders) in original.  
-(5) Rejected tenders and comparative statements for :  
-(a) Selection of architects/consultants.  
-(b) Short-listing or pre-qualification of tenders.  
+(5) Rejected tenders and comparative statements for :
+
+(a) Selection of architects/consultants.
+
+(b) Short-listing or pre-qualification of tenders.
+
 (c) Other tenders.  
 (6) Justification statement and corresponding notings in support of tenders/offers accepted.  
 (7) Details of negotiations, if any, made before acceptance of tenders.  
@@ -8262,7 +8295,7 @@ execution in the work along with analysis of rates.
 (21) Hindrance Register.  
 (22) Office correspondence files and inspection notes, if any, issued by inspecting officers.  
 (23) Complaint records, if any.  
-(24) Any other documents relevant to the works.  
+(24) Any other documents relevant to the works.
 
 ### Section 53: QUALITY ASSURANCE AND TECHNICAL AUDIT WING
 
@@ -8302,23 +8335,36 @@ The implementation of Quality Assurance  in the field will require close co-oper
 
 #### 53.7 Responsibilities of the construction staff and Engineer-in-charge {#para-53-7}
 
-The broad responsibilities of the field staff and the Engineer-in-charge will be as under:  
-(i) To ensure that materials duly approved by the competent authority are used in the work.  
-(ii) Wherever necessary the Executive Engineer shall approve the sources for respective materials.  
+The broad responsibilities of the field staff and the Engineer-in-charge will be as under:
+
+(i) To ensure that materials duly approved by the competent authority are used in the work.
+
+(ii) Wherever necessary the Executive Engineer shall approve the sources for respective materials.
+
 (iii) Samples of materials should be approved by the Executive Engineer and signed by him and the  
-contractor and preserved till the end of the project.  
+contractor and preserved till the end of the project.
+
 (iv) Samples of various materials, fittings to be used shall be approved well in advance and displayed  
-at sites of works with make and name of the manufacturer/supplier.  
+at sites of works with make and name of the manufacturer/supplier.
+
 (v) As early as possible after award of work full-scale sample should be prepared for repetitive items.  
 Such samples should be approved by the Executive Engineer with regard to their specifications,  
-execution, performance and aestheitics. Some examples are:  
-(a) Frames and shutters for door windows  
-(b) Water supply, drainage and sanitary lines and fittings  
-(c) External and internal finishing  
-(d) Flooring, including levels and slopes and dado  
-(e) Electrical switch board/electrical fittings/points  
-(f) Door/window fittings  
-(g) Kitchen  
+execution, performance and aestheitics. Some examples are:
+
+(a) Frames and shutters for door windows
+
+(b) Water supply, drainage and sanitary lines and fittings
+
+(c) External and internal finishing
+
+(d) Flooring, including levels and slopes and dado
+
+(e) Electrical switch board/electrical fittings/points
+
+(f) Door/window fittings
+
+(g) Kitchen
+
 (h) Sample quarter for residential areas  
 (i) Sample unit like corridors, toilet, room in case of non-residential areas.  
 (j) Various types of service pipes  
@@ -8326,7 +8372,7 @@ execution, performance and aestheitics. Some examples are:
 (l) Window grills with or without coolers and  AC’s  
 (m)False ceiling  
 (n) Fire fighting pipes and fittings, conduit networks, including cable ducts and cable galleries  
-(o) Shafts.  
+(o) Shafts.
 
 (vi) To ensure that all the mandatory field and laboratory tests as laid down in the specifications are carried out at appropriate time and materials failing to conform to the required specifications are promptly rejected and removed from site.
 
@@ -11387,12 +11433,17 @@ structures provided.
 (b) (i)  Total cost of the work  
 (ii) Comparison of total cost with respect to provision in preliminary estimate.  
 Part II - Materials  
-16. Soling stone  
-(a) Total quantity.  
-(b) Name of quarry.  
+16. Soling stone
+
+(a) Total quantity.
+
+(b) Name of quarry.
+
 (c) Distance of quarry from site (Does scheduled rate for supply of soling stone indicate this lead?  If  
-not, has provision been made for extra lead?)  
-(d) Market rate at quarry.  
+not, has provision been made for extra lead?)
+
+(d) Market rate at quarry.
+
 (e) Prevalent carriage charges.  
 17. Stone ballast  
 (a) Total quantity  
@@ -11411,7 +11462,7 @@ not, has provision been made for extra lead?)
 (b) Arrangements for procurement.  
 21. Pipes  
 (a) Total quantity.  
-(b) Arrangements for procurement.  
+(b) Arrangements for procurement.
 
 ```text
 22. Tools and Plants

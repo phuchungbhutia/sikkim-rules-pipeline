@@ -98,12 +98,17 @@ New Delhi
 ### Rule 1: INTRODUCTION {#rule-1}
 
 1.1 
-The audit of the Panchayati Raj Institutions and the Urban Local Bodies includes audit of: 
-(i) Receipts and Expenditure from various sources 
-(ii) Classification 
+The audit of the Panchayati Raj Institutions and the Urban Local Bodies includes audit of:
+
+(i) Receipts and Expenditure from various sources
+
+(ii) Classification
+
 (iii) Receipts and Payments Account (for institutions which keep accounts on cash basis), Income and Expenditure Account, Balance Sheet and other subsidiary accounts kept by these Bodies.
-(iv) Utilization of Grants & Loans given by Governments to Local bodies for specific purposes. 
-(v) Stores and stock accounts kept by these Bodies. 
+
+(iv) Utilization of Grants & Loans given by Governments to Local bodies for specific purposes.
+
+(v) Stores and stock accounts kept by these Bodies.
 
 1.2 
 The Audit Institutions entrusted with responsibility of audit of Local Bodies, derive their duties and powers mainly from Articles 243-J and 243-Z of the Constitution of India, which expect the States to make provision by legislation for maintenance of accounts by the Panchayati Raj Institutions and the Urban Local Bodies and their audit. Various States' have passed necessary legislation for maintenance of accounts and audit of local bodies. The audit mandate thus originates in a legislative statute by State Governments. In most of the States the Director, Local Fund Audit or similar authority is vested with the authority for audit of accounts of the panchayats and the municipalities. As per the recommendations of the XIth Finance Commission and the Guidelines for Utilization of Local Bodies grants issued by Ministry of Finance, Govt. of India, the C & AG of India is responsible for exercising control and supervision over the proper maintenance of accounts and their audit for all 3 levels of PRIs/ULBs. 
@@ -133,9 +138,12 @@ The auditing standards of the Supreme Audit Institution of India (SAI) have been
 
 4.3 
 The auditing standards can be broadly considered under three headings:
-(a) General Standards 
-(b) Field Standards 
-(c) Reporting Standards 
+
+(a) General Standards
+
+(b) Field Standards
+
+(c) Reporting Standards
 
 4.4 
 The general standards define the basic professional needs of the Auditor, and are concerned with his relationship to the audited body. The Field standards regulate the audit examination, the steps or action that the Audit Institution and the Auditor have to follow in conducting or managing audit work. What the Auditor has to say at the end of the audit is governed by reporting standards. 
@@ -158,11 +166,15 @@ In general terms, a matter may be judged material if knowledge of it would be li
 Materiality is often considered in terms of value but the inherent nature of an item or a group of items may also render a matter material, as for example, mandatory disclosure requirements of statutes regardless of the amounts involved. 
 
 5.6 
-In addition to materiality by value and by nature, a matter may be material because of the context in which it occurs, for example, considering an item relating to: 
-(i) The overall view given to the financial information; 
-(ii) The total of which it forms a part; 
-(iii) The corresponding amount in previous years; 
-(iv) Associated terms. 
+In addition to materiality by value and by nature, a matter may be material because of the context in which it occurs, for example, considering an item relating to:
+
+(i) The overall view given to the financial information;
+
+(ii) The total of which it forms a part;
+
+(iii) The corresponding amount in previous years;
+
+(iv) Associated terms.
 
 5.7 
 The Audit Institution applies its own judgment to the diverse situations that arise in the course of auditing. 
@@ -204,17 +216,25 @@ Audit Institution shall advise the appropriate authorities for the promulgation 
 The general auditing standards define the basic professional needs of the auditor and the need for the Auditor to be aware of his responsibilities and develop necessary skills and tasks, so that the audit assignment is performed efficiently and economically. The general standards describe the qualifications of the auditor and the Audit Institutions (AI - Director Local Fund Audit, Examiner Local Fund, Accountant General or any other statutory audit authority) so that they may carry out the tasks related to the field and the reporting standards in a competent and effective manner. 
 
 1.2 
-The general auditing standards include standards, which apply both to the Auditors and to the Audit Institutions, and standards, which are meant for Audit Institutions. The standards common to Auditors and Audit Institutions are: 
-(a) The Auditor and the Audit Institutions must be independent. 
-(b) The Auditor and the Audit Institutions must possess the required competence. 
+The general auditing standards include standards, which apply both to the Auditors and to the Audit Institutions, and standards, which are meant for Audit Institutions. The standards common to Auditors and Audit Institutions are:
+
+(a) The Auditor and the Audit Institutions must be independent.
+
+(b) The Auditor and the Audit Institutions must possess the required competence.
+
 (c) The Auditor and the Audit Institutions must exercise due care and concern in complying with these auditing standards. This embraces due care in planning, specifying, gathering and evaluating evidence, and in reporting findings, conclusions and recommendations.
 
 1.3 
-The general auditing standards for the Audit Institutions are that they should adopt policies and procedures to: 
-(a) Recruit personnel with suitable qualifications.  
-(b) Develop and train employees to enable them to perform their tasks effectively, and to define the basis for the advancement of Auditors and other staff. 
-(c) Prepare manuals and other written guidance notes and instructions concerning the conduct of audits. 
+The general auditing standards for the Audit Institutions are that they should adopt policies and procedures to:
+
+(a) Recruit personnel with suitable qualifications.
+
+(b) Develop and train employees to enable them to perform their tasks effectively, and to define the basis for the advancement of Auditors and other staff.
+
+(c) Prepare manuals and other written guidance notes and instructions concerning the conduct of audits.
+
 (d) Support the skills and experience available within the Audit Institutions and identify the skills which are absent; provide a good distribution of skills to auditing tasks and assign a sufficient number of persons for the audit; and have proper planning and supervision to achieve its goals at the required level of due care and concern.
+
 (e) Review the efficiency and effectiveness of internal standards and procedures.
 
 ### Rule 2: INDEPENDENCE {#rule-II-2}
@@ -314,15 +334,19 @@ Competent, relevant and reasonable evidence should be obtained to support the Au
 The following paragraphs explain audit evidence as an auditing standard: 
 8.2.1 The audit findings, conclusions and recommendations must be based on evidence.  Sufficient competent, relevant and reasonable evidence should be obtained to support the Auditor's judgment and conclusions. 
 
-8.2.2 The competence of evidence refers to its reliability and validity.  Factors relevant to the reliability of audit evidence include: 
+8.2.2 The competence of evidence refers to its reliability and validity.  Factors relevant to the reliability of audit evidence include:
+
 (a) 
-Evidence obtained from independent sources outside the audited entity is more reliable than that secured solely within the entity; 
+Evidence obtained from independent sources outside the audited entity is more reliable than that secured solely within the entity;
+
 (b) 
-The independent generation of evidence inside the audited entity increases the reliability of evidence; 
+The independent generation of evidence inside the audited entity increases the reliability of evidence;
+
 (c) 
-Evidence obtained directly by the Auditor through physical examination, observation, computation and inspection is more reliable than evidence obtained indirectly; 
+Evidence obtained directly by the Auditor through physical examination, observation, computation and inspection is more reliable than evidence obtained indirectly;
+
 (d) 
-Original documents are more reliable than photocopies or facsimile copies. 
+Original documents are more reliable than photocopies or facsimile copies.
 
 8.2.3 The relevance of evidence refers to its pertinence to the audit objective.  A piece of evidence may be competent, but may not be relevant to the specific audit objective. 
 

@@ -230,7 +230,9 @@ Purchase and allotments of vehicles shall be made strictly in accordance with th
 14. Guarantees for repairs undertaken for the following major jobs shall be given by the Transport Department, SNT Division as indicated below:-
 
 (a) Engine - 2 years from the date of repair.
+
 (b) Gear Box - 1 year from the date of repair
+
 (c) Minor Engine repair - 1 year from the date of repair
 
 15. Heads of Departments and Heads of offices shall have full powers to sanction of servicing and furnishing of Government vehicles as under :-
@@ -238,7 +240,9 @@ Purchase and allotments of vehicles shall be made strictly in accordance with th
 (i) The servicing of each Government vehicles inclusive of lubricants will be restricted to:
 
 (a) Ambassadors ₹ 4,000/-
+
 (b) Gypsy/Maruti Car/Van ₹ 4,000/-
+
 (c) Multi utility vehicles /Pickup ₹ 6,000/-
 
 Note: Servicing shall be restricted to:
