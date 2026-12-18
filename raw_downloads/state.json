@@ -503,12 +503,13 @@
       "previous_urls": [
         "https://drive.google.com/file/d/13tlDTRavjsCV_VwFrLIQ9BNo6RYvcQg3/view"
       ],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1G8I2YyBNsVGf5xi_nKjOdkN9an_Vwfeg",
       "drive_folder": "Old Documents",
       "drive_slug": "revised appendix",
       "extracted_path": "raw_downloads\\extracted\\google_drive__REVISED APPENDIX (1).txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/finance-accounts/sfr-amend-2013-sikkim-financial-amendment-rules-2013.md"
     },
     "https://drive.google.com/file/d/1hMz3wUkEZHbuPL2GIZqdsdFemMiWYXpA/view": {
       "source_id": "google_drive",
@@ -705,12 +706,13 @@
       "link_text": "Not No 08-Fin-Acctt  dt. 17.3.2012.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "0B-yqvfHwEiD7dE5IblZtZGUxWUE",
       "drive_folder": "Old Documents/pdf",
       "drive_slug": "not no 08 fin acctt dt 17 3 2012",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Not No 08-Fin-Acctt  dt. 17.3.2012.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/pension-benefits/sta-amend-2012-sikkim-travelling-allowances-amendment-rules-2012.md"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7OXFBYnNKdVkwU2s/view": {
       "source_id": "google_drive",
@@ -1253,12 +1255,13 @@
       "link_text": "SIKKIM  GOVERNMENT EXTRAORDINARY GAZETTEPUBLISHED  BY  AUTHORITY",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1MRQn74UOeqwU_SaY8Ej2vDNdjvMndea6nIJOg39biy0",
       "drive_folder": "Pay fixation",
       "drive_slug": "sikkim government extraordinary gazettepublished by authority",
       "extracted_path": "raw_downloads\\extracted\\google_drive__SIKKIM  GOVERNMENT EXTRAORDINARY GAZETTEPUBLISHED  BY  AUTHORITY.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/finance-accounts/sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md"
     },
     "https://drive.google.com/file/d/1JoWjvtG4Qt_CJ5FvpSM_GyUeSvORzxZe/view": {
       "source_id": "google_drive",
@@ -2592,6 +2595,30 @@
       "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7alZQazBYbWJtcms/view",
       "file": "Sikkim Government Employees Rules,1993 gis.pdf",
       "note": "Formatted to Markdown: gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7dE5IblZtZGUxWUE/view",
+      "file": "Not No 08-Fin-Acctt  dt. 17.3.2012.pdf",
+      "note": "Formatted to Markdown: sta-amend-2012-sikkim-travelling-allowances-amendment-rules-2012.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1G8I2YyBNsVGf5xi_nKjOdkN9an_Vwfeg/view",
+      "file": "REVISED APPENDIX (1).pdf",
+      "note": "Formatted to Markdown: sfr-amend-2013-sikkim-financial-amendment-rules-2013.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://docs.google.com/document/d/1MRQn74UOeqwU_SaY8Ej2vDNdjvMndea6nIJOg39biy0/edit",
+      "file": "SIKKIM  GOVERNMENT EXTRAORDINARY GAZETTEPUBLISHED  BY  AUTHORITY",
+      "note": "Formatted to Markdown: sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md"
     }
   ]
 }
