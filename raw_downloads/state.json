@@ -228,12 +228,13 @@
       "link_text": "Sikkim Panchayat act 1993.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1VBmEwfUw3L8dCNsPWeQXDJGlmqNOmKTM",
       "drive_folder": "Local Bodies",
       "drive_slug": "sikkim panchayat act 1993",
       "ocr_applied": true,
-      "extracted_path": "raw_downloads\\extracted\\google_drive__Sikkim Panchayat act 1993.txt"
+      "extracted_path": "raw_downloads\\extracted\\google_drive__Sikkim Panchayat act 1993.txt",
+      "md_path": "docs/rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md"
     },
     "https://docs.google.com/document/d/1KwFBpHf_dZBB7hw0Lk9SNz8jSpiTma5wF_0H-Ilg3ao/edit": {
       "source_id": "google_drive",
@@ -2817,6 +2818,14 @@
       "url": "https://drive.google.com/file/d/1XxRH7rHtI8oqW397ZsATMtXIMHXnR1oj/view",
       "file": "Guidelines-on-Data-Analytics-book-05de4f7fd52e565-67820093.pdf",
       "note": "Formatted to Markdown: cag-dag-2017-guidelines-on-data-analytics.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1VBmEwfUw3L8dCNsPWeQXDJGlmqNOmKTM/view",
+      "file": "Sikkim Panchayat act 1993.pdf",
+      "note": "Formatted to Markdown: spa-1993-the-sikkim-panchayat-act-1993.md"
     }
   ]
 }
