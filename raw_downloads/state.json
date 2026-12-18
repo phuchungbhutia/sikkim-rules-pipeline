@@ -453,12 +453,13 @@
       "link_text": "CPWD_Works_Manual_2024.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1IUt8rtY2JbIFGvfi9yw29c1qipHt7Eom",
       "drive_folder": "Central Govt Rules",
       "drive_slug": "cpwd works manual 2024",
       "extracted_path": "raw_downloads\\extracted\\google_drive__CPWD_Works_Manual_2024.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/works-procurement/cpwd-wm-2024-cpwd-works-manual-2024.md"
     },
     "https://drive.google.com/file/d/1WpFW1IX8PB4IsPfrcEkmJ6SeYV168ISr/view": {
       "source_id": "google_drive",
@@ -2691,6 +2692,14 @@
       "url": "https://drive.google.com/file/d/1DhuokdSX3cngTBbC6f2E555EbhH3T8mv/view",
       "file": "OAD-Manual-05fd07b2e69b242-03032691.pdf",
       "note": "Formatted to Markdown: oad-manual-2018-outside-audit-department-oad-manual.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1IUt8rtY2JbIFGvfi9yw29c1qipHt7Eom/view",
+      "file": "CPWD_Works_Manual_2024.pdf",
+      "note": "Formatted to Markdown: cpwd-wm-2024-cpwd-works-manual-2024.md"
     }
   ]
 }
