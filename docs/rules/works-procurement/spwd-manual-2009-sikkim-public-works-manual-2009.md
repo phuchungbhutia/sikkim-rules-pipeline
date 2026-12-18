@@ -5210,17 +5210,13 @@ Powers of the Public Works Officers to accept works of other Department / Agenci
 
 The officers of the Public Works Department have been empowered to undertake
 works of other department / Agencies of the amounts shown hereunder:-
-Principal Chief Engineer cum Secretary :
-Full Powers.
-Chief Engineer
-:
-up to Rs. 20.00 Lakhs
-Additional Chief Engineer
-:
-up to Rs. 15.00 Lakhs
-Superintending Engineer
-:
-up to Rs. 05.00 Lakhs
+| Officer | Powers |
+| :--- | :--- |
+| Principal Chief Engineer cum Secretary | Full Powers. |
+| Chief Engineer | up to Rs. 20.00 Lakhs |
+| Additional Chief Engineer | up to Rs. 15.00 Lakhs |
+| Superintending Engineer | up to Rs. 05.00 Lakhs |
+
 The above powers of officers to undertake deposit works or works of other
 Department are to be exercised with levy of 9% establishment charge and other
 Departmental charges as applicable.
@@ -6410,136 +6406,54 @@ As per para 20.7 of Sikkim Public Works Manual 2009
 |  | Additional Chief Engineer | 600 bags | 4000Kg | 4000Kg |
 |  | Superintending Engineer | 400 Bags | 2000Kg | 2000Kg |
 |  | Divisional Engineer | 200 Bags | 1000Kg | 1000Kg |
+## Registers and Forms
+
+**SIKKIM PUBLIC WORKS DEPARTMENT**
+
 ### REGISTER OF BUILDINGS
 
 Referred to in paragraph 2.22
-Sl.
-No.
-Particulars
-of building
-and its
-location
-Municipal
-Number of
-building or
-number
-allotted by
-Government
-Type of
-building
-Permanent
-/ semi -
-permanent
-Cost of
-construction
-Year of
-construction
-Cost
-and
-year of
-addition
-Remarks
+
+| Sl. No. | Particulars of building and its location | Municipal Number of building or number allotted by Government | Type of building Permanent / semi - permanent | Cost of construction | Year of construction | Cost and year of addition | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF ROADS
 
 Referred to in paragraph 2.22
-Sl.
-No.
-Distance
-from
-terminus
-Type of road
-length
-and
-width
-Cost of
-laying
-road
-Cost of
-protective
-work
-Total
-cost
-Year of
-laying
-Remarks
+
+| Sl. No. | Distance from terminus | Type of road length and width | Cost of laying road | Cost of protective work | Total cost | Year of laying | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF BRIDGES
 
 Referred to in paragraph 2.22
 Division ………………………………………………..
-Sl.
-No.
-Distance
-from
-terminus
-Name
-of
-river
-bridge
-etc.
-Type
-of
-bridge
-Size of
-opening
-in
-meters
-Particulars
-of length
-and
-breadth
-Cost
-of
-bridge
-Cost of
-protective
-work
-Total
-cost
-Year of
-const-
-ruction
-Anti-
-cipated
-life
+
+| Sl. No. | Distance from terminus | Name of river bridge etc. | Type of bridge | Size of opening in meters | Particulars of length and breadth | Cost of bridge | Cost of protective work | Total cost | Year of const-ruction | Anti-cipated life |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF INSPECTION OF PUBLIC BUILDING/ASSETS
 
 Referred to in paragraph 2.23
-No.
-Particulars of the
-building
-Date of Inspection
-By whom
-Inspected
-Remarks of
-Inspection
-Action taken to
-attend the remarks
+
+| No. | Particulars of the building | Date of Inspection | By whom Inspected | Remarks of Inspection | Action taken to attend the remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- |
 
 ### REGISTER OF ESTIMATES
 
 Referred to in paragraph 4.16
 Head of A/C …………………………………….
-Sl. No
-Name of
-work
-Sub-Division
-Amount
-(Rs.)
-By whom
-sanctioned
-File No
-Remarks
-### REGISTER OF CHECK OF MEASUREMENTS BY DIVISIONAL ENGINEER/ASSISTANT
 
-ENGINEER
+| Sl. No | Name of work | Sub-Division | Amount (Rs.) | By whom sanctioned | File No | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+### REGISTER OF CHECK OF MEASUREMENTS BY DIVISIONAL ENGINEER/ASSISTANT ENGINEER
+
 Referred to in paragraph 6.33
-Sl. No
-Name of the contractor
-Reference to MB
-and page number
-Date of check
-measurement
-Remarks
+
+| Sl. No | Name of the contractor | Reference to MB and page number | Date of check measurement | Remarks |
+| :--- | :--- | :--- | :--- | :--- |
+
 ### PROFORMA FOR WRITE OFF OF LOST MBs
 
 (Reference to the Paragraph 6.55)
@@ -6590,22 +6504,10 @@ Divisional Engineer
 ### REGISTER OF MEASUREMENT BOOKS
 
 Reference to in Paragraph 6.7)
-Date of
-receipt
-Opening
-Balance
-No. of MBs
-Received
-Total
-Sl. No. of
-MBs issued
-To whom
-issued
-Date of
-return
-Date of Last
-entry in MB
-Remarks
+
+| Date of receipt | Opening Balance | No. of MBs Received | Total | Sl. No. of MBs issued | To whom issued | Date of return | Date of Last entry in MB | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### WORK BILL REGISTER
 
 (Referred to in paragraph 8.1)
@@ -6680,6 +6582,7 @@ Initial of
 Divisional
 Acctt
 Remarks
+
 ### ALLOTMENT REGISTER/C. A. R
 
 Referred to in paragraph 8.9
@@ -6687,205 +6590,80 @@ Major Head
 Minor Head
 Detailed Head
 Appropriation Rs.
-Sl. No.
-Bill & Date       Particulars of bill
-Amount
-Progressive   expenditure
-(Rs)
+
+| Sl. No. | Bill & Date | Particulars of bill | Amount | Progressive expenditure (Rs) |
+| :--- | :--- | :--- | :--- | :--- |
 
 ### REGISTER OF DISMANTLED MATERIALS
 
 (Referred to in paragraph 8.21)
 Name of Works
 Name of Division ………………………………………………………………….
-Sl.
-No.
-Date of
-receipt
-Full particulars of
-materials giving size if
-any
-Opening
-balance
-Quantity
-received
-Total
-Ref. to its disposal
-whether by write of sale
-or transfer to other works
-Quantity issued or
-disposed off
-Closing
-balance
-Dated initial of
-AE
-Date of verification of
-balance and by whom
-verified
-Remarks
-### (Referred to in Paragraph 11.10)
 
-REGISTER OF NITS ISSUED DURING THE YEAR ………………
-Sl. No.
-Date
-Serial No.
-Assigned
-Name of
-Work
-Amount
-of Tender
-Form
-Estimated
-cost
-Date of
-opening
-Amount of
-Earnest Money
+| Sl. No. | Date of receipt | Full particulars of materials giving size if any | Opening balance | Quantity received | Total | Ref. to its disposal whether by write of sale or transfer to other works | Quantity issued or disposed off | Closing balance | Dated initial of AE | Date of verification of balance and by whom verified | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+(Referred to in Paragraph 11.10)
+
+### REGISTER OF NITS ISSUED DURING THE YEAR ………………
+
+| Sl. No. | Date | Serial No. Assigned | Name of Work | Amount of Tender Form | Estimated cost | Date of opening | Amount of Earnest Money |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF TENDERS
 
 Referred to in paragraph 13.3
 Division ……………………………
-Sl. No.   Name of work
-Name of
-Tenderer
-Estimate
-Amount
-Name of
-successful
-tenderer
-Date of
-Acceptance
-and date of
-agreement
-Reference to TDR
-No. date of Earnest
-Money Deposit and
-amount of Earnest
-Money deposit
 
-### (Referred to in Paragraph 16)
+| Sl. No. | Name of work | Name of Tenderer | Estimate Amount | Name of successful tenderer | Date of Acceptance and date of agreement | Reference to TDR No. date of Earnest Money Deposit and amount of Earnest Money deposit |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
-PROFOMA FOR WEEDING OUT AND DESTRUCTION OF OLD AGREEMENTS
-Sl
-No
-Name
-of
-work
-Agreement
-No.
-Agency
-Date of
-Commencemen
-t
-Date of
-Completion
-stipulated date
-Date of
-Completion
-actual
-Estimated
-cost put to
-tender
-Tendered
-amount
-Percentage
-above /below
-Vr. No  &
-date of final
-bill
-Amount of
-the final bill
-Audit para
-if any
-Arbitration if
-any
-Remarks
+(Referred to in Paragraph 16)
+
+### PROFOMA FOR WEEDING OUT AND DESTRUCTION OF OLD AGREEMENTS
+
+| Sl No | Name of work | Agreement No. | Agency | Date of Commencemen-t | Date of Completion stipulated date | Date of Completion actual | Estimated cost put to tender | Tendered amount | Percentage above /below | Vr. No & date of final bill | Amount of the final bill | Audit para if any | Arbitration if any | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF AGREEMENTS
 
 Referred to in paragraph 16.9
 Division………………………………..
-Sl. No.
-Name of work        Reference to TS
-No. and Date
-Amount in
-(Rupees)
-Name of
-Contractor
-Value of
-Agreement
-Agreement No and Date
-Reference to EMD
-Period of
-Agreement
-Remarks
+
+| Sl. No. | Name of work | Reference to TS No. and Date | Amount in (Rupees) | Name of Contractor | Value of Agreement | Agreement No and Date | Reference to EMD | Period of Agreement | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF DISPUTED CLAIMS OF CONTRACTORS
 
 Referred to in paragraph 17.13
-Sl. No.
-Name of
-contractor
-Name of
-Work
-Amount under
-dispute (in
-Rupees)
-Reference to
-CB.Vr. No &
-date
-Reference to
-correspondence
-CB.Vr. In
-which
-settled
 
-### (Referred to in Paragraph 18.1)
+| Sl. No. | Name of contractor | Name of Work | Amount under dispute (in Rupees) | Reference to CB.Vr. No & date | Reference to correspondence | CB.Vr. In which settled |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
-FORM FOR SITE ORDER BOOK
+(Referred to in Paragraph 18.1)
+
+### FORM FOR SITE ORDER BOOK
+
 Name of work……………………………..
 Date of commencement/period for completion……………………………
 Name of Contractor
 Agreement No
 Work Order No
-Sl. No. Remarks of the inspecting
-Officer or contractor
-Action
-to
-be
-taken by whom
-Action taken
-Signature inspecting
-Officer
-### (Referred to in Paragraph 18.3)
 
-INSPECTION REGISTER
-Sl.
-No.
-Date
-and
-time
-Officer’s
-Name &
-Designation
-Items inspected
-and Specific
-defects noticed
-and action to be
-taken.
-Signature
-Defects taken over to site Order
-Book letter written
-Final
-action /
-result
-Site Order Page
-No./Letter No.
-Dat
-e
-Sign of
-AE/EE
-### (Referred to in Paragraph 19.22)
+| Sl. No. | Remarks of the inspecting Officer or contractor | Action to be taken by whom | Action taken | Signature inspecting Officer |
+| :--- | :--- | :--- | :--- | :--- |
 
-Accounts of Materials Issued to Contractors
+(Referred to in Paragraph 18.3)
+
+### INSPECTION REGISTER
+
+| Sl. No. | Date and time | Officer’s Name & Designation | Items inspected and Specific defects noticed and action to be taken. | Signature | Defects taken over to site Order Book letter written | Final action / result | Site Order Page No./Letter No. | Date | Sign of AE/EE |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+(Referred to in Paragraph 19.22)
+
+### Accounts of Materials Issued to Contractors
+
 Division………………………..
 Sub-Division………………
 Name of Work………………………….
@@ -6914,61 +6692,25 @@ Sub- Divisional Officer,
 ### PROFORMA FOR HINDRANCE REGISTER
 
 (Referred to the paragraph 22.13
-Sl No
-Nature of
-Hindrance
-Item of works which
-could not be executed on
-account of this hindrance
-Date of Start
-of Hindrance
-Date of
-removal of
-Hindrance
-Over
-lapping
-period if
-any
-Net Hindrance in
-days
-Sig. of A.E.
-Weight age
-of this
-Hindrance
-Net effective
-days of
-Hindrance
-Sig. of E.E/DE.
-Remarks of
-Reviewing
-Officer
+
+| Sl No | Nature of Hindrance | Item of works which could not be executed on account of this hindrance | Date of Start of Hindrance | Date of removal of Hindrance | Over lapping period if any | Net Hindrance in days | Sig. of A.E. | Weight age of this Hindrance | Net effective days of Hindrance | Sig. of E.E/DE. | Remarks of Reviewing Officer |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REPORT OF UNSERVICABLE STOCK AT STORES
 
 (Referred to the paragraph 35.2)
 Division ……………………………
 Sub-Division ………………………………..
-No or Qty
-Description of
-unserviceable
-Value in Books
-Reasons for
-articles becoming
-unserviceable
-Order of
-Authority
-Rate  (Rs)
-Amount (Rs)
+
+| No or Qty | Description of unserviceable | Value in Books | Reasons for articles becoming unserviceable | Order of Authority | Rate (Rs) | Amount (Rs) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### REGISTER OF CONTRACTORS
 
 Referred to in paragraph 38.3
-Name and address
-of contractor
-Class
-Reference to authority
-for registration
-Date of
-registration
-Remarks
+
+| Name and address of contractor | Class | Reference to authority for registration | Date of registration | Remarks |
+| :--- | :--- | :--- | :--- | :--- |
 
 ### CONTRACTORS LEDGER (STORE)
 
@@ -6976,158 +6718,92 @@ Remarks
 Name of materials ______________________________
 Name of Work:_________________________________
 Name of contractor: ______________________________
-Date of
-Receipt
-Qtantity
-Received
-Gate pass
-No.&
-Date/Self
-Purchase
-Tax Invoice
-No.
-Source of
-Receipt
-(Name of
-Store/Name
-of firm)
-Total qty.
-in stock
-Date
-of
-issue
-Qty issued to
-work and
-consumed
-Balance
-in stock at
-site
+
+| Date of Receipt | Qtantity Received | Gate pass No.& Date/Self Purchase Tax Invoice No. | Source of Receipt (Name of Store/Name of firm) | Total qty. in stock | Date of issue | Qty issued to work and consumed | Balance in stock at site |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### FORM 1: CASH BOOK
 
 Referred to in paragraph 2.50
+
 Circle Cash Book ……………….for the month of  ………20………
-RECEIPT SIDE
-Date
-Voucher  No.  or
-receipt
-From whom
-received
-Cheque No
-/ TEO No.
-Amount
-(Rs.)
-Classification
-PAYMENT SIDE
-Date
-Voucher
-No.
-To whom
-paid
-Gross
-Amount
-Adjustment details
-Payment details
-Details
-Amount
-(Rs)
-Cheque No.
-and date
-Classification
-of charges
+
+**RECEIPT SIDE**
+
+| Date | Voucher No. or receipt | From whom received | Cheque No / TEO No. | Amount (Rs.) | Classification |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+
+**PAYMENT SIDE**
+
+| Date | Voucher No. | To whom paid | Gross Amount | Adjustment details: Details | Adjustment details: Amount (Rs) | Payment details: Cheque No. and date | Payment details: Classification of charges |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
 ### FORM 7: STORES INDENT
 
 Referred to in paragraph 31.1
-STORES INDENT
+
 DIVISION: ……………………
+
 INDENT NO:
+
 SUB - DIVISION …………….Stores indent ____________ Store
-Sl.
-No.
-Description
-of stores
-Code
-No.
-Quantity
-Indented
-Quantity
-Issued
-Unit
-Rate
-Value
-Head of
-Account
-Name of work / job (with
-name of contractor from
-whom value is
-recoverable)
-Rs
-Rs.
-Name of the person
-to whom stores are
-to be delivered and
-his signature
-Dated
-signature of
-indenter and
-his designation
-Approve
-d by
-Issued
-on__
-Received
-date and
-Signature
-Bin Card
-No…
-Ledger Folio
-No. and Sl.
-No. of item
-Remar
-ks, if
-any
-Name
-signature
+
+| Sl. No. | Description of stores | Code No. | Quantity Indented | Quantity Issued | Unit | Rate | Value Rs | Head of Account | Name of work / job (with name of contractor from whom value is recoverable) Rs. | Name of the person to whom stores are to be delivered and his signature | Dated signature of indenter and his designation | Approved by | Issued on__ | Received date and Signature | Bin Card No… | Ledger Folio No. and Sl. No. of item | Remarks, if any |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+Name                         signature
+
 A.E.      D.E.
-A.E.
-D.E.
-Signature
-of
-supplying
-officer
-Signature of Store Keeper
-ledger Keeper
+
+A.E.       D.E.
+
+Signature of supplying officer
+
+Signature of Store Keeper ledger Keeper
+
 Account Officer
+
 Seal       Seal
-(Store)
-Store)
+
+(Store)        Store)
 
 ### FORM 7: GATE PASS
 
 Referred to in paragraph 31.7
 
 No:
+
 Office Copy (White)
+
 No:
+
 Materials issued against indent no: ____________________________
+
 Date:
-SL No
-Description
-Quantity
-Head of account
-Name of work
-Vehicle No.
-Name of Contractor
+
+| SL No | Description | Quantity | Head of account | Name of work | Vehicle No. | Name of Contractor |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 Prepared by
+
 Gate Pass issued
+
 Materials received by
+
 Materials issued by
+
 Store
+
 Junior Engineer
+
 Store keeper
+
 Account Clerk
+
 (Stores)
+
 (Also see overleaf)
+
 RULES OF GATE PASS
 1. Materials of the issued Gate Pass should be lifted completely on the same day
 up to 1600 Hrs.
@@ -7140,32 +6816,25 @@ positively.
 4. Any non-receipt of materials (if claimed later) unless already reported to the Assistant
 Engineer / Divisional Engineer (Store) shall not be entertained for issue and the
 responsibility shall not lie with the Store Division.
+
 ### FORM 8: Bin Card
 
 Referred to in paragraph 29.1
 
-Name of article:
-……………………………………………………
+Name of article: ……………………………………………………
+
 Maximum stock: ……………………………………………………
-Code
-No:
-…………………………………………………….
-Minimum  stock :
-…………………………………………………….
-Units:
-…………………………………………………….
-Issue rate:
-……………………………………………………
-Date
-GRS No.
-Indent No.
-Quantity
-received
-Issued
-Balance
-Dated initial of Store
-keeper
-Remarks
+
+Code No: …………………………………………………….
+
+Minimum stock : …………………………………………………….
+
+Units: …………………………………………………….
+
+Issue rate: ……………………………………………………
+
+| Date | GRS No. | Indent No. | Quantity received | Issued | Balance | Dated initial of Store keeper | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
 ### FORM 8A: GOODS RECEIVED SHEET
 
@@ -7173,57 +6842,22 @@ Referred to in paragraph29.1
 Division …………………………….
 Name of Supplier ……………………………………………….
 Sub- Division ………………………………
-SL.
-NO
-Date
-Invoice /
-RR No. or
-C
-Purchase
-Order No and
-Date
-Description
-of Materials
-Store
-Code No.
-Quantity
-Unit
-Rate
-Amount
-Incidential
-Charges
-Amount including
-Incisential charges
-Bin
-Card
-Store
-Ledger
-folio
-Reference to payment
-voucher No. of
-adjustment debit
-Remarks
+
+| SL. NO | Date | Invoice / RR No. or C | Purchase Order No and Date | Description of Materials | Store Code No. | Quantity | Unit | Rate | Amount | Incidential Charges | Amount including Incisential charges | Bin Card | Store Ledger folio | Reference to payment voucher No. of adjustment debit | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 ### MATERIALS AT SITE ACCOUNTS
 
-### FORM 35: Name of Contractor:_______________________
+### FORM 35
 
 (Referred to in paragraph 8.13, 8.14)
 
-Name of work: ___________________________
-______A/C bill / Final bill
-Sl.
-No.
-Items
-Date of receipt
-of materials
-From whom
-received
-Challan No.
-and date
-Quantity
-Consumption
-at site
-Balance
+Name of Contractor:_______________________
+
+Name of work: ___________________________  ______A/C bill / Final bill
+
+| Sl. No. | Items | Date of receipt of materials | From whom received | Challan No. and date | Quantity | Consumption at site | Balance |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
 ### FORM 40: REGISTER OF WORKS
 
@@ -7309,44 +6943,33 @@ of DDO
 ### FORM 53: Register of Transfer Entry Order
 
 (Referred to in paragraph 8.10
-No. __________
-Date: ________
+
+No. __________          Date: ________
+
 Adjusted in the account for:  ………………………………………………
+
 Vide transfer entry book, item No: …………………………………………..
-Particulars of transaction
-with reasons for the
-proposed adjustment
-DEBITS
-CREDITS
-Name of work and
-head of account
-Amount
-(Rs.)
-Name of work and
-head of account
-Amount
-(Rs.)
+
+| Particulars of transaction with reasons for the proposed adjustment | DEBITS: Name of work and head of account | DEBITS: Amount (Rs.) | CREDITS: Name of work and head of account | CREDITS: Amount (Rs.) |
+| :--- | :--- | :--- | :--- | :--- |
+
 Account Officer            Divisional Engineer                                   Official initiating transfer entry
+
 For use in  Pay and Accounts  Office
+
 Signature of Passing authority
+
 ### FORM 54: TRANSFER ENTRY BOOK
 
 Referred to in paragraph 8.10
+
 MONTH
-Date
-Item
-No:
-particulars of
-Transaction
-DEBIT
-CREDIT
-Name of work and
-head of account
-Amount
-Name of work and
-head of account
-Amount
+
+| Date | Item No: | particulars of Transaction | DEBIT: Name of work and head of account | DEBIT: Amount | CREDIT: Name of work and head of account | CREDIT: Amount |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
 Accounts Officer
+
 Divisional Engineer ……………………...
 
 ---

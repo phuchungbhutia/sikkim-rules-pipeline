@@ -1,4 +1,4 @@
-{{/* Floating action bar: download (MD / PDF / HTM) and Go to top. */}}
+{{/* Floating action bar: download (MD / PDF / HTM), theme toggle and Go to top. */}}
 <div class="book-floating-actions" role="toolbar" aria-label="Page actions">
   {{ with .File }}
     {{ $rel := replace .Path "\\" "/" }}
@@ -6,5 +6,19 @@
     <a class="book-btn" href="#" onclick="window.print();return false;" title="Print or save as PDF">PDF</a>
     <a class="book-btn" href="{{ $.Permalink }}" download title="Download this page as HTML">HTM</a>
   {{ end }}
+  <button id="book-theme-toggle" class="book-btn" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">&#9680;</button>
   <a class="book-btn book-go-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" title="Go to top" aria-label="Go to top">&uarr;</a>
 </div>
+
+<script>
+  (function () {
+    var btn = document.getElementById("book-theme-toggle");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var root = document.documentElement;
+      var cur = root.dataset.theme === "dark" ? "light" : "dark";
+      root.dataset.theme = cur;
+      try { localStorage.setItem("book-theme", cur); } catch (e) {}
+    });
+  })();
+</script>
