@@ -27,16 +27,29 @@
 .book-index-tree li { margin: 0.1rem 0; }
 
 /* Small repository link below the sidebar title. */
-.book-repo-link {
-  display: inline-flex;
+.book-title-actions {
+  display: flex;
   align-items: center;
+  gap: 0.55rem;
   margin: -0.3rem 0 0.7rem;
   padding: 0 0.4rem;
-  opacity: 0.7;
-  text-decoration: none;
 }
-.book-repo-link:hover { opacity: 1; color: var(--color-link); }
+.book-repo-link,
+.book-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  opacity: 0.7;
+  cursor: pointer;
+  line-height: 1;
+}
+.book-repo-link:hover,
+.book-icon-btn:hover { opacity: 1; color: var(--color-link); }
 .book-repo-link svg { flex: none; }
+.book-icon-btn { font-size: 1rem; }
 
 .book-theme-toggle { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0.4rem 0 0.6rem; }
 
