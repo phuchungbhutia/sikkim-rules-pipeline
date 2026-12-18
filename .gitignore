@@ -11,6 +11,13 @@ venv/
 # MkDocs build output
 site/
 
+# Hugo generated output
+public/
+resources/
+.hugo_build.lock
+hugo/content/
+hugo/static/
+
 # Secrets / local env
 .env
 GEMINI_API_KEY*

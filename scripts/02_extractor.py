@@ -74,9 +74,13 @@ def ocr_pdf_pages(pdf_path: Path, max_pages: int = 0) -> str:
     for i, page in enumerate(doc):
         if max_pages and i >= max_pages:
             break
-        pix = page.get_pixmap(dpi=300)
-        img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-        texts.append(pytesseract.image_to_string(img))
+        try:
+            pix = page.get_pixmap(dpi=300)
+            img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+            texts.append(pytesseract.image_to_string(img))
+        except Exception as e:  # one bad page must not kill the whole document
+            print(f"  page {i + 1} OCR failed: {e}")
+            texts.append("")
     return strip_headers_footers(texts)
 
 
