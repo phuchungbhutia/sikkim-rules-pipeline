@@ -308,11 +308,6 @@ Government may impose such restrictions as it may think fit upon the frequency a
 
 ---
 
-## References & Source Attribution
-
-> **Attribution Notice:**  
-> This document is parsed and digitized verbatim from the official publication of the Sikkim Travelling Allowance (5th Amendment) Rules, 2006, issued by the Finance Department, Government of Sikkim. While every care has been taken to maintain complete fidelity to the original gazette text, users are advised that in the event of any discrepancy, the official printed Gazette or Departmental notifications of the Government of Sikkim shall remain authoritative.
-
 ### Rule 34 {#rule-34}
 A Government servant draws travelling allowance for journeys on tour in the shape of mileage allowance and/or daily allowance at the rates prescribed in these rules. 
 

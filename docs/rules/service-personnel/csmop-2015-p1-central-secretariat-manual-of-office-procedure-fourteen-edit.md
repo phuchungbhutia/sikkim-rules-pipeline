@@ -303,10 +303,6 @@ For dealing with cases of repetitive nature e.g. leave sanction, GPF Advances, H
 
 ---
 
-## References & Source Attribution
-
-> **Attribution:** This document is parsed verbatim from the Central Secretariat Manual of Office Procedure (Fourteenth Edition, May 2015), published by the Department of Administrative Reforms and Public Grievances (DARPG), Ministry of Personnel, Public Grievances and Pensions, Government of India. The official printed Gazette or Departmental notifications and circulars issued by the Government of India remain authoritative.
-
 (ii) 
 Demi-official letter - 
 Content 
@@ -771,15 +767,6 @@ Ensure strict security of official information and documents as per instructions
 Ensure that classified documents/files/disks/storage devices are kept in secure custody, preferably in steel cupboards with secure locking arrangements, when not in use. 
 
 ---
-
-## References & Source Attribution
-
-- Source Document: Central Secretariat Manual of Office Procedure (CSMOP)
-- Jurisdiction: Central Government of India
-- Department: Central Govt Rules
-- Source URL: [https://drive.google.com/file/d/1WpFW1IX8PB4IsPfrcEkmJ6SeYV168ISr/view](https://drive.google.com/file/d/1WpFW1IX8PB4IsPfrcEkmJ6SeYV168ISr/view)
-
-> **Note:** This document is parsed and structured for reference purposes. The official printed Gazette, code, or department-issued authoritative copy remains legally binding and authoritative.
 
 No official publication (including in electronic form) shall be marked `For official use only' except with the prior approval of the branch officer, who shall obtain the orders of the Secretary or Minister in cases of doubt. 
 

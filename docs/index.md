@@ -38,7 +38,7 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 | [Sikkim Panchayat (Financial) Rules, 1990 & Sikkim Zilla Panchayat (Financial) Rules, 1991](rules/finance-accounts/sikkim-panchayat-fin-1990-sikkim-panchayat-financial-rules-1990-sikkim-zilla-panchayat.md) | `SIKKIM-PANCHAYAT-FIN-1990` | Finance, Accounts & Audit | code | `active` | 1990-01-01 | `sikkim` `base-rule` `financial-rules` `local-bodies` |
 | [Pay Matrix for Sikkim Government Employees Revised Pay Rule 2018](rules/finance-accounts/sikkim-revpay-2018-matrix-pay-matrix-for-sikkim-government-employees-revised-pay-rule-.md) | `Sikkim-RevPay-2018-Matrix` | Finance, Accounts & Audit | rule | `active` | - | `sikkim` `base-rule` `financial-rules` `ocr-processed` |
 | [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) | `SZPFR-2001` | Finance, Accounts & Audit | rules | `active` | 2001-08-24 | `sikkim` `base-rule` `financial-rules` `local-bodies` |
-| [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | `ACT-2007-05` | Local Bodies, Statutory & RTI | act | `active` | 2007-05-17 | `sikkim` `base-rule` `gazette` `act` |
+| [The Sikkim Municipalities Act, 2007](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | `ACT-2007-05` | Local Bodies, Statutory & RTI | act | `active` | 2007-05-17 | `sikkim` `base-rule` `gazette` `act` |
 | [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) | `SGFR-2003` | Local Bodies, Statutory & RTI | rules | `active` | 2003-07-10 | `sikkim` `base-rule` `financial-rules` `local-bodies` |
 | [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) | `SMFR-2018` | Local Bodies, Statutory & RTI | Base Rule | `Draft` | - | `sikkim` `base-rule` `financial-rules` `local-bodies` |
 | [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) | `SPA-1993` | Local Bodies, Statutory & RTI | Act | `Amended` | - | `sikkim` `base-rule` `gazette` `act` |
@@ -71,7 +71,7 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 
 | Base Rule | Code | Amendments & Linked Notifications |
 | :--- | :--- | :--- |
-| [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | `ACT-2007-05` | *(None recorded)* |
+| [The Sikkim Municipalities Act, 2007](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | `ACT-2007-05` | *(None recorded)* |
 | [Application Form for Recruitment/Appointment](rules/finance-accounts/app-form-fred-01-application-form-for-recruitment-appointment.md) | `APP-FORM-FRED-01` | *(None recorded)* |
 | [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) | `CAG-AS-PRI-ULB-2002` | *(None recorded)* |
 | [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) | `CAG-CG-2016` | *(None recorded)* |

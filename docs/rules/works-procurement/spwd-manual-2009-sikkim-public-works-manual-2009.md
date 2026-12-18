@@ -6976,10 +6976,13 @@ Capacity -3 nos
 (iii) Truck/Tripple-3 nos-own
 (iv)Vibrator Road Roller 20T
 Capacity   -1 no - own
+
 (v) Road Roller 80/10 Tone
 Capacity   -1 no -own
+
 (vi) Hot-mix Plant of 30MT/hr-
 1 no own/hire
+
 (vii) Steel Centering and
 Shuttering 2000sqm for both
 Buildings and bridges

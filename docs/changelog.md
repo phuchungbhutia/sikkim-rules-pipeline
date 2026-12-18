@@ -2,6 +2,8 @@
 
 | Date | Action | Source | File | Note | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | `done` | google_drive | Sikkim Municipalities Act, 2007.pdf | Formatted to Markdown: act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md | [Source](https://drive.google.com/file/d/1jbn08oZgKgy2FfCVDnIXANgKui7Rs2gY/view) |
+| 2026-12-18 | `duplicate` | sfc_portal | otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf | Content duplicate of https://drive.google.com/file/d/1jbn08oZgKgy2FfCVDnIXANgKui7Rs2gY/view (not formatted separately); byte-identical SHA-256 verified; supplied as clean source for Municipalities Act rebuild | [Source](https://sfc.sikkim.gov.in/otherdoc/otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf) |
 | 2026-12-18 | `done` | google_drive | PA-Guidelines2014-05-updated-062f4aa3d0af371-98564945.pdf | Formatted to Markdown: cag-pag-2014-performance-auditing-guidelines.md | [Source](https://drive.google.com/file/d/1jKq-hV7fos04ol_-L2OYj0daiSCvlHzQ/view) |
 | 2026-12-18 | `done` | google_drive | Sikkim Panchayat act 1993.pdf | Formatted to Markdown: spa-1993-the-sikkim-panchayat-act-1993.md | [Source](https://drive.google.com/file/d/1VBmEwfUw3L8dCNsPWeQXDJGlmqNOmKTM/view) |
 | 2026-12-18 | `done` | google_drive | Guidelines-on-Data-Analytics-book-05de4f7fd52e565-67820093.pdf | Formatted to Markdown: cag-dag-2017-guidelines-on-data-analytics.md | [Source](https://drive.google.com/file/d/1XxRH7rHtI8oqW397ZsATMtXIMHXnR1oj/view) |

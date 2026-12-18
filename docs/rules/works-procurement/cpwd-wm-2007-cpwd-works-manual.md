@@ -11420,8 +11420,12 @@ Earth works : cutting and filling balance, if not, what is the :
 (d) Royalty payable, if any.  
 9.  
 Method and salient features of road crust.  
-10. (a) Soling  
-(b) Wearing coat  
+10.
+
+(a) Soling
+
+(b) Wearing coat
+
 (c) Surface treatment.  
 11. (a) Cross section between building lines showing the hard crust edging ( if any), berms  provisions for  
 future widening (if any), storm water drains and their outlets and other services, both to be provided  

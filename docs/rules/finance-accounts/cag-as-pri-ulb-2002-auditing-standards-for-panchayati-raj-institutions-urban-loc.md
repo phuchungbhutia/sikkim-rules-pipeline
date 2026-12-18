@@ -302,10 +302,6 @@ The following paragraphs explain competence as an auditing standard:
 
 ---
 
-## References & Source Attribution
-
-> **Note:** This document is reproduced verbatim from the official publication issued by the Comptroller and Auditor General of India. Users are advised that the official printed Gazette or Departmental copy remains authoritative in case of any discrepancies.
-
 statements or results of regularity audits. 
 
 7.2 
@@ -368,12 +364,6 @@ The following paragraphs explain analysis of financial statements as an auditing
 9.2.1 Analysis of financial statements is intended to assess whether the financial statements have been prepared in accordance with the prescribed accounting framework and whether they present fairly the financial position and results of operations of the Panchayati Raj Institutions and Urban Local Bodies. 
 
 9.2.2 The analysis should include comparison of financial statements with those of previous periods, comparison with budgets and examination of significant variations. 
-
-## References & Source Attribution
-
-> **Note:** The text above is reproduced verbatim from the official publication on Auditing Standards for Panchayati Raj Institutions and Urban Local Bodies. The official printed Gazette, manual, or authoritative Departmental copy issued by the Government of India / Comptroller and Auditor General of India remains authoritative in case of any discrepancy.
-
-
 
 prevalence and consequences of non-compliance, the instances of non-compliance should be related to the universe or the number of cases examined and be quantified in terms of money value, if appropriate. 
 

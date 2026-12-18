@@ -220,11 +220,6 @@ Table below gives comparative picture of the financial, compliance and performan
 
 ---
 
-## References & Source Attribution
-
-- **Source Document:** Guidelines for Financial Audit of Panchayati Raj Institutions, Comptroller and Auditor General of India (November 2021).
-- **Attribution:** The official printed Gazette, CAG publication, or respective Departmental copies of these guidelines remain authoritative. This digital version is parsed for structural reference and verification compliance.
-
 Table 2: Delegation of administrative and financial powers in PRIs (Contd.)
 Level
 Nature of Power
@@ -322,10 +317,6 @@ AWP-1C: Supplement to Audit Plan after initial procedures in the Auditee Organiz
     - Details of sampling methodology adopted (e.g., random sampling, stratified sampling, or systematic sampling).
 
 ---
-
-## References & Source Attribution
-
-> **Note:** The text above is verbatim extracted from Part 2 of the "Guidelines for Financial Audit of Panchayati Raj Institutions" published by the Comptroller and Auditor General of India (CAG). The official printed Gazette and authorized Departmental copies remain authoritative for all legal, financial, and statutory purposes.
 
 | Sl. No. | Checks | Y/N | Remarks |
 | :--- | :--- | :--- | :--- |
@@ -442,10 +433,6 @@ c. Are deviations /irregularities pervasive in nature? If yes, details thereof?
 Prepared by ----------------------        Vetted/Checked by ------------------
 
 ---
-
-## References & Source Attribution
-
-> **Note:** This document is part of the "Guidelines for Financial Audit of Panchayati Raj Institutions" issued by the Comptroller and Auditor General of India (CAG). The official printed Gazette, manual, or authorized departmental publication of the Central Government of India remains authoritative for all legal, financial, and statutory interpretations.
 
 Whether description and situation of the property are recorded? | | |
 | Whether this register is being independently inspected and reviewed (during the year of audit with dates of such review)? | | |

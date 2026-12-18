@@ -221,10 +221,6 @@ The meeting ended with vote of thanks to the chair.
 
 ---
 
-## References & Source Attribution
-
-> **Note:** This document is parsed verbatim from the official publication of the Model Accounting System for Panchayats issued jointly by the Comptroller and Auditor General of India and the Ministry of Panchayati Raj, Government of India. The official printed Gazette or Departmental notifications remain authoritative for all legal and financial interpretations.
-
 MONTHLY/ANNUAL RECEIPTS AND PAYMENTS ACCOUNTS                                                             Format-I 
 of 
 Panchayat ...................................................... 
@@ -261,10 +257,6 @@ For the Month / Year ending .................................................
 | | **TOTAL CASH & BANK BALANCE (Part I + Part II)** | | | |
 
 ***
-
-## References & Source Attribution
-
-> **Note:** This document is part of the Model Account Formats for Panchayats issued jointly by the Comptroller and Auditor General of India and the Ministry of Panchayati Raj, Government of India. The official printed Gazette or Departmental copies issued by the respective authorities remain authoritative for all legal, financial, and audit purposes.
 
 medicine, registration fees, etc. 
 and contributions from public. 
@@ -413,10 +405,6 @@ Other Receipts
 | -- | Central | Uttar Pradesh, Madhya Pradesh | Bhopal | 20.11.2009 |
 
 ---
-
-## References & Source Attribution
-
-> **Note:** This document is part of the Model Accounting System for Panchayats, published by the Comptroller and Auditor General of India (CAG). The official printed Gazette or Department copy remains authoritative for all legal, financial, and statutory purposes.
 
 | Zone | States/Union Territories Covered | Headquarters | Date of Effect |
 | :--- | :--- | :--- | :--- |

@@ -220,10 +220,6 @@ The primary mechanism for communicating initial audit inquiries and observations
 
 ---
 
-## References & Source Attribution
-
-> **Note:** This document is parsed verbatim from the official records of the Directorate of Local Fund Audit, Government of Sikkim. In case of any discrepancy or legal interpretation, the official printed Gazette or Departmental notifications issued by the Government of Sikkim shall remain authoritative and legally binding.
-
 Rule 7: Requisition of Records and Production of Documents
 
 (1) The auditor may, by a written requisition, require the Executive Authority or any officer-in-charge of accounts, stores, or cash to produce before him any books, deeds, contracts, accounts, vouchers, receipts, or other documents which are in their custody or control, and which the auditor deems necessary for the purpose of the audit.
@@ -287,12 +283,6 @@ Rule 15: Annual Report of the Directorate
 The Director shall compile an annual consolidated report of the audit of local authorities and submit the same to the State Government for being laid before the Sikkim Legislative Assembly in accordance with Section 19 of the Act.
 
 ---
-
-## References & Source Attribution
-
-- **Source Document:** Directorate of Local Fund Audit (DLFA) Sikkim - Manual 2026 (Part 2 of 5).
-- **Statutory Authority:** The Sikkim Local Fund Audit Act, 2012 (Act No. 22 of 2012) & Sikkim Local Fund Audit Rules, 2014.
-- **Note:** This document is parsed and structured in accordance with the statutory document parsing standards for the Government of Sikkim and Central Government of India. The official printed Gazette or Departmental notification issued by the Government of Sikkim remains authoritative for all legal and operational purposes.
 
 Arrangements: The local authority must make suitable arrangements to enable the auditor to conduct the audit.
 
@@ -589,10 +579,6 @@ The State Finance Commission is constituted by the Governor of the State at the 
 
 ---
 
-## References & Source Attribution
-
-> **Attribution Note:** This document is part of a digitized series of statutory rules, manuals, and codes from the Government of Sikkim and Central Government of India. While rigorous care has been taken to preserve verbatim integrity and British English spellings in accordance with official publishing standards, users are advised that the official printed Gazette or Departmental notifications remain authoritative for all legal and administrative purposes.
-
 ### Rule 4: Inspection Reports and Settlement of Audit Objections {#rule-4}
 
 Following the completion of the field audit, the auditor must prepare and issue an Inspection Report (commonly referred to as the Local Audit Report or LAR). The management of these inspection reports and the settlement of audit objections follow a structured protocol:
@@ -600,12 +586,6 @@ Following the completion of the field audit, the auditor must prepare and issue 
 1. **Issuance of Inspection Report:** The Inspection Report detailing the findings, irregularities, losses, and procedural lapses must be forwarded to the Head of the local authority or the Executive Officer within a reasonable timeframe.
 2. **Response and Compliance by Auditee:** The auditee institution is statutorily required to furnish a comprehensive Action Taken Report (ATR) or reply addressing each audit observation and objection raised in the report within the stipulated statutory window (typically 30 to 90 days depending on the specific Act and Rules).
 3. **Review and Settlement:** The Director or authorised auditing officers review the replies furnished by the auditee. If the explanation and documentary evidence provided are satisfactory, the objection is dropped or settled. If the response is inadequate or if financial loss is established without proper justification, the objection is retained, and further recovery or surcharge proceedings are initiated.
-
-## References & Source Attribution
-
-- **Source Document:** Directorate of Local Fund Audit (DLFA) Sikkim - Manual 2026 (Part 4 of 5).
-- **Statutory Authority:** Government of Sikkim, Department of Local Fund Audit.
-- **Attribution Note:** This document has been parsed and formatted for digital reference. The official printed Gazette and authorized departmental copies published by the Government of Sikkim remain authoritative and legally binding.
 
 Concurrent Audit: A continuous, year-round audit of accounts conducted by auditors specially appointed by the Government. This is typically applied to larger institutions where a continuous check is necessary.
 

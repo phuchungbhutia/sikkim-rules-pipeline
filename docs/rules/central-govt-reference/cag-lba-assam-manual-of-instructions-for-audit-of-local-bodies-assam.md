@@ -5790,11 +5790,14 @@ with the credits shown in the cashier’s Cash book.
 kept of the Demand.
 ### 10.1.12 Audit of Remission Register: {#section-10-1-12}
 The duty of Audit is to:
+
 (i)
 Check the remission orders and lists of remissions with the Remission
 Register;
+
 (ii) To check the remission into the memorandum at the beginning of the bill
 books, and into the bill register;
+
 (iii) Check all the full remission with the cancelled receipts and see that all such
 receipts are forthcoming in audit for destruction;
 
@@ -7122,15 +7125,19 @@ defects, if any.
 Whether Service records of employees are maintained correctly as
 prescribed.
 ### 3. Miscellaneous/extra-ordinary expenditure etc.: {#section-3}
+
 (a)
 Whether expenditure on contingencies is incurred as per rules and with
 proper authority.
+
 (b)
 Whether sanction of higher authorities have been obtained, wherever
 necessary, with respect of each item.
+
 (c)
 Whether court cases either filed by the Panchayat (or) filed by others against
 the Panchayat were avoidable.
+
 (d)
 Whether sanction of complement authority has been obtained for each item
 of expenses on law suits.

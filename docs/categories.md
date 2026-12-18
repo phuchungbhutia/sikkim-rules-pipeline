@@ -46,7 +46,7 @@
 
 | Document | Code | Type | Status | Effective Date |
 | :--- | :--- | :--- | :--- | :--- |
-| [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | `ACT-2007-05` | act | `active` | 2007-05-17 |
+| [The Sikkim Municipalities Act, 2007](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | `ACT-2007-05` | act | `active` | 2007-05-17 |
 | [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) | `SGFR-2003` | rules | `active` | 2003-07-10 |
 | [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) | `SMFR-2018` | Base Rule | `Draft` | - |
 | [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) | `SPA-1993` | Act | `Amended` | - |

@@ -105,8 +105,29 @@ def split_runs(par: str) -> list[str]:
     return [p for p in out if p.strip()]
 
 
+FOOTER = "## References & Source Attribution"
+
+
+def dedupe_footers(text: str) -> tuple[str, int]:
+    """Keep only the final attribution footer; drop ones left mid-document by chunked formatting."""
+    lines = text.splitlines()
+    idxs = [i for i, ln in enumerate(lines) if ln.strip() == FOOTER]
+    if len(idxs) < 2:
+        return text, 0
+    drop = set()
+    for i in idxs[:-1]:
+        j = i
+        while j < len(lines):
+            ln = lines[j]
+            if j > i and ln.strip() and not ln.startswith(("- ", ">", " ", "\t")):
+                break
+            drop.add(j)
+            j += 1
+    return "\n".join(ln for k, ln in enumerate(lines) if k not in drop), len(idxs) - 1
+
+
 def process_body(body: str) -> tuple[str, dict]:
-    stats = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "table_candidates": 0, "inline_roman_left": 0}
+    stats = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "footer_dupes": 0, "table_candidates": 0, "inline_roman_left": 0}
     lines = body.splitlines()
     cleaned = []
     for line in lines:
@@ -177,7 +198,9 @@ def process_body(body: str) -> tuple[str, dict]:
             continue
         block.append(line)
     flush()
-    return "\n".join(out), stats
+    final, removed = dedupe_footers("\n".join(out))
+    stats["footer_dupes"] += removed
+    return final, stats
 
 
 def process_file(path: Path, fix: bool) -> dict:
@@ -213,12 +236,12 @@ def main() -> int:
     group.add_argument("--lint", action="store_true", help="Report only (default)")
     args = ap.parse_args()
 
-    totals = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "table_candidates": 0, "inline_roman_left": 0, "changed": 0}
+    totals = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "footer_dupes": 0, "table_candidates": 0, "inline_roman_left": 0, "changed": 0}
     for f in collect(args.paths):
         st = process_file(f, fix=args.fix)
         for k in totals:
             totals[k] += int(bool(st.get(k))) if k == "changed" else st.get(k, 0)
-        flags = ", ".join(f"{k}={st[k]}" for k in ("toc", "notes", "enum", "heading_body", "table_candidates", "inline_roman_left") if st.get(k))
+        flags = ", ".join(f"{k}={st[k]}" for k in ("toc", "notes", "enum", "heading_body", "footer_dupes", "table_candidates", "inline_roman_left") if st.get(k))
         if flags or st["changed"]:
             print(f"{f}: {flags}{'  (rewritten)' if args.fix and st['changed'] else ''}")
     print("\nTotals:", ", ".join(f"{k}={v}" for k, v in totals.items()))

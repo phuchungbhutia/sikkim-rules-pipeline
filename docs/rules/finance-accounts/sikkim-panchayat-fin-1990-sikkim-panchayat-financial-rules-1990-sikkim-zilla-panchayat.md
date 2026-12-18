@@ -327,10 +327,6 @@ Provided that where a particular payment or drawal has been authorised and appro
 
 ---
 
-## References & Source Attribution
-
-> **Note:** The text above is parsed verbatim from the official Sikkim Panchayat (Financial) Rules, 1990 and Sikkim Zilla Panchayat (Financial) Rules, 1991 source documents. In any matter of interpretation or legal dispute, the official printed Gazette or Department copies issued by the Government of Sikkim remain authoritative.
-
 ### Rule 7: Preparation of annual budget estimates of income and expenditure {#rule-7}
 
 (3) In addition to the major heads and minor heads of major heads prescribed for preparation of Income and Expenditure Account and annual budget estimates of income and expenditure the Zilla Panchayat may open suitable sub heads under the minor heads or major heads concerned to exhibit the expenditure on different activities and income from different sources. No minor and major head should, however, be added or removed without permission of the Director of Panchayats.

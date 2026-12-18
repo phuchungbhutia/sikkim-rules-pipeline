@@ -1465,6 +1465,20 @@
       "extracted_path": "raw_downloads\\extracted\\google_drive__tgs guidelines.txt",
       "ocr_applied": false,
       "md_path": "docs/rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md"
+    },
+    "https://sfc.sikkim.gov.in/otherdoc/otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf": {
+      "source_id": "sfc_portal",
+      "jurisdiction": "Sikkim",
+      "department": "Local Bodies",
+      "local_path": "raw_downloads\\sfc_portal\\otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf",
+      "hash": "a4773dd8b0a06eedabdca05c8245b6976703a611ce17d83bb10f9518c87998bb",
+      "link_text": "otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf",
+      "last_seen": "2026-12-18",
+      "previous_urls": [],
+      "status": "duplicate",
+      "extracted_path": "raw_downloads\\extracted\\otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.txt",
+      "ocr_applied": false,
+      "duplicate_of": "https://drive.google.com/file/d/1jbn08oZgKgy2FfCVDnIXANgKui7Rs2gY/view"
     }
   },
   "changes": [
@@ -2835,6 +2849,22 @@
       "url": "https://drive.google.com/file/d/1jKq-hV7fos04ol_-L2OYj0daiSCvlHzQ/view",
       "file": "PA-Guidelines2014-05-updated-062f4aa3d0af371-98564945.pdf",
       "note": "Formatted to Markdown: cag-pag-2014-performance-auditing-guidelines.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "sfc_portal",
+      "url": "https://sfc.sikkim.gov.in/otherdoc/otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf",
+      "file": "otherdoc-Ew93soT5gw0mRQ8UZlPSheOJ3Ji8IfeK0omCu2YV.pdf",
+      "note": "Content duplicate of https://drive.google.com/file/d/1jbn08oZgKgy2FfCVDnIXANgKui7Rs2gY/view (not formatted separately); byte-identical SHA-256 verified; supplied as clean source for Municipalities Act rebuild"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1jbn08oZgKgy2FfCVDnIXANgKui7Rs2gY/view",
+      "file": "Sikkim Municipalities Act, 2007.pdf",
+      "note": "Formatted to Markdown: act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md"
     }
   ]
 }
