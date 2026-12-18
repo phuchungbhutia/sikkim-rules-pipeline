@@ -230,8 +230,8 @@
       "drive_id": "1VBmEwfUw3L8dCNsPWeQXDJGlmqNOmKTM",
       "drive_folder": "Local Bodies",
       "drive_slug": "sikkim panchayat act 1993",
-      "extracted_path": "raw_downloads\\extracted\\google_drive__Sikkim Panchayat act 1993.txt",
-      "ocr_applied": false
+      "ocr_applied": true,
+      "extracted_path": "raw_downloads\\extracted\\google_drive__Sikkim Panchayat act 1993.txt"
     },
     "https://docs.google.com/document/d/1KwFBpHf_dZBB7hw0Lk9SNz8jSpiTma5wF_0H-Ilg3ao/edit": {
       "source_id": "google_drive",
@@ -309,12 +309,13 @@
       "link_text": "copy of  manual corrected.docx",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "duplicate",
       "drive_id": "11JLWRE7WoIVcz0xAtUBSEm4LLj6kCY61",
       "drive_folder": "Manual/2019/manual corrected",
       "drive_slug": "manual corrected",
       "extracted_path": "raw_downloads\\extracted\\google_drive__copy of  manual corrected.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "duplicate_of": "https://drive.google.com/file/d/1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy/view"
     },
     "https://drive.google.com/file/d/1V5UVGrW6FxgAlcuLQ_cKSvvveMiLZV4P/view": {
       "source_id": "google_drive",
@@ -325,12 +326,13 @@
       "link_text": "cover.docx",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "skipped",
       "drive_id": "1V5UVGrW6FxgAlcuLQ_cKSvvveMiLZV4P",
       "drive_folder": "Manual/2019/manual corrected",
       "drive_slug": "cover",
       "extracted_path": "raw_downloads\\extracted\\google_drive__cover.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "review_notes": "Cover page of the LFA Manual 2019 - already archived in full with that manual."
     },
     "https://drive.google.com/file/d/1Ye9g5MB2cqKUy3jxE9HFSgHmVPV9oi1o/view": {
       "source_id": "google_drive",
@@ -341,12 +343,13 @@
       "link_text": "Glossary of Abbrevations.docx",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "skipped",
       "drive_id": "1Ye9g5MB2cqKUy3jxE9HFSgHmVPV9oi1o",
       "drive_folder": "Manual/2019/manual corrected",
       "drive_slug": "glossary of abbrevations",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Glossary of Abbrevations.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "review_notes": "Glossary component of the LFA Manual 2019 - already archived in full."
     },
     "https://drive.google.com/file/d/1A6mUh5OhmzVxu6wGrkszDIJNeim9gMXf/view": {
       "source_id": "google_drive",
@@ -357,12 +360,13 @@
       "link_text": "PREFACE.docx",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "skipped",
       "drive_id": "1A6mUh5OhmzVxu6wGrkszDIJNeim9gMXf",
       "drive_folder": "Manual/2019/manual corrected",
       "drive_slug": "preface",
       "extracted_path": "raw_downloads\\extracted\\google_drive__PREFACE.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "review_notes": "Preface component of the LFA Manual 2019 - already archived in full."
     },
     "https://drive.google.com/file/d/1dMznvzHb7QBnimpUuHwDhZ8MzUFhr33U/view": {
       "source_id": "google_drive",
@@ -373,12 +377,13 @@
       "link_text": "TABLE OF CONTENTS.docx",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "skipped",
       "drive_id": "1dMznvzHb7QBnimpUuHwDhZ8MzUFhr33U",
       "drive_folder": "Manual/2019/manual corrected",
       "drive_slug": "table of contents",
       "extracted_path": "raw_downloads\\extracted\\google_drive__TABLE OF CONTENTS.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "review_notes": "Table of contents component of the LFA Manual 2019 - already archived in full."
     },
     "https://docs.google.com/document/d/109FlnYbHupfqDBClj4mi5yM7nTZW1PtxDGJHJAsiYg0/edit": {
       "source_id": "google_drive",
@@ -628,12 +633,13 @@
       "link_text": "~$_pension.htm",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "skipped",
       "drive_id": "0B-yqvfHwEiD7T3lVbXZDVlpxcWc",
       "drive_folder": "Old Documents/htm",
       "drive_slug": "pension",
       "extracted_path": "raw_downloads\\extracted\\google_drive__~$_pension.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "review_notes": "Temporary Microsoft Office lock file, not a document."
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7ejJ0TGRjVzA0ZFU/view": {
       "source_id": "google_drive",
@@ -1315,12 +1321,13 @@
       "link_text": "Compliance-Guidelines-approved-final-preface-05de4efef9159d0-85033036.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1JADBItp9SLA8i58JWYxXLIXt8PiOkckU",
       "drive_folder": "CAG",
       "drive_slug": "compliance guidelines approved final preface 05de4efef9159d0 85033036",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Compliance-Guidelines-approved-final-preface-05de4efef9159d0-85033036.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md"
     },
     "https://drive.google.com/file/d/1gLnaFvAmsbqhfNOkQIWsJsO3XwGYyHKg/view": {
       "source_id": "google_drive",
@@ -2727,6 +2734,62 @@
       "url": "https://drive.google.com/file/d/1wjSJ2udiAx7dH-OmDa5um03r0DjiDL3U/view",
       "file": "Local Fund Audit Depart Manual Vol - II.pdf",
       "note": "Formatted to Markdown: lfa-tn-manual-v2-the-tamil-nadu-local-fund-audit-department-manual-volume-ii.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1V5UVGrW6FxgAlcuLQ_cKSvvveMiLZV4P/view",
+      "file": "cover.docx",
+      "note": "Cover page of the LFA Manual 2019 - already archived in full with that manual."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1Ye9g5MB2cqKUy3jxE9HFSgHmVPV9oi1o/view",
+      "file": "Glossary of Abbrevations.docx",
+      "note": "Glossary component of the LFA Manual 2019 - already archived in full."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1A6mUh5OhmzVxu6wGrkszDIJNeim9gMXf/view",
+      "file": "PREFACE.docx",
+      "note": "Preface component of the LFA Manual 2019 - already archived in full."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1dMznvzHb7QBnimpUuHwDhZ8MzUFhr33U/view",
+      "file": "TABLE OF CONTENTS.docx",
+      "note": "Table of contents component of the LFA Manual 2019 - already archived in full."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7T3lVbXZDVlpxcWc/view",
+      "file": "~$_pension.htm",
+      "note": "Temporary Microsoft Office lock file, not a document."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/11JLWRE7WoIVcz0xAtUBSEm4LLj6kCY61/view",
+      "file": "copy of manual corrected.docx",
+      "note": "Another copy of the LFA Manual 2019: https://drive.google.com/file/d/1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy/view"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1JADBItp9SLA8i58JWYxXLIXt8PiOkckU/view",
+      "file": "Compliance-Guidelines-approved-final-preface-05de4efef9159d0-85033036.pdf",
+      "note": "Formatted to Markdown: cag-cg-2016-compliance-auditing-guidelines.md"
     }
   ]
 }
