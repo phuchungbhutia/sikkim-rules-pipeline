@@ -1445,12 +1445,13 @@
       "link_text": "tgs guidelines.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1U7VnzA_yJzJZvIXl-Vdr9hRxy0fDkPu7",
       "drive_folder": "CAG",
       "drive_slug": "tgs guidelines",
       "extracted_path": "raw_downloads\\extracted\\google_drive__tgs guidelines.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md"
     }
   },
   "changes": [
@@ -2709,6 +2710,14 @@
       "url": "https://drive.google.com/file/d/1lrj14hpI8wNikCr9DH6f_E4dcAb8ogvx/view",
       "file": "ODISHA_LOCAL_FUND_AUDIT_MANUAL_2014.pdf",
       "note": "Formatted to Markdown: olfam-2014-the-odisha-local-fund-audit-manual.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1U7VnzA_yJzJZvIXl-Vdr9hRxy0fDkPu7/view",
+      "file": "tgs guidelines.pdf",
+      "note": "Formatted to Markdown: cag-tgs-pg-2022-tgs-practice-guide.md"
     }
   ]
 }
