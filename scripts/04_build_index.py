@@ -107,6 +107,17 @@ def main():
         + "\n\n## Directory Tree\n\n```text\nrules/\n"
         + tree
         + "\n```\n"
+        + "\n## Copyright & Disclaimer\n\n"
+        + "- The archived texts are official Government publications: Government of Sikkim "
+        + "notifications, gazettes, codes and manuals, and Central Government of India reference "
+        + "manuals. Copyright in the original documents belongs to the respective Governments "
+        + "(Government of Sikkim / Government of India) or their departments.\n"
+        + "- They are reproduced here verbatim, including any copyright notice printed in them, "
+        + "for public access to official rules. No ownership is claimed over the statutory texts.\n"
+        + "- The [MIT licence](https://github.com/phuchungbhutia/sikkim-rules-pipeline/blob/main/LICENSE) applies only to the pipeline code and to the formatting of "
+        + "this archive, not to the archived documents.\n"
+        + "- This is an unofficial archive: the official printed Gazette or the authoritative "
+        + "departmental copy remains final in case of any discrepancy.\n"
     )
     (DOCS_DIR / "index.md").write_text(index_md, encoding="utf-8")
 
