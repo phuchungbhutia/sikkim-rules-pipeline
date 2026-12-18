@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "docling": {
+      "command": "docling-mcp-server",
+      "env": {
+        "DOCLING_MCP_CONVERSION_MODE": "local",
+        "DOCLING_MCP_OCR_ENGINE": "auto"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/sikkim-gov-rules"]
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    }
+  }
+}

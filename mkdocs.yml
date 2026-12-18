@@ -1,0 +1,40 @@
+site_name: Sikkim & Central Government Rules Archive
+site_description: Searchable, indexed Markdown archive of SFR, SGSR, SPWD Code & Manual, and Central Govt. reference rules.
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+plugins:
+  - search
+  - tags
+extra_css:
+  - stylesheets/civic.css
+nav:
+  - Home: index.md
+  - Browse by Category: categories.md
+  - Browse by Tags: tags.md
+  - Changelog: changelog.md
+  - Credits & Disclaimer: credits.md

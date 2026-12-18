@@ -1,0 +1,22 @@
+# Raw binary downloads are never committed; only the state registry is tracked
+raw_downloads/*
+!raw_downloads/state.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MkDocs build output
+site/
+
+# Secrets / local env
+.env
+GEMINI_API_KEY*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,59 @@
+categories:
+  - id: finance-accounts
+    label: "Finance, Accounts & Audit"
+    path: "docs/rules/finance-accounts/"
+  - id: service-personnel
+    label: "Service, Conduct & Personnel"
+    path: "docs/rules/service-personnel/"
+  - id: pension-benefits
+    label: "Pension, GPF, TA & Allowances"
+    path: "docs/rules/pension-benefits/"
+  - id: works-procurement
+    label: "Public Works, Engineering & Procurement"
+    path: "docs/rules/works-procurement/"
+  - id: local-bodies-rti
+    label: "Local Bodies, Statutory & RTI"
+    path: "docs/rules/local-bodies-rti/"
+  - id: central-govt-reference
+    label: "Central Government of India Reference"
+    path: "docs/rules/central-govt-reference/"
+
+tags:
+  - sikkim
+  - central-india
+  - base-rule
+  - amendment
+  - gazette
+  - office-memorandum
+  - circular
+  - manual
+  - code
+  - act
+  - financial-rules
+  - audit
+  - treasury
+  - budget
+  - delegation-of-powers
+  - procurement
+  - works
+  - service-conditions
+  - leave
+  - discipline-appeal
+  - conduct
+  - superannuation
+  - extension-of-service
+  - pension
+  - gpf
+  - travelling-allowance
+  - da
+  - medical-attendance
+  - rti
+  - local-bodies
+  - vigilance
+  - staff-car
+  - active
+  - amended
+  - superseded
+  - repealed
+  - ocr-processed
+  - contains-tables
