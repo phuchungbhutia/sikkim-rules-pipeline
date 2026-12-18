@@ -16,7 +16,7 @@ amends: null
 source_url: "https://drive.google.com/file/d/1wjSJ2udiAx7dH-OmDa5um03r0DjiDL3U/view"
 ocr_applied: false
 last_verified: "2026-12-17"
-review_notes: "Formatted verbatim from the extracted text of the Tamil Nadu Local Fund Audit Department Manual Volume-II (corrected up to 31.12.2008, foreword dated 14.06.2009). Archived as a non-Sikkim reference manual under the finance-accounts category. No OCR applied."
+review_notes: "Formatted in full, verbatim, from the extracted text of the Tamil Nadu Local Fund Audit Department Manual Volume-II (corrected up to 31.12.2008; foreword dated 14.06.2009). The source is a Tamil Nadu manual archived as a non-Sikkim reference, so jurisdiction follows the archive's Central-India convention for non-Sikkim documents. Normalisations: wrapped PDF lines joined into paragraphs; headings recased; multi-space and line-break artefacts inside sentences removed; OCR quote artefacts (―x‖, „x‟) converted to plain quotes; and only unmistakable character errors corrected (Rs.l,20,000 -> Rs.1,20,000, Sec. 14(l) -> 14(1), 26.3.9I -> 26.3.91, Sex. -> Sec., G.0. -> G.O., I 73490 -> 173490, I00 -> 100). Everything else is kept as printed, including numbering quirks (repeated 2./3./4., missing serials), typos, British spellings, truncated G.O. references and cut-off sentences (e.g. the defalcation para ending 'should be made to the', and G.O. dates ending in '-'). Multi-column fragments were rebuilt as Markdown tables (auditable institutions, entrustment of audit, mandays, establishment and staffing norms, water-supply and public-health posts, technical assistant, WBM aggregates, cement requirement, statement of liabilities and assets): column reading order is inferred, and cells whose values did not survive extraction are left blank rather than invented. Where value lists could not be reliably paired with item lists (life of extra fittings, fuel consumption, electrical-material replacement), items were paired in printed order and the last unpaired item left blank. Org-chart, ledger illustrations, proforma rate computations and similar layout-dependent blocks are preserved as fenced text blocks. No source text was summarised, dropped or truncated; no OCR was applied."
 ---
 
 # The Tamil Nadu Local Fund Audit Department Manual Volume – II
@@ -2808,9 +2808,12 @@ a. The property tax is to be revised / assessed as the case may be on the buildi
 
 (iii) Thatched
 6. Use of the Building
-   (i) Owner occupied Residence
-   (ii) Rental Residence
-   (iii) Industrial
+
+(i) Owner occupied Residence
+
+(ii) Rental Residence
+
+(iii) Industrial
    (iv) commercial
 7. Age of the Building
 8. Zone
@@ -6953,10 +6956,15 @@ The checks are to be exercised are:-
 (1) There should be budget provision for purchase of articles of stationary.
 (2) Yardstick for the quantity of various articles of stationary to be purchased every year should be prescribed by the Regional Director of Municipal Administration with due regard to the volume of work in Municipality and the articles already in stock. It should not however, be based on past consumption.
 (3) Tenders should be restricted to reputed dealer including Co-operative Super-Markets as per a list settled by the Regional Director of Municipal Administration. Sales Tax and Income Tax clearance certificate should be insisted upon to ensure that spurious firms are not included in the list.
-(4) (a) Regional Director of Municipal Administration concerned may advertise in widely read newspapers requiring all the stationary companies in the State to register their names with the Regional Director of Municipal Administration concerned.
-   (b) While registering the names, each firm should send a Sales Tax declarations to the Regional Director of Municipal Administration after getting it attested by the Sales Tax Department with the office seal of the Sales Tax Department.
-   (c) On receipt of the letters from the firms, the Regional Director of Municipal Administration will prepare a list of approved dealers after verifying the Sales Tax declarations form and ensuring that the firms are not bogus ones and approve a list of companies and communicate it to all the Municipalities under his administrative control. The Regional Director of Municipal Administration may include Co-operative Super Market and other principal stationary manufacturers like Gestetner, Kores Company, etc.,
-   (d) Regional Director of Municipal Administration should send a copy of the above list of firms approved by them for purchasing stationary articles by the Municipalities to the concerned Assistant Director of Local Fund Audit in their regions also for reference in audit.
+(4)
+
+(a) Regional Director of Municipal Administration concerned may advertise in widely read newspapers requiring all the stationary companies in the State to register their names with the Regional Director of Municipal Administration concerned.
+
+(b) While registering the names, each firm should send a Sales Tax declarations to the Regional Director of Municipal Administration after getting it attested by the Sales Tax Department with the office seal of the Sales Tax Department.
+
+(c) On receipt of the letters from the firms, the Regional Director of Municipal Administration will prepare a list of approved dealers after verifying the Sales Tax declarations form and ensuring that the firms are not bogus ones and approve a list of companies and communicate it to all the Municipalities under his administrative control. The Regional Director of Municipal Administration may include Co-operative Super Market and other principal stationary manufacturers like Gestetner, Kores Company, etc.,
+
+(d) Regional Director of Municipal Administration should send a copy of the above list of firms approved by them for purchasing stationary articles by the Municipalities to the concerned Assistant Director of Local Fund Audit in their regions also for reference in audit.
 (5)
 
 (a) The Municipal Commissioners should call for tenders from the firms Mentioned in the approved list only. Specifying the quantity required (i.e., quantity fixed by the Regional Director of Municipal Administration for the year) under each category of article and the tender notice should contain detailed specification of the articles, viz, weight, brand, size, make, etc.
@@ -14590,4 +14598,3071 @@ The Village Panchayat / Town Panchayats other executing agencies shall make avai
 - Whether request of physically handicapped persons have been considered.
 - Whether the job cards have been distributed and the entries are made in the job card and whether such entries
 
-<!-- APPEND src=22902 -->
+match with the entries in the Muster roll.
+- Whether any corrections are made in the NMR and job cards.
+- Whether social Audit is undertaken by the Village Panchayats by volunteers or Self help Groups as pointed out by Collector and the report of Social audit team may also be seen.
+- Whether the Measurement Books are maintained and measurements are recorded
+- Is there any diversion of funds.
+- Whether all the expenditure are incurred with prior sanction of Panchayat.
+
+In cases of emergency ratification of Panchayat should be obtained immediately or in the next meeting. In case of Scheme funds whether the cheque is drawn as per the proceedings of BDO.
+
+- Whether the permissible works have been selected and done as per the guidelines of the Scheme?
+- Whether Payments made for labour component only and not for utilizing machineries?
+- Whether any payment made towards unemployment allowance due to non providing employment.
+
+(Director of Local Fund Audit D.O. Rc. No.9028 / PUA-1/05 Dt:3-8-2007)
+
+After careful examination of the recommendations of the Director of Rural Development and Panchayat Raj, the Government sanction the following posts in the six districts viz., Cuddalore, Villupuram, Tiruvannamali, Nagapattinam, Dindigul and Sivaganga, where the Tamil Nadu Rural Employment Guarantee Scheme is under implementation till the scheme is in existence or the necessity of the post ceases whichever is earlier.
+
+- 180 posts of Computer Assistants and 180 posts of Technical Assistants (two posts of Computer Assistant and two posts of Technical Assistant for each of the 90 blocks in six districts).
+- 383 posts of Technical Assistants at the rate of one for every ten Village Panchayats in six districts.
+
+For Computer Assistants (two per block), the Collectors shall recruit the eligible persons by calling for a list from the Employment Exchange or through outsourcing them on contract basis by prescribing a qualification of Degree in Computer Applications or Computer Science. They shall be paid Rs.4000/- per month on consolidated pay.
+
+The selection of two Technical Assistants per block and one for every ten Village Panchayats shall be made by calling for the list from the Employment Exchange and conducting a simple test for them or by outsourcing them locally on contract basis and place them on consolidated pay of Rs.4,000/- per month. The qualification for the post of Technical Assistant shall be Diploma / Degree in Civil Engineering.
+
+(G.O.(Ms) No.153 Rural Development and Panchayat Raj (CGS I) Dept. Dt: 20-10-2006)
+
+The Government have carefully examined the proposals of the Director of Rural Development and is of the view that since the Government is already implementing a free housing scheme (IAY) in the villages, another scheme for construction of houses need not be taken up. The Government have however decided to implement the scheme for up gradation of the Kutcha houses only. Accordingly, the Government direct that 20000 kutcha houses (existing thatched roof and Kutcha or mud walls) be upgraded during the current year (2004-05) and 100000 houses during the current year (2004 – 05) at a total unit cost of Rs.10000/- (Rupees ten thousand only) for such house on the following lines:
+
+- The Government will sanction a sum of Rs.2500/- (Rupees two thousand and five hundred only) or 25% of the cost of the upgradation whichever is less as subsidy being the State Government grant for upgrading each kutcha house.
+- Banks and Financial institutions shall extend a loan of Rs.7000/- (Rupees seven thousand only) for each house through self help groups at the interest rate as per the priority sector lending rates with the repayment period as 70 monthly instalments.
+- The beneficiary's contribution shall be Rs.500/- (Rupees five Hundred only) either in the form of cash or labour.
+- The scheme shall be implemented with Bankers Participation through the woman's Self Help Groups.
+
+(G.O.Ms.No.29 Rural Development (CSS-1) Dept. dt:9-3-2005)
+
+The Block Development Officers (Village Panchayats) may be made independent drawing officers as in the case of the Block Development Officers (Block Panchayat) and 50% of the Budget provision may be placed at their disposal itself since they have control over almost 50% of the Block staff and the schemes implemented in Block Panchayats.
+
+In pursuance to the Govt. orders cited and as requested in the Govt. letter 2nd cited, the BDOs (Village Panchayats) are hereby authorised to act as drawing officers to operate the following head of account and also to incur expenditure towards salary etc, from the B.E. 2007-08 already communicated.
+
+1. 2225-01-789-AB (Extension Officers (ADW) to implement the programme intended for the Welfare of the SC / ST under Special Component Plan – Village Panchayats)
+2. 2501-06-003-JC (Swarna Jayanthi Gram Swarozgar Yojana Village panchayats)
+3. 2505-01-702-JP (Sampoorna Grameen Rozgar yojana – Village Panchayats).
+4. 2515-00-001-AT (Block Head Quarter – Village Panchayats)
+5. 2515-00-800-KV (Strengthening of Block Administration implementation of Anti-poverty programme – Village Panchayat)
+
+(Director of Rural Development and Panchayat Raj Rc. No.21187/07/Budget-1 dt:17-8-2007)
+
+The Director of Rural Development and Panchayat Raj will be the estimating reconciling and controlling authority for the New Heads of Accounts indicated in Para 3 above.
+
+G.O. Ms. No.141 RD & PR (SGS-1) Department dt:9-8-2007
+
+### 34. Expenditure: {#section-IV-34}
+
+The audit of expenditure require a fair knowledge of rules and regulations and executive orders of Government on various matters issued from time to time. Hence it is necessary that the auditors equip themselves with the relevant rules before taking up the audit on the expenditure side.
+
+The following are the various main items of expenditure:
+
+- Establishment;
+- Travelling Allowance;
+- Postage, Stationery and Printing and other contingencies;
+- Works;
+- Refund of Deposits;
+- Advances.
+
+The audit of vouchers relating to the above items are dealt with below:
+
+### 35. Establishment Vouchers: {#section-IV-35}
+
+The audit instructions given in the Municipal chapter should be generally followed in respect of panchayat union Establishment also. The following registers should be checked during audit and instructions issued for the check of Register given in Municipal chapter should be followed.
+
+- Establishment Audit Register;
+- Service Registers;
+- Register of Increment Certificates;
+- Register of probationers;
+- Register of service registers;
+- Acquittance Register.
+
+Note: 20% of the Service Register need be checked. Cent percent check of entries in the Service Registers regarding the fixation of pay increment and leave etc., should be exercised while selecting the Service Registers, priority should be given to those who retire from service in one or two years.
+
+(G.O.Ms.No.55 Finance (4.F), dated 25th July 1991.)
+
+Note: All the supplemental bills should be verified and audited with reference to Service Registers. Establishment Audit Register and other connected records.
+
+### 36. Staffing Pattern of Panchayat Union Council {#section-IV-36}
+
+**Block Development Officer (B.Pt)**
+**Block Development Officer (V.Pt)**
+
+OFFICERS
+
+- Extension Officer (Administration)
+- Extension Officer (Small saving & Pub. Relations)
+- Extension Officer (Adi Diravida welfare)
+- Extension Officer (Co-operation)
+- Extension Officer (Social welfare)
+- RWO (Women) & Assistants to above posts.
+
+Staff
+
+- Assistant
+- Jr. Assistant
+- Typist
+- Accountant
+- Cashier
+- Jeep Driver
+- Record clerk
+- Office Asst. -2
+
+Pt. Union Dispensaries and Carpentry and Blacksmithy units
+
+- Fitter
+- Electrician
+- Tailoring Instructors and others paid from G1. Fund
+
+Union Engineer
+
+- Oversear
+- Road Inspectors
+
+**Block Development Officer**
+
+OFFICERS
+
+1. Extension Officer (Pts) (2)
+2. Extension Officer (Scheme)
+3. Union Engineer - 1
+4. Deputy B.D.O.
+
+Staff
+
+- Assistant -1
+- Accountant -1
+- Oversear - 1
+- Assistant
+- Jr. Assistant
+- Typist
+- Office Assistant
+
+| Category | Qualification |
+| :--- | :--- |
+| 1. Clerks and Cashiers | Must have passed the matriculation Examination of the University of Madras or must have passed the Secondary School Leave Certificate Examination issued under the authority of the Government of Tamil Nadu and must have been declared eligible for the College Course or any equivalent examination held by any other University or Institutions recognized by the University Grants Commission for the purpose of its grant or must possess the minimum general educational qualification prescribed in the Tamil Nadu State and Subordinate Service Rules. |
+| 2. Head Clerk | (Same as for Item (1) above) and must have passed the Panchayat Development Account Test, the Department Test for Officers of the panchayat Development Department and must have put in not less than three years of service as Clerk in a Panchayat Union. |
+| 3. Typist | Must possess the minimum general educational qualification prescribed in the Tamil Nadu State and Subordinate Service Rules. Provided that if no person possessing the said qualification is available, a person not possessing the said qualification may be appointed: and Must have passed the Government Technical Examination in Typewriting by the Higher Grade (Tamil or English) Provided that if candidates who have passed the Government Technical Examination by the Higher Grade (Tamil or English) are not available for appointment as typists, candidates who have passed the Government Technical Examination in Typewriting by the Lower Grade at an examination held after the Ist January 1933 may, if otherwise qualified by appointed thereto. |
+| 4. Record Clerk | Completed Secondary School - Leaving Certificate. Provided that a person who has rendered war service shall be eligible for appointment to posts for which the minimum general educational qualification referred to above has been prescribed, if he has appeared for the Secondary School Leaving Certificate Examination of the State. |
+| 5. Pharmacist | Should not have completed 26 years on the first day of July of the year in which the selection is made. Pharmacist must have undergone a successful course in such training as may from time to time be prescribed by the Government. |
+| 6. Maternity Assistant | Must have attained the age of 18 years, if the candidate is a married woman and 20 years in the candidate is an un married woman but must not have completed or will not complete, as the case may be, 35 years on the first day of July of the year in which the selection is made. |
+| 7. Assistant Surgeon / Medical Officer | Should not have completed 35 years on the first day of July of the year in which the selection is made.<br>Must be a registered practitioner within the meaning of the Tamil Nadu Medical registration Act, 1911 (Tamil Nadu Act IV of 1914)<br>Must have obtained the degree of M.B.B.S. of any university or institution recognized by the University grant commission for the purpose of its grants; and<br>Must have served for a period of not less than one year in one of the following capacities, namely (i) House surgeon, House Physicist, Clinical Assistant or Honorary assistant Surgeon in the Government Hospitals in the State or in any of the hospitals or dispensaries maintained by the Local Bodies or (ii) Medical Officer-in-charge of a subsidised or non-subsidised rural dispensary in the State. |
+
+Medical Officer: Rs. 1340-2435; 2200-4000; 8000-275-13500.
+
+### 37. Appointment {#section-IV-37}
+
+Appointment to the several categories shall be made as follows:
+
+1. By Direct recruitment or
+2. By promotion from any post under the panchayat union council.
+
+**Appointing authority:** The appointing authority for the different categories of posts shall be the Commissioner.
+
+Provided that no appointment shall be made without the prior approval of the Appointment committee.
+
+Provided further that, in respect of appointment to the posts of Assistant Surgeon, Junior Assistant Surgeon, Class I and Junior Assistant surgeon class II, the Director of Health services and family Welfare and in respect of appointment to the post of Assistant Medical Officer (Indian Medicine), the Director Indian Medicine shall be consulted and that in respect of appointment to the other posts, the District Medical Officer shall be consulted.
+
+It should be particularly seen,
+
+- that the salaries and allowances of staff other than those not borne on Panchayat Union Establishment are not charged to panchayat union funds.
+
+Note: 1. The following posts have been classified, as those borne under Government and their pay and allowances are met from state funds.
+
+- Commissioner;
+- Manager;
+- Accountant;
+- Assistant;
+- Jeep Driver; (Govt. side)
+
+Note: One post of Junior Assistant which was originally borne under Education Establishment, should be transferred to the office of the Assistant Educational Officer at once (Vide G.O.Ms.No.1927, Education, dated 4th December 1987)
+
+Note: The pay and allowance of other staff (viz.) cashier, Junior Assistants, Record Clerks, Typists and Office Assistants shall be debited to panchayat union General Fund.
+
+(G.O.Ms.No.1225, LA, dated 20th July 1960)
+
+### 38. Important Government Orders Relating to Establishment {#section-IV-38}
+
+Government have issued from time to time orders which should be borne in mind while auditing the establishment bills.
+
+Note 1: In G.O.Ms.No.130, Rural Development and Labour Administration, dated 22nd May 1974 Government have provincialised the following panchayat union staff w.e.f 01-04-1974. But their pay and allowances, etc., are continued to be met from General Funds
+
+- Junior Assistants
+- Typist
+- Cashier
+
+Note: Government have fixed norms for various posts in panchayat unions. However Government will continue to exercise the power of sanction and renewal of posts in Local bodies.
+
+(G.O.Ms.No.450, Rural Development and Labour Administration, dated: 2nd June 1987)
+
+Note 2: The services of all panchayat union staff have been made pensionable with effect from 01-04-74.
+
+In the case of supplemental bills the correctness of non-drawal certificate shall be verified.
+
+Note: This should be verified by reference to original bill in which the amounts were withheld or refunded and it should be seen whether the numbers and date of subsequent bills have been noted in the original bills.
+
+- That the payment of arrears is supported by proper sanction
+- that the amounts have been disbursed to the individuals concerned and their acquittance obtained in the acquittance register.
+
+A person shall be deemed to possess a completed S.S.L.C., if he has appeared for the S.S.L.C. Public Examination.
+
+(Explanation (I) under G.O.Ms.No.2385, Public Service Department, dt: 20-10-70 (Vide also memo NO.82650E5/65/ LA / dt: 01-07-65.)
+
+A pass in the matriculation examination through correspondence course of a University can be considered as equivalent to pass in the S.S.L.C. Examination of this state. If a candidate has failed in the Matriculation examination of a University as private candidate, then his/her certificate (failed) cannot be treated as equivalent to any standard in recognised school of Tamil Nadu. A mere appearance for matriculation through correspondence course of a University cannot be equated to that of appearance for the S.S.L.C. Examination of Tamil Nadu.
+
+(Govt. Lr.No.137549/EIII/79-7, RD&LA, Dt 08-03-81)
+
+Minimum General Educational Qualification is S.S.L.C. eligible for college course, Marks are not necessary.
+
+(G.O.No.3458, Public Service, dated: 31-10-74)
+
+The extension of time granted for two years from 12-4-87 for acquiring the test qualification by R.W.O.s and others as per G.O.Ms.No.485, RD, dt: 19-06-87 has already expired on 11-4-89. The Government have decided not to grant any further extension of time.
+
+(Govt.Lr.No.24638/E4/90-1/11-05-90 RD Department)
+
+The pay of typist posted as clerk is to be paid at pay last drawn as typist excluding special pay. Regarding drawal of increment the provision to note under F.R.31(A) will be followed. The pay of cashier of panchayat union appointed as Junior Assistant may be fixed at last pay drawn whether the appointment was made at their own request or not.
+
+(Memo.No.136072/EIII/67-2/RD&LA, dated: 29-12-1967)
+(Memo. No. 136863/EB/67-13/RD&LA, dated: 24-12-1968)
+
+The Appointment committee may fill up the vacancies arise in the post of Record clerk and Office Assistant by following the procedures prescribed in the Government order.
+
+(G.O. Ms. No.114 R.D. (E5) Dept. Dt: 06-05-2000)
+
+Ward boys working in rural dispensaries are treated as full time employees.
+
+(Government Letter No.(Ms.) 496, H & FW department, dated 9-3-82
+
+### 39. Persons Working in Consolidated Pay Brought into Regular Establishment {#section-IV-39}
+
+The persons who have completed 10 years of service in a Panchayat Union who are working in a consolidated pay and recruited before 1-4-1981 may be brought into regular establishment by the District Collector subject to the fulfillment of the following conditions:
+
+- The condition prescribed in G.O. Ms. No.878 RD & LA dt: 15-5-1981 shall be scrupulously followed.
+- The persons who are appointed on or after 1-4-1981 in a consolidated pay should not be brought into regular establishment by the District Collector.
+- The persons working in Govt. Offices in a consolidated pay should not be brought into regular establishment.
+- The ratification of Government shall be obtained within 3 months.
+
+(G.O. Ms. No.217 / R.D.D dt: 3-7-1997)
+
+Clerks of Village or Town Panchayat with a minimum of 5 years of service may be appointed as Record Clerk or Junior Assistant subject to the condition that they possess the prescribed qualification.
+
+The rules regarding age and educational qualification prescribed to Last Grade Service of Panchayat Union Council in G.O. Ms.No.88, RD & LA, dated 8-1-1971 as amended from time to time come into effect from 1-4-1974. The unqualified candidates appointed after 1-4-1974 may be treated as menial and contingent establishment
+
+(G.O.Ms.No.642, Rural Development and Local Administration, dated 29th April 1978).
+
+### 40. Gang Mazdoors: {#section-IV-40}
+
+The appointment of Gang Mazdoors from 01-04-79 has been banned by Government.
+
+(G.O.Ms.No.1661, R.D. and L.A., dated 17th October 1979.)
+
+The services of the Gang-Mazdoors working in panchayat unions who have put in 10 years of service as on 01-04-1979 may be brought in to the time scale of pay subject to the conditions that the ban on fresh recruitment of Gang-Mazdoors may be continued and that the total number of Gang-Mazdoors is brought to level justified by the work-load norms. They are also eligible to draw D.A., H.R.A., etc., at the rate admissible under the orders in force from time to time and additional benefits such as joining time, H.R.A., Earned leave at the rate of 1/22 of duty and accumulation of leave upto 60 days, unearned leave on M.C. for six months and maternity leave. Separate orders of Government should be obtained sanctioning specific number of Gang Mazdoors on the time scale of pay under various Panchayat unions.
+
+(G.O.Ms.No.1661, RD&LA, dated: 17-10-79)
+
+The services of the Gang Coolies who have put in more than five years of service excluding period of break as on 01-04-79 can be regularised w.e.f. 24-05-85. The concessions granted in G.O.Ms.No.1661, RD, 17-10-79 are applicable to these gang coolies.
+
+(G.O.Ms.No.664, RD, dt: 21-08-86)
+
+The age of retirement of Gang Mazdoors who were brought into regular time scale of pay shall be fifty eight years.
+
+(G.O.Ms.No.1829, RD&LA, dt: 9.12.83)
+
+The N.M.R.s who are appointed for the maintenance of the roads may be brought into regular establishment after completion of 10 years of service
+
+(G.O. Ms. No.136/R.D.D. dt: 28-4-1997)
+
+### 41. Full Time Contingent Staff: {#section-IV-41}
+
+The full time contingent staff in panchayat unions, Town Panchayats and panchayat Townships who have put in ten years of service and more without break as on 1-4-1981 are brought into regular establishment with a time scale of pay subject to the following conditions:
+
+- The contingent staff will be brought into regular establishment based on the seniority in the respective category of the concerned panchayat institutions and the pay on the time scale of pay shall be fixed based on the total emoluments or wages last drawn by them.
+- They shall be eligible for benefits like leave and medical facilities applicable to the employees in local bodies having identical scale of pay.
+- No new posts in the category of contingent establishment after 1-4-1981 should be created and vacancies after 1-4-1981 should not be filled up.
+- The Director of Rural Development is empowered to fix the total strength of the employees under contingent establishment in each panchayat union based on the work load and actual need therefore as on 1-4-1981, taking into account the financial position of the Panchayat Unions concerned.
+- In future as and when employees borne on the contingent establishment complete 10 years of service, the executive authority of the panchayat institutions should send necessary proposals to bring them to time scale of pay through the Collector of the District concerned and Director of Rural Development, Madras for approval of Government after the total strength in each category is fixed by or Director of Rural Development.
+- The panchayat union should bear the additional cost from their own funds without affecting their other programme.
+
+(G.O. Ms. NO.878, RD & LA, dated 15-05-1981)
+
+The legal heirs of gang mazdoors (Road works) who had completed 10/5 years of Services and brought into regular time scale of pay and who die in service of panchayat union may be appointed in panchayat union service subject to fulfilment of educational and other qualification on compassionate grounds. They however can not be appointed in the place of gang-mazdoor (Road works) with reference to ban orders issued in G.O. Ms.No.1661, RD&LA, dated 17-10-1979.
+
+(G.O.Ms.No. 64, RD, dated 26-3-1992)
+
+The services may be regularised with effect from 26-6-2000
+
+The service registers of the persons who are going to retire within two years shall be scrutinised in audit without any omission.
+
+The defects if any noticed shall be brought to the notice of the Commissioner besides sending a report to the District Collector.
+
+The excess payment if any shall be worked out in audit.
+
+The correctness of date of birth, regularisation, declaration of probation, pay fixation, awarding of Selection / Special Grade, rectification of anomalies based on the Government orders and circular instructions and service verifications shall be ensured in audit.
+
+The retrospective regularisation before the issue of Government order shall be objected in audit.
+
+(G.O. No.878 R.D. and L.A. Dept. dt: 15-5-81)
+(G.O. No.271 R.D. Dept. dt: 3-7-97)
+(Director of Rural Development Department Letter No.16500/84/E1 dt: 16-1-99 and 27-9-99)
+(G.O. Ms. No.267 R.D. Dept. dt: 22-12-99)
+(Director of Rural Development Dept. Letter No.13055/2000/E1 dt: 23-4-2000)
+(Govt. Lr. No.47729/E7 / 2000-6 / R.D. Dept. dt: 9-3-2002)
+(Head Office Letter No. P.U. Audit-1 / 6476 / 05 dt: 20-9-05 (Circular No.22/2005) and (55428 / 06 / 2005 dt: 29-11-2005 (Circular No.33/2005))
+
+Contingent employees brought under Regular establishment have to be treated as direct recruitment and allowed only minimum of time scale. If the total emoluments in the scale of pay (viz. pay, D.A. and other allowances) happen to be lesser than the total emoluments drawn prior to the entry into regular establishment then the difference has to be treated as adhoc allowance and paid to them till the difference in their total emoluments is set right.
+
+(G.O.Ms.No.780, RD&LA, dt 01-10-86)
+
+### 42. Rural Welfare Officer: {#section-IV-42}
+
+Counting of the period of training undergone by Rural Welfare Officers: The orders issued in G.O. Ms. No.85, Rural Development Department dated.10-7-2002 shall be given effect to retrospectively from 30-7-92 and that all the Rural Welfare officers retired on or after 30-7-92 shall be eligible to count the period of training undergone for pensionary benefits.
+
+(Secretary Letter No.34947/E7/2002-6/Rural Development Department, dt: 9-1-2003)
+
+### 43. Deputy Block Development Officers: {#section-IV-43}
+
+The Special Rules for Tamil Nadu panchayat Development sub-ordinate Service covering the posts of Block Development Officers, Deputy Block Development Officers and Extension Officers have been issued.
+
+In rule 3 of Special Rules for the Tamil Nadu Panchayat Development Subordinate Service, among others, the following service qualification have been prescribed for promotion to the post of Deputy Block Development Officer.
+
+Must have served as Extension Officer (Panchayats) for a period of not less than one year.
+
+G.O. Ms. No.154 Rural Development and Panchayat Raj (E4) Dept. Dt: 20-10-2006
+
+### 44. Electrician, Helper and Fitter: {#section-IV-44}
+
+As per G.O. Ms. No. 180, Rural Development, dated 09.06.1997, Water supply maintenance staff have been put under the control of the Panchayat Union Commissioner and hence Panchayat Union Commissioners are instructed to continue to pay salary to the Water Supply Maintenance Staff (Electricians, Helpers and Fitters) from the Panchayat Union Funds until further orders.
+
+(Govt Lr. No. 258591E5/97-1, Rural Development (E5) Development, Dt : 18.06.97)
+
+Govt. direct that the scale of pay of the post of Mechanic cum-Fitter / Fitters employed in Rural water supply maintenance wing at Block and Divisional level be revised as follows:
+
+| Name of the Post | Existing scale of pay | Revised scale of pay |
+| :--- | :--- | :--- |
+| Mechanic cum Fitter | Rs. 555-970 from 1.10.84 | Rs.610-1075 notional effect from 1-10-84 and monetary effect from 1-4-86 |
+| Fitter | Rs.610-1075 | Selection grade Rs.705 – 1230 |
+| | Selection grade | Selection Grade Rs.950 – 1500 with effect from 1-6-88. |
+
+The revised scale of pay ordered above shall take notional effect from 1-10-84 and monetary benefit from 1-4-86. The fixation and arrears in the revised scale shall be made as per Tamil Nadu Revised Scales of Pay Rules 1985 and 1989.
+
+Selection Grade Pay shall be regulated, based on the ordinary grade scale of pay as per G.O. Ms. No.304, Fin. Dt.28-3-90 as amended in G.O. Ms. No.215, Fin. Dt.22-3-93 subject to proviso 4 therein.
+
+Granting of personal pay to the Fitters / Mechanic cum Fitters in the Rural Water Supply Maintenance Wing will be governed by the rules issued in G.O. Ms. No.664, Fin., dt.24-8-92.
+
+(G.O. Ms. No.41 Rural Development dt: 1-3-1999)
+
+Government direct that the Fitters who have drawn pay in the scale of pay of Rs.950-1500 from 1-6-88 but redeployed at Block level Helpers to Electricians with scale of pay of Rs.750-945 shall be given protection of the scale of pay of Rs.950-1500 as personal to them.
+
+The status of the 57 Fitters as Panchayat Union Employees and that of the Electricians and 57 Helpers as Govt. employees accorded with the G.O. Ms. No.321, M.A. & W.S. dt: 24-3-98 and G.O. Ms. No.270, RD dt: 24-12-92 prior to the re-deployment will continue irrespective of the fact that they are paid from devolution grant of Panchayats.
+
+(G.O. Ms. No. 42 Rural Development dt: 13-1999)
+
+The Employees in the post of Fitter Grade – II who were promoted as Fitter Grade- I without any sanctioned post in the Panchayat union shall be treated as holders of selection grade. Fitter Grade II and they shall be allowed the scale of Rs.1200-2040 with effect from 1-6-88 irrespective of the service rendered by them in Fitter Grade- II post from the date on which they were allowed Fitter Grade-I.
+
+As there is no sanctioned post of Fitter Grade-I on Rs.1100-1660, the fitter Grade – II shall be allowed selection Grade scale of Rs.1200-2040 with effect from 1-6-88 as per annexure I of G.O. Ms. No.304 Fin(PC) dt: 28-3-1990.
+
+(G.O. Ms. No.187 Finance (Pay cell) dt: 21-5-2002)
+
+### 45. Road Inspectors on Deputation: {#section-IV-45}
+
+In G.O.Ms.No.51 Finance, dated 14-01-1977 orders were issued bringing the work charged establishment under the regular establishment w.e.f. 1-1-1977, hence Road Inspectors are Government Servants on Foreign Service to panchayat union. Hence F.R. 110-116 are applicable from 01-01-77. The Leave salary contribution and pension contribution should be paid by the panchayat union at the rate prescribed under F.R. 116. Leave Salary will be paid from H & RW Department and duty pay will be paid directly by the panchayat union.
+
+The Road inspectors in Highways Department will also be given an opportunity for permanent absorption against the post of Road Inspectors in the Panchayat Unions. These posts will be the feeder categories for appointment of oversears. The Chief Engineers may be requested to obtain options from the all those personnel and place them at the disposal of Rural Development Department.
+
+(G.O. Ms. No. 1433, RD & LA, dated 27-8-77).
+
+For the Road Inspectors who have given option to go back to their Highways Department but not relived from Rural Development Department, the Leave Salary contribution and pension contribution shall be remitted from 1998 to the date of relief from the Rural Development Department.
+
+(Director of Rural Development, Chennai Rc.No.24121/PA4/2000 dt: 23-9-2005)
+
+### 46. Leave Salary Contribution: {#section-IV-46}
+
+In respect of provincialised employees in panchayat union councils who retired or will retire after 1st April 1974 no leave salary contribution need be remitted and pension contribution @ 10% of the maximum of the time scale of pay with management contribution upto 31st March 1974 may be collected.
+
+(G.O.76, Rural Development and Labour Administration, dated 12th October 1984)
+
+### 47. Compassionate Grounds Appointment: {#section-IV-47}
+
+The legal heirs of deceased panchayat union employees who were in service prior to 29-09-86 can be appointed in Government Service as Junior Assistants and Typists with the concurrence of the T.N.P.S.C. and their service regularised from the date of issue of order.
+
+(Vide G.O.Ms.No.54, Rural Development, dated 12th February 1988)
+
+For posts outside the purview of T.N. Public Service Commission recruitment of sons/unmarried daughters / widows of defence personnel killed /disabled in action or died in harness in panchayat union can be made subject to the condition that they satisfy the age and Educational qualification prescribed for the posts.
+
+- Vacancy proposed to be filled up should be notified to the Employment exchange.
+- The power of waiving normal procedure vested with appointing authorities.
+- In respect of appointment of near relative, powers, vested with Head of the Government department concerned.
+- Concession will be applicable to only one dependent.
+
+(G.O.Ms.No.183 RD, dt 03-05-91)
+
+### 48. Appointment by Transfer: {#section-IV-48}
+
+Persons in services in the district in Rural Development Department other than the Tamil Nadu Ministerial Service who are in categories such as Record clerk, office Assistant, Watchman, Woman Welfare Organisers and Tailoring Instructors who are having no promotional opportunities or even after more than one promotion in the respective service would still be in a category carrying scale of pay lower than that of Junior Assistant / Typist, shall alone be considered for appointment by transfer as Junior Assistant / Typist / Rural welfare officer Grade II and cashier subject to the possession of the required qualification as prescribed for direct recruitment.
+
+The sphere of appointment by recruitment by transfer shall be limited to the persons in the lower categories in other services within the preview or control of the unit officer concerned.
+
+While making such appointment it should be ensured that the recruitment by transfer from the lower categories should not exceed 10% of the vacancies in each of the categories, Junior Assistant Typist, Rural Welfare officer Grade-II and Typist.
+
+A person to be eligible for appointment should have rendered not less than seven years of service in the lower category.
+
+Before such appointment training in clerical work for a period of one year, that is they shall discharge their duties and training for atleast two hours a day without detriment to the normal work.
+
+Such training in clerical duties is not necessary for appointment to the post of Typist as the work of Typist is only mechanical.
+
+However, persons holding posts of identical scales in other services like Tamil Nadu - General Subordinate Service, Tamil Nadu Educational subordinate service etc, need not be considered for appointment by transfer.
+
+(G.O. Ms. No.189/R.D.(E) dated 10-06-1997)
+(G.O. Ms. No.240/R.D.(E5) dated: 07-09-2000)
+
+### 49. Watchman Post Further Continuance: {#section-IV-49}
+
+The further continuance of the post of 171 night watchman for three years from 26-6-2003 onwards.
+
+The expenditure shall be borne by the respective panchayat unions from their General Funds.
+
+(G.O. Ms. No.114 Rural Development (Establishment) Dept. dt: 15-7-2004)
+
+### 50. Upper Age Limit for Direct Appointments: {#section-IV-50}
+
+| Category | Age limit |
+| :--- | :--- |
+| 1. Open | 30 years |
+| 2. ST / SC (5 years concession) | 35 years |
+| 3. M.B.C / DNC / B.C | 32 years |
+
+(G.O. Ms. No.16 / Backward & Most Backward classes dept. dt. 3-5-2002)
+(G.O. Ms. No.118/P&A.R. Dt. 30-9-2002)
+
+The upper age limit for entering in to Govt. service shall be released by 5 years to enable the unemployed youth affected by the ban order on recruitment to apply for Govt. jobs.
+
+(G.O. Ms. No.98 / P&AR (S) dept. dt: 17-7-06)
+
+Candidates whose age is below the maximum age limit as on the date of recommendation of their candidature by the Employment Exchange can be considered for appointment though they have crossed the maximum age limit as on the date of appointment.
+
+(G.O.Ms.No.656, RD, dt: 14-08-87)
+
+The orders issued in G.O.Ms.No. 1135, P & AR (Personal-M), dated 6-10-1979 enhancing the maximum age limit for direct recruitment to all posts from 26 years to 28 years are made applicable to the employees of panchayat union where the age of 26 years has been prescribed.
+
+(G.O. Ms. No. 1704, RD & LA, dated 3-11-1980.)
+
+### 51. Office Assistant May be Promoted as Record Clerk: {#section-IV-51}
+
+Posts of Record clerk are to be filled up from among office Assistants in Panchayat Union with prescribed educational qualification provided they are initially recruited through Employment Exchange.
+
+(G.O.Ms.No.144/RD (E7) dt 04-04-91)
+
+### 52. Up Gradation of Record Clerks as Record Assistants: {#section-IV-52}
+
+G.O. Rt. No 2 P&AR Dept., Date 02-01-1996 is extended to Panchayat Union Record clerks without any modification.
+
+The allocation shall be on 5:1 ratio and the actual no of posts to be upgraded will depend upon the cadre strength of each unit.
+
+The Director of Rural Development shall sanction the actual upgradation of the posts of Record clerks as Record Assistants in any unit of appointments in which a person becomes eligible for promotion as Record Assistant. The particular post held by the individual alone shall be upgraded. The vacancies that could arise consequent on the retirement on superannuation / voluntary retirement / resignation of existing incumbents and deaths shall be filled up by the next senior most eligible person.
+
+Additional expenditure due to upgradation of the post shall be borne from the concerned Panchayat Union Fund.
+
+(G.O. Rt. No.188 / R.D. (E5) Dept. 10-6-1997)
+
+### 53. 5% Personal Pay Ineligible: {#section-IV-53}
+
+The Record Assistant post is created in all Panchayat Unions on or after 27-6-1989. Hence they are not entitled to 5% personal pay sanctioned on 1-8-92 and 1-9-98 respectively.
+
+(Govt. Letter No.38877 / Finance (RD) / 2000-1 dt: 30-8-2000)
+(Head Office Letter No.6228 / PU Audit – 1 / 04 dt: 6-5-2004)
+
+In G.O.Ms.No.1300, RD & LA, dated 22-05-1974 the service of R.C.(edn.) Junior Assistant, Typists & Cashier have been provincialised w.e.f. 1-4-1974. In G.O.Ms.No. 271 RD/27-4-1986 awarding of S.G. to the aforesaid category of staff on completion of 10 years of regular service has been ordered.
+
+The concession granted to Government servants in G.O.Ms. No. 1460, Finance (F.R.I.), dated 29-11-1973, regarding counting of temporary service for increment and advancing the date of increment to fall due on the commencement of each quarter has been extended to panchayat union council and town panchayat employees.
+
+(G.O.Ms.No. 1642, Rural Development and Local Administration, dated 9-7-1974)
+
+### 54. Direct Recruitment: {#section-IV-54}
+
+The Government accord permission to District Collectors to fill up 50% of the vacant posts of Overseers, Junior Draughting officers and Road Inspectors grade II in their district by direct recruitment through Employment Exchange.
+
+The District Collector is the appointing authority for categories of Overseer, Junior Draughting Officer and Road Inspector Grade II as per Rule 5(a) of the Tamil Nadu Panchayat Development Engineering Subordinate Service Rules.
+
+The Collector shall call for a panel of candidates from the Employment Exchange. He shall also constitute a selection committee with the Project Officer (District Rural Development Agency) and Executive Engineer (Rural Development) as members and himself as Chairman.
+
+(G.O. (D) No.609 Rural Development and Panchayat Raj (E3) Dept. Dt: 19-10-2006)
+
+### 55. Medical Officer Direct Recruitment: {#section-IV-55}
+
+The appointment Committee may appoint medical practitioners of Allopathy, Siddha and ayurvedhic and the opinion of District Medical Officers of Allopathy / Sidha / Ayurvedhic according to, regarding their academic qualifications.
+
+(G.O. No.99 R.D. Dept. dt: 24-2-1999)
+
+If "A" Class Medical practitioners are not available "B" and "C" Class Medical Practitioners can be appointed in regular dispensaries of Indigenous Medicine of Local Bodies as temporary measures.
+
+(G.O. Ms. NO.2028, H & FW, dated 2-8-1971)
+
+Government direct that the powers delegated in G.O.Ms.No. 2905 H dated 2-11-71 to District Medical Officers relating to appointment of R.M.P. as Medical Officers of Panchayat Union Dispensaries be transferred to the District Sidha Medical Officers.
+
+(G.O. MS.No. 110/M.H., dated 21-08-86)
+
+Age limit for appointment of Medical Officer is 35 (G.O. Ms. No. 844, RD & LA, dated 15th May 1975).
+
+According to G.O.Ms.No.1763 Health dated 28-08-1982 Medical officers with B.LM., G.C.I.M., D.H.I. Qualifications are not eligible for allowance of SCA & OCA as Medical Officers with B.LM. Qualifications working under the Government are not paid other compensatory allowance or Special compensatory allowance. They are eligible for the allowance if they work in modern medicine dispensaries in P.U.Cs. (Lr.NoA1390/E3/85, dated 13-06-1985, of the Director of Medical Service and Family Welfare addressed to the Director of Rural Development).
+
+Sanction of Government is necessary for the drawal of special pay by the Medical practitioners possessing qualification other than M.B.B.S. and drawing pay in the scale below Rs.2200-3500 (Vide G.O.Ms.No. 147, Fin.PC), dated 10th March 1988.
+
+Leave rules framed in G.O.Ms.No. 1089, P & AR, dated 1-11-1980 are applicable to R.M.Ps Working in Rural Dispensaries run by Panchayat Unions.
+
+(G.O.Ms.No.1623, H & FW, dated 5-10-1982).
+
+### 56. Rural Medical Practitioner: {#section-IV-56}
+
+The scales of pay of the Rural Medical Practitioners are detailed below:
+
+| Sl. No. | Scale of Pay | Monetary effect date |
+| :--- | :--- | :--- |
+| 1. | 750 – 35 – 1025 – 40 – 1385 | 1-10-1984 |
+| 2. | 1820 – 60 – 2300 – 75 – 3200 | 1-06-1988 |
+| 3. | 5900 – 200 – 9900 | 1-01-1996 |
+
+The selection grade and Special grade may be awarded on par with Govt. servants.
+
+The legal heirs of the deceased Rural Medical practitioners died while in service are eligible for compassionate ground appointments.
+
+The Provident fund and Group Insurance recoveries may be made
+
+The encashment of Earned leave, and Un Earned Leave on private affairs at the time of retirement are also
+
+extended.
+
+The Medical officers who are studying post graduation Degree are eligible for stipends and salaries on par with Government Doctors
+
+The Rural allowance and personal pay may be granted
+
+The pay and allowances recovered from them as per G.O. Ms. No.250 / Rural Development / dt:14-9-2000 may be refunded.
+
+The instructions issued in GO. Ms. No.250 / R.D. dt:14-9-2000 in para (A), (B) and (C) may be scrupulously followed:
+
+(G.O. Ms. No.164 / Rural Development and Panchayat Raj (c5) dt:24-9-2007) and read with:
+(G.O. Ms. No.16 / Rural Development / Dt: 29-1-1998)
+(G.O. Ms. No.250 / Rural Development / Dt: 14-9-2000)
+
+### 57. Special Allowance / Pay: {#section-IV-57}
+
+The special allowance of Rs.10 raised to Rs.20/- permanent w.e.f. 9-8-1983 may be paid to compounders in Panchayat Union Dispensaries provided they have allowed to do ministerial work.
+
+(G.O. MS.No. 2605, H & F.P., dated 2nd November 1972) & G.G. MS.No. 1321, H & FW, dated 9-8-1983.
+
+### 58. Security Compensatory Allowance: {#section-IV-58}
+
+Cashiers of Panchayat Union Council who are required to deposit Rs.500/- are eligible for Security Compensatory Allowance.
+
+Record Clerks and Office Assistants in panchayat Union who attend Roneo work are eligible for a special pay of Rs.20/- p.m. from 01-10-1984.
+
+(G.Lr.No.25340/E7/97-4 Rural Development dt: 25-1-1999)
+
+### 59. Driving Allowance: {#section-IV-59}
+
+The Last Grade Servants in panchayat unions who are qualified in driving vehicles may be nominated as peon-cum-Driver with a driving allowance of Rs. 15/- p.m. (Special Allowance) at the rate of one for every vehicles or part there of subject to a minimum of one for each office to which vehicle have been allotted.
+
+The Panchayat Union Drivers who are holding Heavy Vehicle Licences but not driving Heavy vehicles, the special pay of Rs.20 per month is not entitled.
+
+(Director of Local Fund Audit, Chennai Letter Roc. No.24434 / PUA1/2001 Dt: 07-08-2001.
+
+### 60. Washing Allowance: {#section-IV-60}
+
+Washing Allowance at the rate of Rs. 15/- p.m. to all office assistants, drivers working in panchayat unions, and Maternity Ayahs who are given free supply of uniform, may be paid.
+
+In respect of Panchayat Union, employees who are eligible for free supply of Uniforms, washing allowance has been raised from Rs.10/- to Rs. 15/- p.m. w.e.f. 1-6-1988. The expenditure should be met from the funds of the respective Panchayat Union.
+
+### 61. Free Supply: {#section-IV-61}
+
+The following concession granted to Government Servant in Government orders noted against each were extended to the employees of Municipal Council, Municipal Townships Panchayat Union Councils, Town panchayats and panchayat Townships in G.O.Ms.No. 1475, Rural Development and Local Administration, dated 21-09-1979. The expenditure is to be met from the funds of the local bodies concerned.
+
+- Free supply of spectacle - G.O.Ms. NO.759, Fin (All-I), dated 29-07-1978.
+- Free supply of Hearing aids - G.O.Ms. NO.760, Finance (All-I), dated 29-07-1978.
+- Reimbursement of cost of text books to the children (studying in schools) of all office assistants and other employees who are drawing a basic pay of Rs.975/- p.m. and below.
+
+### 62. Free Supply of Uniforms: {#section-IV-62}
+
+The free supply of uniforms may be made to the following panchayat union employees at the scale noted against each: The expenditure shall be met from general funds of the panchayat union.
+
+| Sl. No. | Category | Scale | G.O. |
+| :--- | :--- | :--- | :--- |
+| 1. | Office Assistant | Two sets per Annum | G.O. Ms.No.2111/RD/LA/dt: 3-10-1963 |
+| 2. | Maternity Assistant | Three sets per Annum | G.O. Ms. No.636/R.D. and LA / dt: 16-3-1965 |
+| 3. | Additional Jeep Driver | Two sets per Annum | G.O. Ms. No.365/R.D. and LA/ dt: 20-2-1981 |
+
+### 63. Check of Deduction Made from Pay Bills: {#section-IV-63}
+
+In respect of deductions towards RD & LIC that the acknowledgement of Post Master, Branch Manager, LIC etc. are forthcoming. In respect of provident fund remittances the remittance chalan and the T. Deposits pass book should be verified. Regarding book adjustments such as Festival Advances, Khadi Advances, Handloom advance etc. It should be seen whether contra entries of adjustments have been made in the cash book on both sides.
+
+**R.D Accounts maintenance and pass book, etc.:** - The following instructions were issued in order to prevent the occurrence of defalcation of C.T.D./RD amounts in Panchayat Unions. In audit it should be ensured that these instructions are followed:-
+
+- The work of collection and remittance of C.T.D./R.D amounts in Panchayat Unions should be entrusted to staff not lower than the cadre of cashier or Junior Assistant in cycle system every year.
+- Systematic and periodical verification of all the C.T.D./R.D. Pass books of the Depositors every month should be conducted by the manager and Accountant on alternative months and they should furnish a certificate in a running note file stating that they have verified all the pass book Entries with reference to the schedules attested by post office and with reference to pay bills and Acquittance Register and found to be correct.
+- Quarterly verification of all the Pass Books should invariably be conducted by the Panchayat Union Commissioners.
+- The C.T.D./R.D Pass Book should be shown to the Depositors annually and their signature obtained in token of their acceptance of the balance at the credit of their C.T.D./R.D. account.
+- The Panchayat Union Commissioners are personally responsible for proper maintenance of the C.T.D./R.D Accounts and Register. (Examiner's Lr. RC.No.D/I07407/80, dated 22nd November 1980) DRD's Lr. No. 172371 (Accts. VI/SO, dated 30th December 1980.).
+
+### 64. Encashment of Earned Leave at the Time of Retirement: {#section-IV-64}
+
+Panchayat Union Employees are allowed to encash the earned leave at their credit to maximum of 240 days on the date of superannuation and the quantum of leave salary for the earned leave encashed need not be subjected to any deduction towards pension and death-cum-retirement gratuity. Past cases should not be reopened.
+
+(G.O.Ms.No. 418, RD & LA, dated 24-2-1982)
+
+Encashment of leave on private affairs and payment of full salary for the period of earned leave exceeding 180 days – Applicable of Govt. order to local body employees – The orders issued in G.O. Ms. No.488, Fin. (Pension Dept. dt.12-8-96 will also be applicable to the local body employees.
+
+Employees of P.U.C. are eligible for surrender leave without actually going on leave w.e.f. 1-4-74. (G.O. Ms. NO.585, RD & LA, dated 1-4-1977)
+(G.O. MS. No. 166, RD & LA, dated 20-1-1979).
+
+### 65. Group Insurance Scheme: {#section-IV-65}
+
+The Group Insurance Scheme was introduced for the benefit of Panchayat Union employees in the state with effect from 1-1-1978. A lump sum amount shall be given to the nominee of the employee who dies while in service. The lump sum amount shall be paid by the Life Insurance Corporation. The employees subscription and institutional contribution are as detailed below:
+
+| Sl. No. | Monthly subscription Rs. | Annual Management contribution Rs. | Date of effect | Total Amount | Government orders and date |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. | 1.00 | 48.00 | 1-1-1978 | 10,000 | G.O.Ms. No.932/Fin (Pen) / dt:1-10-1986 Director of Rural Development Lr.No.131543/86 (Accounts) dt:17-11-1986. |
+| 2. | 3.00 | 96.00 | 1-4-1985 | 20,000 | G.O.Ms. No.932/Fin (Pen) / dt:1-10-1986 Director of Rural Development Lr.No.131543/86 (Accounts) dt:17-11-1986. |
+| 3. | 5.00 | 180.00 | 1-7-1989 | 40,000 | G.O.Ms. No.704/Fin (Pen) / dt:10-7-1989 G.O.Ms. No.66/RD. dept / dt:19-1-1990 |
+| 4. | 10.00 | 240.00 | 1-7-1991 | 60,000 | G.O.Ms. No.676/Fin / dt:25-8-1992 |
+| 5. | 10.00 | 530.00 | 1-1-1976 | 1,00,000 | G.O. Ms. No.502/Fin / dt:14-08-1996 G.O. Ms. No.747 / Finance dt:31-12-1998. |
+| 6. | 10.00 | 780.00 | 1-1-1997 | 1,00,000 | G.O. Ms. No.747/Fin / dt:31-12-1998. |
+| 7. | 20.00 | 660.00 | 1-9-1997 | 1,00,000 | G.O. Ms. No.483/Fin / dt:12-9-1997 |
+| 8. | 20.00 | 660.00 | 1-1-1999 | 1,00,000 | G.O. Ms. No.747/Fin / dt:31-12-1998 |
+| 9. | 30.00 | 660.00 | 1-2-2006 | 1,50,000 | G.O. Ms. No.132/Fin (Pen)/dt:21-2-2006 |
+
+An employee should execute a nomination in the form as shown in Form II in favour of his family members w.r.t. instructions contained in paragraph below, so that the lump sum amount under Family Security Fund can be paid to his / her nominee in the event of his / her death.
+
+No employee shall be paid his / her first month's pay after joining the service unless he / she files his / her nomination.
+
+In case a Government servant fails to nominate any one or the nomination made is not valid, then the lumpsum payments under Family Security Fund / Group Insurance scheme shall be payable to the legal heirs irrespective of the fact whether the legal heirs fall within the definition of family or not and shall not lapse to the Government.
+
+The above orders shall came into force w.e.f. 24th October 1981 (G.O. Ms. No. 806 / Finance (Pension) dt: 21st September 1983 read with G.O. Ms. No.389 / Finance (Pension) dt: 13th May 1986)
+
+- All part time employees on consolidated pay / honorarium shall also be eligible.
+- The employees who are appointed by the District Collector on consolidated pay as part-time employee is also eligible.
+- The employee who are paid from contingency are eligible.
+
+(G.O. Ms. No.1151 / Finance (Pension) / 90-1 / 17-6-1991)
+(Govt. lr. No.133231 / Finance (Pension) / 90 – 1 / 17-6-1991)
+
+- The employees who are appointed through employment exchange are eligible.
+
+(Govt. Lr. No.120213/Finance (Pension) – 1 / 2-12-1994)
+
+- For the employees who are appointed prior to 2-12-94 without consulting the employment exchange, who died while in service the lumpsum payment shall be paid to the legal heir only on ratification obtained from concerned administrative department.
+
+(Govt. lr.106957 / Fin (Pension) 95-1 / dt: 18-1-96)
+
+- The Scheme is extended to Noon-meal organisers / Assistants.
+
+(Govt.Lr.155089/Finance (Pension) / 90 – 1 / dt: 25-2-91
+
+- The institutional contribution for the Noon-meal employees shall be paid from the General Funds of Panchayat Union at the rate of Rs.60/- per annum per employee.
+
+(Govt. Lr.133981/Finance (Pension) / 93-1 / 30-6-92.
+
+### 66. Health Fund: {#section-IV-66}
+
+The Tamil Nadu Govt. Employees Health Fund scheme is extended to the Panchayat Union employees with effect from 1-7-1996.
+
+i. **Scope:** The scope of these rules shall be to constitute a separate fund for the purpose of granting financial assistance to panchayat union employees who have undergone certain specialized advanced surgery / Treatment for which facilities are not ordinarily available, at the Govt. medical institutions.
+ii. **Family:** It includes wife and children of the panchayat Union employee In the case of wife Husband and Children and in the case of unmarried employee the dependant parents.
+iii. **Contribution:** A sum of Rs.5 shall be recovered every year in June months salary.
+
+(G.O. Ms. No.18 / Finance (Allowance)-1 dept. dt: 9-1-92)
+
+A sum of Rs.25/- shall be recovered annually in June months salary from 1-7-97 onwards.
+
+(G.O. Ms. No.384 / Finance (Salaries) dept. dt: 17-7-87)
+
+A sum of Rs.10/- shall be recovered in monthly salary from December 1998 onwards.
+
+(G.O. Ms. No.711 / Finance / dt: 10-12-98.)
+
+iv. **Other conditions:** are as applicable to Govt. Servants.
+
+In respect of employees of Panchayat Union working under the control of the Collectors in Districts the District Collectors shall be delegated with powers to sanction financial assistance from Tamil Nadu Panchayat Union Employees Health Fund by adhering to the rules framed for this purpose scrupulously.
+
+The above delegation shall apply to claims of Panchayat Union employees reaching the Collectorate whether the treatment was carried out before or after the date of issue of these orders.
+
+The District Collectors who are empowered to sanction financial assistance from Tamil Nadu Panchayat Union Employees Health Fund to employees under their control are informed that they should not come up with any proposal for additional staff to attend to this item of work.
+
+(G.O. Ms. No.51 Rural Development (E7) Dept. Dt: 13-4-2005)
+
+In the Government letter first cited, instructions were issued to submit claim application in the prescribed format to the sanctioning authorities within 60 days from the date of discharge from the hospital. In the Government letter second cited instructions were issued to admit claim applications for treatment of Cancer at any number of times with in the overall ceiling of Rs.1 lakh with the recommendations of DME / DMRHS.
+
+Since continued outpatient treatments are necessary for cancer patients for full recovery, the Government clarify that the claim application under Tamil Nadu Government Employees Health Fund Scheme in respect of Chemotherapy and Radiotherapy treatment shall be admitted upto 60 days from the last date of such treatment taken as outpatient in the accredited hospital. The last date of treatment should be verified by the sanctioning authorities by obtaining cash bill or any other recorded proof of treatment from the hospital to that effect.
+
+(Government Letter No.64938 / 2004/1 finance (Salaries) dt: 9-11-2004)
+
+The Angioplasty and PTCA Stent is a Specialised advanced treatment given for the Coronary artery disease to remove blocks in the Coronary artery system and it is an alternative to the CABG Surgery. After getting the opinion of Director of Medical Education, the Government have decided to include the Angioplasty and PTCA Stent in the list of surgery under the Tamil Nadu Government Employees Health Fund Scheme. Accordingly, the Government direct that the Angioplasty and PTCA stent shall be included in the list under the group – Cardiology and Cardio Thoracic Surgery for the purpose of availing assistance under Tamil Nadu Government Employees Health Fund Scheme.
+
+Amendment is issued to G.O. M.S. No.400 Finance (Salaries) Department, dated 29-8-2000
+
+(G.O. No.556 /2004 Finance (Salaries) Department dt: 8-11-2004)
+
+### 67. Special Provident Fund cum Gratuity: Rules 1989 {#section-IV-67}
+
+The Scheme was introduced in G.O.Ms.No.648 RD (E7) Dept. 10.08.90 for adoption in P.U., T.Pt., and Pt.T.S.C. Rules issued.
+
+i. **Important rulings:** Rules come into force on 28th February 1989 the recovery of subscription commenced from the salary for Feb'89 paid in Feb.89.
+
+This scheme is optional for those who were in service as on 28-02-89, and compulsory for those who entered service after 28-02-89.
+
+These rules shall apply to all regular employees of Panchayat Union and Town Panchayat and Panchayat Township committee and persons who are on foreign service or on deputation. These rules are not applicable to employees under emergency provision, contingent employees, contract officers, casual employees and officers and servants of work-charged, establishment and those on fixed pay and are paid from contingencies.
+
+Subscription to be paid by the employee at Rs. 20/- p.m. from February 89. If an employee is on E.O.L. the subscription due for the E.O.L. period shall be recovered in subsequent months. In respect of future entrants contribution will commence from the calander month following the date of regularisation of service. In respect of retrospective regularisation the arrear subscription along with compound interest at 8% shall be recovered.
+
+The EA shall be personally responsible for the regular and prompt recovery of the subscription.
+
+ii. **Interest on subscription.** The subscription shall carry 8% compound interest till the amount reaches Rs.6000/- Afterwards it shall carry interest at the rate applicable as under Annexure 11. No Temporary advance or withdrawals from the fund shall be permitted.
+
+iii. **Accounts:** Schedules for subscription be prepared in Form NO.1 office copy to be maintained in office in book forms. The No. of installment of subscription to be noted in the pay bills.
+
+The entries regarding the recoveries effected shall be made every month in the prescribed cards and attached to the S.R. Entries shall also to be made in the S.R. regarding the option, the date, of commencement of first recovery and also the total amount recovered every year.
+
+Particulars of Number of installments effected so far shall be noted in the L.P.C. also.
+
+While sanctioning the increment every year a certificate to the effect that the recoveries have been made regularly should be furnished by the sanctioning authority and added to the pay bills.
+
+A Register of recoveries in Form No. II and a Register of payment in Form NO.III shall be maintained and attested by the E.A.
+
+iv. **Payment:** In the case of an employee retiring on superannuation the amount of subscription received from the employees together with the interest accrued thereon as per Table shall be paid. The E.A. shall draw the amount by means of Treasury bills. The lump sum payment of Rs.10000/- shall be made to the employee at the time of retirement by the Panchayat/Panchayat Union Township committee. In all other cases, including death while in service, only the actual subscription together with interest accrued thereon shall be paid from the state Deposit account. In the event of death while in service the amount will be paid to his nominee or legal heirs.
+
+### 68. Travelling Allowance: {#section-IV-68}
+
+i. **Travelling Allowance Bills:** It should be seen: that the claims in respect of the Travelling Allowance of Chairman, Vice-Chairman and Member of panchayat union councils and other committee are correct with reference to rules relating to payment of travelling allowances by panchayat Union Council to their Chairman, Vice-Chairman, members, and member of the Committees.
+
+The Tamil Nadu Panchayat Travelling Allowance and other Allowances payable to the Presidents, Chairman and Members of Panchayats and their Committee Rules, 1999.
+
+**Fixed monthly travelling allowance for the journey performed within the jurisdiction.**
+
+Every President of the village panchayat, chairman and member of the panchayat union and district panchayat shall be paid fixed monthly travelling allowance from the funds of the panchayat concerned at the rate fixed by the Government from time to time.
+
+**Fixed Travelling Allowance for undertaking tours within the panchayat area for attending to the work of the panchayat.**
+
+| Post | Rs. |
+| :--- | :--- |
+| Village Panchayat President | 500/- |
+| Chairman Panchayat Union Council | 750/- |
+| Panchayat Union Ward Members | 400/- |
+| District Panchayat Chairman | 1,500/- |
+| Members of District Panchayat | 500/- |
+
+**Travelling and Daily allowance for tours made on Official work outside the area of the panchayat and outside District.**
+
+(G.O. Ms. No.128, Rural Development (C-4) Department, dt: 23rd April 2001)
+(G.O. Ms. No.569 Rural Development & Panchayat Raj dt: 28-9-07)
+
+They shall not claim any other travelling allowance other than the fixed traveling allowance for any journey made within their jurisdiction.
+
+ii. **Admissibility of daily allowance:** Daily or travelling allowance for journey performed outside the jurisdictions. The rates of daily allowance and travelling allowance admissible to a functionary of a panchayat for attending to official work outside his jurisdiction shall be as determined by the Government, from time to time.
+
+Provided that travelling allowance shall not be admissible for a journey undertaken within eight kilo metres from his headquarter.
+
+Provided further that when a journey is performed to, and from, Chennai, the rate of daily allowance shall be increased by one hundred per cent on the rate specified above.
+
+The daily allowance shall be admissible to a functionary for a block of twenty-four hours absence from his headquarters for the journey exceeding eight-kilo metres for attending to official work. The following percentage of daily allowance is admissible for a journey undertaken by him for more than eight-kilo metres from his headquarters:
+
+(a) Daily allowance for not more than six hours - 30 percent
+
+(b) Daily allowance for more than six hours but less than twelve hours - 70 percent
+
+(c) Daily allowance for more than twelve hours - 100 percent
+
+iii. **Place of Headquarters:** Where a functionary resides within the jurisdiction of the village panchayat or panchayat union council or District panchayat concerned, but at a place different from where the office of village panchayat or panchayat union or district panchayat concerned is, situated, such place of residence shall be treated as head quarters for the purpose of calculating travelling allowance
+
+iv. **Requirement of Panchayat resolution:** Where a functionary has to perform journey outside his jurisdiction for attending to official work and claim travelling allowance for such journey, it shall be sanctioned by a resolution of the panchayat concerned.
+
+Provided that the prior sanction of the Collector shall be obtained for a journey to be undertaken by a functionary outside the district.
+
+| Post | Class | Daily allowance | Travelling allowance |
+| :--- | :--- | :--- | :--- |
+| 1. Chairman and Members of District Panchayat | I Class | Rs.50 | Actual Bus fare |
+| 2. Chairman Panchayat Union | II Class | Rs.30/- | Actual Bus fare |
+| 3. Panchayat Council members | II Class | Rs.30 | Actual Bus fare |
+| 4. Village Panchayat President | I Class | Rs.20/- | Actual Bus fare |
+| 5. Village Panchayat Members | II Class | | Actual Bus fare |
+
+To claim daily and travelling allowance by the members of panchayat for journeys undertaken outside the jurisdiction of the Panchayat, resolution of the concerned panchayat shall be obtained.
+
+If journey is to be undertaken outside the District, prior sanction of the Inspector (District Collector) shall be obtained.
+
+### 69. Sitting Fees for Attending Meetings of Panchayat {#section-IV-69}
+
+| Sl.No. | Name of the Post | Sitting Fees |
+| :--- | :--- | :--- |
+| 1. | District Panchayat Chairman and Members | Rs.100/- (Allowed only for two meetings in a month) |
+| 2. | (a) Chairman, Panchayat Union Council | Rs.75/- (Allowed only for two meetings in a month) |
+| | (b) Members of Panchayats Union Council | Rs. 50/- (Allowed only for two meetings in a month) |
+| | (c) Village Panchayat Presidents | Rs.50/- (Allowed only for two meetings in a month) |
+| | (d) Village Panchayat Member | Rs.25/- (Allowed only for two meetings in a month) |
+
+The expenditure to be sanctioned for the above purposes shall be incurred from the funds of District Panchayats / Panchayat Unions / Village Panchayat.
+
+(G.O. Ms. No.362 Rural Development (C1) Department dt:20-12-1997
+
+Every functionary who attends the meeting of the panchayat concerned shall be paid sitting fees at the rates as determined by the Government from time to time.
+
+The expenditure for travelling allowance and sitting fees shall be met from the funds of the panchayat concerned.
+
+### 70. Power of the Government to Restrict the Traveling Allowance: {#section-IV-70}
+
+Not with standing anything contained in these rules, the Government shall have power to restrict the amount of travelling allowance payable for a month or a year to any of the functionaries.
+
+(G.O.Ms.No.258. Rural Development Department (C4). 11th December 1999)
+
+Maximum limit of T.A. to Panchayat Union Chairman has been enhanced from Rs.500/- to Rs.750/- per annum. in respect of others the ceiling has been raised to Rs.100/- from Rs.300/-. Special sanction of Collector is necessary in case the expenditure exceeds the monetary limit prescribed.
+
+(G.O. Ms. No. 238, RD, dated 11-4-1989)
+
+The attendance register of members should be examined to see whether the members have been present on the dates for which travelling allowance have been claimed and the voucher numbers of payment noted therein.
+
+No claim of Chairman, Chairman delegate and member of Panchayat Union and standing committees shall be entertained if it is made after one year except with the sanction of Panchayat Union Council.
+
+(G.O. Ms. No.2231, RD & LA, dated 21-10-1963)
+
+Regarding the claims of M.L.As. it should be ascertained from the Legislative Assembly/Department that in respect of same Journey no Travelling Allowance was paid from state funds.
+
+The Head Quarters of personal clerk and the peon of the chairman shall be the place where the Chairman has his residence. It has to be seen that the compensatory allowance applicable to the employees at panchayat union Headquarters are not drawn by the persons if the residence of the Chairman is other than the panchayat union headquarters.
+
+(G.O. Ms. No. 1166, RD & LA, dated 25-5-1963) (G.O. Ms. No.2315, RD & LA, dated 11-12-1961).
+
+Mileage allowance will be allowed if they perform the journeys by their own motor cars.
+
+The conveyance allowance of Rs.10/- p.m. to maintain a cycle has been enhanced to Rs.20/- p.m. w.e.f. 01-06-1985 to the employees of panchayat union council, Town Panchayats who are already in receipt of the conveyance allowance.
+
+(G.O. Ms. No. 559, Fin (Pay cell), dated 10-6-1985).
+
+Transport of body of local body employees who die while in service to the place of residence or place of cremation or to his native place as desired by the members of the family of the deceased at the cost of local bodies may be made.
+
+(G.O. Ms. No. 509, RD & LA, dated 30-3-1978)
+
+That the claim in respect of officers and servants of panchayat union council are correct with reference to rules and orders applicable to Governments contained in the manual of special pay and allowances.
+
+It should be ensured in audit whether the guide lines issued in G.O. Ms. No. 1209, RD & LA, dated 2-7-1981 are strictly followed and the expenditure on T.A. allowed to the P.U. Staff is kept down to the absolute minimum required.
+
+(G.O. Ms No.1209, RD & LA. dated 2-7-1981.)
+
+According to Rule 1(2) of the rules relating to payment of arrear claims issued in Notification 22 appended to G.O.Ms.No. 1677, RD & LA, dated 8-10-1960, no claim for TA shall be entertained if it is made after three months from the date of completion of the journey.
+
+Last Grade servant who carry tapals from and to the residence of Chairman may be paid actual expenses incurred in connection with the journey beyond 8 Kms.
+
+(Government memo No.55249/EIII/66-7, RD & L1A, dated 19-11-1960)
+
+T.A. payable to Cashiers, Accountants of P.U.C. who go to treasury for presentation of bills or of encashment of bills should be regulated as follows w.e.f. 11-11-1983.
+
+(1) Distance between the Office and the Treasury-Sub-Treasury, Bank is less than 8 k.m. - Actual Bus/Train fare.
+(2) -do- more than 8 k.m. but less then 50 k.m. - Actual Bus / Train fare and admissible D.A. (No incidental or Terminal charges admissible)
+(3) -do- more than 50 km. - Actual Bus/Train fare with admissible D.A. & terminal charges.
+
+(G.O. Ms. No. 1672, RD & LA, dated 11-11-1983)
+
+Panchayat and panchayat union employees on retirement shall be paid T.A. as on transfer to place within India where he/she proposed to settle down as per the entry in pension application.
+
+(G.O. MS.No. 199. RD & LA, dated 19-04-88)
+
+### 71. Leave Travel Concession: {#section-IV-71}
+
+Leave Travel Concession has been extended to the provincialised staff of the Panchayat Union from the date of issue of G.O. ie. 22-01-1991.
+
+(G.O.Ms.No. 387, RD, dated 22-01-1991)
+
+### 72. Contingent Expenditure and Other Expenditures: {#section-IV-72}
+
+The following are the important items of expenditure under this category:-
+
+- Recurring payments like rent, taxes, electric current charges, telephone bills, etc.,
+- Supply of uniform to staff,
+- Law charges,
+- Purchase of Forms and Stationery,
+- Postage,
+- Purchase of stores,
+- Repair to Tools and plants,
+- Repayment of loan annuities,
+- Payment of advances,
+- Refund of Deposits.
+- Fuel expenses
+- Maintenance Expenditure on Vehicles
+- Contribution
+
+The authorised items of expenditure that panchayat Union can incur include all objects expressly declared obligatory or discretionary by the Act or any rules framed there under. In regard to certain items of expenditure government have issued instruction regarding incurring of expenditure, monetary limits, etc., and are included in the Manual of panchayat Administration Part II. Hence a fair knowledge of rules and Government orders is necessary for the audit of these vouchers. it should be generally seen in audit:-
+
+- that there is provision of funds in the approved budget for the expenditure.
+- that the payment has been properly vouched.
+- that in cases of articles purchased for stores they have been accounted for in stock accounts.,
+
+Tracing of stock entries in respect of individual vouchers upto Rs.100/- may be dispensed with.
+
+(Head Office Circular NO.Rc. 47730/75/MI/3/06-03-1976)
+
+- that in other cases there is evidence of utilisation of the expenditure for the beneficial use of P.U.C.
+- that the expenditure is covered by the proper budget provision and that in respect of extra-ordinary items of expenditure the sanction of Director of Rural Development has been obtained.
+- that the purchases have been made following tender rules or quotation as the case may be, with reference to the value of purchases involved.
+
+### 73. Purchase of Stationary Articles: {#section-IV-73}
+
+Purchases of stationary articles by Panchayat Unions should be based on the annual requirements. The following guidelines have been issued in G.O.Ms. No. 2072, RD & LA, dated 27-12-1977.
+
+1) There should be Budget provision for the purchase of Stationary articles.
+2) Scale of stationary should be got prescribed by the Collector classifying yard sticks for consumable and non-consumable articles of stationary with due regard to the requirement in each panchayat union and the articles already held in stock. It should not however be based on past consumption.
+3) Tenders should be restricted to reputed dealers including Co-operative Super Markets as per a list of dealers to be finalised by the Collector. According to the new procedure the Collector will communicate an approved list of companies from whom only the panchayat union Commissioners can call for tenders.
+
+(Letters Roc. No.13527/80/J3, dated 28-02-1980 of the D.R.D. addressed to District Collectors and Lr.Rc. 01/90733/79, dated 05-04-1980 of the Examiner of L.F. Accounts)
+
+4) The payment should be made through crossed cheques.
+5) Furnishing of Security Deposit by the Tendered should not be dispensed with.
+6) It shall be ensured that the lowest tender rates accepted compared favourably with the existing market rates.
+
+(G.O.Ms. No.2072, RD & LA, dated 27-12-1977).
+
+7) There is no provision to purchase stationery and other articles by Panchayat Unions from Agro Engineering Co-op. Federation without inviting Tenders.
+
+(Government Lr. No. 45688/E3/8-33, RD & LA, dated 3-10-83).
+
+8) Panchayat Unions are permitted to publish tender notices in any of the local dailies for supply of their annual requirements of materials and stores etc. as follows:
+
+| Sl.No. | Value of Tender | No. of insertion in Newspaper |
+| :--- | :--- | :--- |
+| 1. | Upto Rs.1000/- | One insertion in Local daily Advertisement charges should not exceed 5% of the value of articles to be purchased |
+| 2. | Exceeding Rs.1000/- but below Rs.5000/- | Two insertions in a local daily or one insertion in 2 local dailies - Total charges should not exceed 10% of the Value of the articles to be purchased. |
+| 3. | Exceeding Rs.5000/- | Two insertions in 2 local dailies or one insertion in 4 local dailies and in addition to be published in District Gazette. Total advertisement charges should not exceed 10% of the value of articles to be purchased. |
+
+(G.O. Ms. No. 234 RD & LA dated 17-02-1981)
+
+Note:
+
+1) In the cases of procurement / works, which exceeds Rs.5 Lakhs value, the procedures prescribed in the Tamil Nadu Transparency in Tender's Act 1998 may be scrupulously followed.
+2) Panchayat Union should purchase their requirements only from the registered dealers i.e. dealers registered under Tamil Nadu Sales Tax Act 1959 and with effect from 1-1-07 under VAT system and that purchase should be supported by serially numbered bills/vouchers irrespective of amounts involved in such purchases.
+
+(D.R.D. Circular K. Dis. 5209/82/dated 31-03-1982).
+
+While auditing the expenditure on purchase of stationery or printing of registers locally it should be seen that no abnormal purchases have been made and there is budget provision for the purchase.
+
+The rates quoted by the firms in the tender should be examined to ascertain that they do not largely vary from the current market rates.
+
+The tenderers should furnish a sales tax declaration form along with the tender as per G.O. Ms. No. 2 Revenue Department dated 10-06-74 and the tenders without such declaration form should not be entertained.
+
+Tender rules will not apply to purchase of :-
+
+a) stores purchased through Indian Stores Department.
+b) Articles from the metal and timber works factory of Government for resettlement of Ex-Servicemen:
+c) Controlled articles supplied at controlled rates through principal firms or their agents.
+d) Petrol from standard firm or from authorised agents at the rates in force for the time being.
+e) Products manufactured by the units of Industries Department of Government.
+f) Sales tax shall be excluded for the purpose of comparison of rate quoted.
+
+Earnest money deposit need not be insisted when government Institutions tender for supply of articles required by Panchayat Union Councils.
+
+Block level Agro Engineering and Service Co-operative Centre and District level Co-operative Agriculture Service Societies are exempted from payment of E.M.D. and Security Deposit while responding to tender call (G.O. Ms. No. 286, Agriculture (A.E.II) Department, dated 23-02-1978).
+
+Payments to suppliers shall not be made until the materials, etc. are taken delivery of and the quantity checked and found satisfactory.
+
+Government have issued orders from time to time and they should be borne in mind while auditing contingent vouchers.
+
+### 74. Purchase of Water Supply Materials and Maintenance of Power Pumps: {#section-IV-74}
+
+A Committee consists of the following persons may be formed for the maintenance of power pumps.
+
+District Collector -
+
+A Committee consists of the following persons may be formed for the maintenance of power pumps.
+
+| Member | Designation |
+| :--- | :--- |
+| District Collector | Chairman |
+| Project Officer DRDA | Vice Chairman |
+| P.A. to Dist. Collector Pt. Development | Member Secretary |
+| Divisional Engineer Highways - Rural works | Member |
+| Executive Engineer TWAD Board | Member |
+| Executive Engineer - TNEB | Member |
+| Two members nominated by District Development Council from the Panchayat Presidents | Member |
+| Asst. Executive Engineer for the maintenance of power pump in collectorate | Special Nominee. |
+
+**Conditions:** The committee will finalise the annual requirements (indents) of the Panchayat and panchayat Union for the financial year. It should be finalised two months before the end of the financial year.
+
+As per G.O. Ms. No. 75/Fin 19.02.1997. Tenders and quotations shall be called for.
+
+The rates offered by the company may be compared with the local market rates by the committee. The samples may also be received. so as to ensure the quality. The rates of the pipes may also be compared with the rates and quality approved by the TWAD board.
+
+The rates and quality approved may be communicated to Panchayat and Panchayat Union by the Purchase Committee.
+
+The Panchayat and Panchayat Union may purchase the materials at the approved rates and also from the approved companies.
+
+In respect of repairs of the power pumps and Hand pumps it may be got repaired at the approved rates of District Purchase Committee.
+
+Capital purchases need not be resorted to. (G.O. Ms. No.159 R.D.D. dt:15-5-1997)
+
+### 75. Telephone: {#section-IV-75}
+
+**Panchayat Union Chairman Residence's Telephone:**
+
+All the elected Panchayat Union Chairman may be categorized as other Officers and the free calls for these category is limited to 600 free calls (Bi-Monthly) Charges called over and above the ceiling limits will have to be borne by the individual user.
+
+(Govt. Lr. No.102286/99/RCP-3 Rural Development Dept. dt: 08-06-2000)
+
+Telephone Extension to the Block Development Officer (Programme) from the Telephone of B.D.O. (Regular) in Panchayat Union is permitted. Expenditure is to be met from Panchayat Union General Fund.
+
+(G.O.Ms.No.888, RD(E7), Department dated 31-10-90).
+
+Government do not consider it necessary to sanction telephone to the resident of Panchayat Union Commissioner.
+
+(G.O. Ms. NO.1547, RD & LA, dated 1-8-1973).
+
+### 76. Furniture: {#section-IV-76}
+
+Furniture should be purchased in Government units or Carpentry units of Panchayat Union Councils only. (G.O .Ms. NO.288, RD & LA, dated, 3-2-1971.)
+
+### 77. Condemnation of Type Writers and Roneo Machines of Panchayat Union Councils: {#section-IV-77}
+
+The District Collectors are authorised to condemn the typewriter and Roneo machine of panchayat union council purchased from its General Funds following the procedure prescribed. In the case of typewriters and Roneo machines supplied by the Director of Stationery and Printing at Government cost, the proposal for condemnation will continue to be sent to the Director by the District Collectors and the approval obtained.
+
+The Typewriters and Roneo machines purchased from Government Funds and condemned will be sent to the Director of Stationery and Printing for disposal and those purchased out of Panchayat Union funds and condemned will be pooled at District level by the District Collectors and disposal in public auction by following the procedure now being adopted by the Director of Rural Development and Director of Stationery and Printing.
+
+(G.O.Ms.No.852, Rural Development and Labour Administrative. Date: 17th May 1975)
+
+75 per cent of the English Typewriters has to be sold in auction by the Collectors and the sale proceeds credited in General funds of Panchayat Union. (Govt. Lr.No.14357/83/85-5, Rural Development, 26th March 1986)
+
+### 78. Fuel Expenses: {#section-IV-78}
+
+| Sl. No. | Office | Monthly ceiling in litres | Expenditure to be met from |
+| :--- | :--- | :--- | :--- |
+| 1. | Panchayat Union Chairman | | General Fund |
+| 2. | Block Development Officer (B.P) | | General Fund |
+| 3. | Block Development Officer (V.P) | | State Finance commission Grant - Separate Account shall be maintained. |
+
+(G.O. Ms. No.127 Rural Development and Panchayat Raj Dept. dt: 12-07-2007)
+
+### 79. Repairs to Vehicles: {#section-IV-79}
+
+| Sl.No. | Year | Ceiling limit on Expenditure Light Vehicles (Petrol) | Light Vehicle (Diesel) | Heavy Vehicle (Diesel) |
+| :--- | :--- | :--- | :--- | :--- |
+| 1. | I | | | |
+| 2. | II | | | |
+| 3. | III | | | |
+| 4. | IV | | | |
+| | Total | | | |
+| 5. | V | | | |
+| 6. | VI | | | |
+| 7. | VII | | | |
+| | Total | | | |
+| 8. | VIII | | | |
+| 9. | IX | | | |
+| 10. | X | | | |
+| | Total | | | |
+| | Total Net | | | |
+| | After Ten years | | | |
+
+G.O. Ms. No.983 Home (Transport-IV) Department dt: 3-8-2004
+
+### 80. Contributions: {#section-IV-80}
+
+Panchayat Union Councils may, subject to prior permission of Director of Rural Development and availability of funds contribute to the Kasthuriba Kanya Gurukul, Vedaranyam, Nagapattinam-District a sum not exceeding Rs.100.
+
+Payment of contribution to Colleges which are not under the direct management of local bodies is not permitted.
+
+(G.O. Ms. NO.988, RD & LA. dated 21-04-1965)
+(G.O. Ms. No. 619, RD & LA, dated 2-04-1969).
+(Government Memo NO.8225/C2171-4, RD & LA, dated 29-04-1971)
+
+Panchayat Union Councils can pay contributions for constructions of High Schools at 50% of cost of construction or Rs.20,000 whichever is less with the approval of Director of Rural Development.
+
+(G.O.Ms.No.1651. RD & LA, dated 17-08-1973).
+
+Panchayat Union Councils and Panchayats, should not pay contribution for construction of stadium without the permission of Director of Rural Development.
+
+(Government Memo No. 26138/Accts. VI/23rd May 1974 of D.R.D.).
+
+Panchayat Union Councils, if their finance permit, may make contribution from General Fund to Bharat Scouts and Guides Association after getting the sanction of Director of Rural Development.
+
+(Government Memo No. 77830/E8/Ed2, dated 14-12-1962)
+
+with the sanction of Director of Rural Development, the panchayat union may contribute 1/2% of gross receipt to Chief Ministers Rehabilitation Fund. (G.O.Ms.No.1373, RD & LA, dated 30-5-1974).
+
+The Panchayat Union Councils, may contribute at the rate of Rs.100 per annum to the Society of prevention of cruelty to Animals (SPCA) from their General Fund with prior approval of Director of Rural Development, if their financial position is sound subject to the conditions laid down in G.O.Ms. No. 1621, RD & LA, dated 22-09-1975.
+
+(G.O. Ms. No. 1550, RD & LA, dated 6-10-1978).
+
+The Panchayat Union Councils in South Arcot District are permitted to contribute a sum of Rs.300 annually to the Hind Kust Nivaran Sangh, Cuddalore from their General Fund with prior approval of Director of Rural Development if their financial position is sound.
+
+(G.O. MS. No. 531 RD & LA dated 11-03-1977)
+
+Certain conditions and restrictions to be followed in sanctioning contributions by the local bodies to Charitable and other Welfare institutions including Orphanages are detailed below.
+
+(G.O. Ms. No. 1621, RD & LA, dated 23-09-1975)
+
+1. The total contributions to an institution that can be made by a local body in a financial year should not exceed 2% of its previous year receipts.
+2. The institutions must have already been receiving contributions from local bodies under the orders of Government. No new institutions should be entertained for making contribution, without the specific approval of Government.
+3. The maximum contribution that can be made by the Panchayat Unions to an institution in a financial year will be the amount that has already been prescribed by Government for each institution.
+4. The concerned local body should pass a resolution agreeing to make the contribution.
+5. The sanction of D.R.D. should be obtained before making such contribution.
+6. The local bodies should have surplus funds in their budgets and the contribution should not affect their financial resources.
+7. The contribution may be for a year and no restriction is necessary regarding the number of years for which the contribution is to be sanctioned.
+8. The institution should be a registered one and their accounts will be audited either by Government agency or by chartered Accountant and copy of the audited accounts should be submitted to Director of Rural Development.
+9. The local body should contribute only to the institution which is located in the Revenue District in which the local body is functioning or where activities are spread all over the area or the State including the union area.
+10. The Director of Rural Development or his representative should be allowed to inspect the institution and its activities.
+
+All Panchayat Unions are permitted to contribute a sum of Rs.200 (Rupees two hundred only) from their General Funds towards the conduct of cattle shows and connected exhibition arranged by the Animal Husbandry Department as a special case once in a year under section 191(4) of the Tamil Nadu Panchayat Act 1994, subject to passing of resolution by the respective Panchayat Union agreeing to meet the expenditure from their general funds.
+
+(G.O.Ms. No. 1925, RD & LA, dated 10-12-1979).
+
+In G.O.Ms.No. 622, RD & LA, dated 2-4-1969, the Government have permitted the payment of a contribution of Rs.100 per annum by the Panchayat Union Councils to the T.B. Sanatorium. In G.O. Ms. No. 1608, RD & LA, dated 15-09-1981, the Government permit the Panchayat Union councils having surplus funds of Rs.10 lakhs and above to pay contributions of Rs.2,000 per annum.
+
+Panchayat Union Councils if they so desire may become institutional members of Indian Red Cross Society, Madras by paying annual subscription of Rs.250 (w.e.f. 1-1-90) subject to their having surplus in their general funds.
+
+(G.O. Ms. No.1, R.D. Department dated 2-1-90).
+
+### 81. Rent: {#section-IV-81}
+
+In respect of buildings taken on rent by panchayat Union Councils for Elementary Schools or Maternity and Child Welfare Centres, the certificate of reasonableness of rent may be issued by Assistant Engineer (H & RW)
+
+(Government Memo NO.24359/E3/62-3/RD & LA, dated 5-2-1963)
+(Government Memo No. 74972/E3/63-4/RD & LA. dated 22-6-1963).
+
+### 82. Souvenir: {#section-IV-82}
+
+Souvenir may be published once a year and panchayat union may incur expenditure not exceeding Rs.300 (Additional Development Commissioner's Circular No. 59289/F 1162-3, dated 3-07-1962).
+
+P.Us are permitted to purchase a copy of the journal "News Letter" so as to provide information about the legal aid scheme to the poor. The rate of subscription for the journal viz. Rs.3/- (Rupees three only) per annum may be met from the General funds.
+
+(G.O.Ms.No.187, LA. dated 10-2-83)
+
+### 83. Insurance: {#section-IV-83}
+
+The insurance may be taken from United India Insurance Company Limited for the Motors installed in the wells maintained by the panchayat unions against the loss of theft, machinery break down, due to electrical failure and fire due to external means of risk with a nominal premium not exceeding 2 per cent on the value of motor per annum.
+
+(G.O.Ms.No.994, Rural Development and Local Administration, dated 21st June 1980.)
+
+### 84. Toilet: {#section-IV-84}
+
+The Government permit the incurring from the general funds of the Panchayat Union concerned of an expenditure not exceeding Rs. 100 for each feeding centre for providing toilet facilities provided the centre is located in a public building and no toilet facility is available at present.
+
+(G.O.Ms.No.1213, Rural Development and Labour Administrative, dated 9th August 1982.)
+
+### 85. Calculator Purchase: {#section-IV-85}
+
+The Panchayat Unions are permitted to purchase Electronic calculator at a cost not exceeding Rs. 200 out of their own funds for the use of panchayat union Accountants in totaling the figures in the pay bills and Account Books and checking the arithmetical calculations in the measurement books etc. It should be purchased after strictly following the tender rules.
+
+(G.O.Ms.No.1210, Rural Development and Labour Administrative, dated 2nd July 1981)
+
+### 86. Legal Expenses: {#section-IV-86}
+
+i. **Appointment of counsel and payment of fees in certain cases:** These rules may be called the Tamil Nadu Panchayats (Appointment of Counsel and Incurring of Law Changes) Rules, 1999.
+
+**Applicability of the rules:** The rules shall apply to village panchayats, panchayat unions and district panchayats
+
+**Fee payable to the counsel:** When both the Government and a panchayat are parties in a civil case in which the correctness of the survey of lands vested in the panchayats is in question and the interest of both are identical, the panchayat shall engage on its behalf only the counsel appointed by Government or the District Collector on behalf of the Government. In such cases the fee payable to the counsel shall be borne by the Government and the Panchayat in the proportion of two-thirds and one-third, respectively.
+
+ii. In civil cases other than those mentioned in rule: Where both the Government and Panchayat are parties and their pleading are similar, the panchayats shall engage on in its behalf only counsel appointed on behalf of the Government. In such cases the fee payable to the counsel and other incidental charged and any expenses incurred after the proceedings on behalf of the Government and the panchayats become joint and in furtherance of such joint proceedings, shall be borne by the Government and the panchayat in equal shares
+
+These rules shall not apply to appeals filed by panchayat against the decision of civil courts. In case of appeals by panchayat against the decision of any court, the Panchayat concerned shall discuss the legal opinion obtained on issue from a competent counsel and take a decision. The fee and all allowances to be paid to the counsel shall also be decided by the Panchayat
+
+In cases where Inspector considers of importance nature to safeguard the interest of panchayat to be defended or argued by Advocate-General of Tamil Nadu, the Senior Counsel at a significant cost, the same shall be brought to the notice of the Government. The decision of the Government shall be final. In all such cases, fees shall be fully paid by the panchayat concerned.
+
+(G.O.Ms.No.166, Rural Development, (C4) 9th August 1999)
+
+### 87. Building Repair: {#section-IV-87}
+
+Repairs to panchayat union office buildings can be taken up by the panchayat union from out of the General Funds of panchayat union upto a limit of Rs. 25000. There will be no reimbursement of the expenditure from Government funds.
+
+(G.O.Ms.No.990, Rural Development. dated 14th December 1990.)
+
+**Panchayat Union Building Repair:** The Panchayat Union buildings, Officers Quarters, School buildings and all the buildings belonging to panchayat Union shall be maintained by the Panchayat Union funds.
+
+(G.O. Ms. No.22 RD Dept. dt:22-01-1997)
+
+Compound wall to panchayat union office in brick and mortar should not be constructed. Only barbed wire fencing should be made with the sanction of D.R.D (G.O.Ms.No.1445, RD & LA, dated 21st July 1973.)
+
+### 88. Sports: {#section-IV-88}
+
+Ceiling of expenditure for conduct of sports:
+
+The Government fixed the following ceiling of expenditure for conduct of Sports by various local bodies.
+
+| Local body | Ceiling |
+| :--- | :--- |
+| Village Panchayat | Rs. 1,000/- per year |
+| Panchayat Unions | Rs. 10,000/- per year |
+| District Panchayat | Rs.25,000/- per year |
+
+The expenditure shall be met from the general funds of the concerned Panchayat.
+
+Before incurring expenditure, the sanction of the Village Panchayat / Panchayat Union Council / District Panchayat shall be obtained.
+
+(G. O. Ms. No. 1, Rural Development (C-2) Department, dated 1st January 1999).
+
+### 89. Installation and Maintenance of Statues in Panchayat Areas: {#section-IV-89}
+
+The Government pass the following orders on the installation of statues and their maintenance by panchayats
+
+- Statue, Pillar, Memorial, Memorial Mandapam, Memorial Arches shall be installed only after getting the prior permission of the Government.
+- The Statues already installed have to be safeguarded and maintained properly. In respect of those Statues, the individuals or institutions or Sangams, which installed the Statues, shall take up responsibility for maintaining and safeguarding the Statues. To ensure safety to the Statues already installed, they can be taken to safe places and are installed if necessary after getting specific sanction orders of the Government by individuals or organisations.
+- The above sanctions will also be applied for Memorial Pillar, Memorial Mandapam or for Memorial Arches.
+
+(G.O.Ms.No.248, Rural Development (C-II) Department, dated 23rd November 1998)
+
+Instead of 20% of the capital cost of statue the cost equivalent to installation of statue (ie. 100% of the capital cost) should be collected from the organisers of towards the maintenance of statue by the local body concerned
+
+(G.O.Ms.No.1711, RD&LA, dated 26-10-78)
+
+### 90. Naming of Panchayat Roads, Buildings, Bus Stand: {#section-IV-90}
+
+In the G.O. Ms. No. 113, Municipal Administration and Water Supply Department, dated 13.6.1998 instructions were issued for postponement of naming of roads, buildings, bus-stand etc., situated in Municipality and the Corporation area. The Local Bodies were instructed not to pass any resolutions for naming of roads, buildings, bus-stand etc and to send to Government for necessary approval.
+
+The above instruction is also applicable to Village Panchayat, Panchayat Union and District Panchayat. The President of Village Panchayat, the Chairman of Panchayat Union Council and District Panchayat shall follow the above said instructions. The District Collectors are advised to intimate these instructions to the Village Panchayats, Panchayat Unions and District panchayats in their District.
+
+(G.O. Ms. No. 137, Rural Development, dated 6th July 1998)
+
+### 91. Inaugural Functions and Foundations Stone Laying Functions: {#section-IV-91}
+
+Laying of foundation stone, opening ceremony for Government Scheme works shall not be encouraged. If Panchayat consider that the function of laying of foundation is essential for new works for commencement of new schemes before inviting the VIP, the permission of the District Collector should be obtained.
+
+After completion of Scheme works, they should not be kept pending for use for more than 30 days stating reason that it has not been inaugurated.
+
+The expenditure on repairs charged upto Rs. 1500 per annum shall be booked under "Advances Recoverable" and adjusted after reimbursement. The expenditure on repairs charges and above Rs. 1500 per annum may be directly booked under the above head in General Fund.
+
+(G.O.Ms.No.560 P.W.D. dated 11-04-77)
+
+The Government permit the Panchayat Union Councils to incur expenditure upto the maximum limit specified below for the functions organised by the local bodies concerned in which the various dignitaries participate.
+
+| Panchayat Union Council | Dignitary | Limit |
+| :--- | :--- | :--- |
+| | Chief-Minister of Tamil Nadu | Rs. 5,000 |
+| | Ministers of this State and Central Government and Speaker of Legislative Assembly | Rs. 2,000 |
+
+The expenditure can be met from the General funds of the local bodies concerned. No expenditure should he incurred in respect of other leaders.
+
+There may be occasions when the President, Vice-President, Prime Minister, Governor or Chief Minister of Tamil Nadu visit any of the panchayat areas, the panchayat by themselves may not be in a position to meet the expenditure in connection with such occasion, the panchayat unions are therefore advised to meet such expenditure also from their General Funds.
+
+The expenditure sanctioned above should be restricted to the extent of printing and presenting the address, printing invitation cards and distributing them, incurring postage and other ordinary charges connected there with up to the maximum limit mentioned above. No expenditure should however be incurred on entertainment or on the purchase of caskets for presentation of address. The function should be as simple as possible and all unnecessary expenditure and show should be avoided.
+
+(G.O. Ms. No. 652, RD & LA, dated 14-4-1980)
+(G.O. Ms. No.110 R.D. & Dt: 28-6-1999)
+
+### 92. Remuneration to Lineman: {#section-IV-92}
+
+Remuneration may be paid to lineman in Panchayats/Panchayat Unions / Town Panchayats as detailed below with effect from 1-4-1992.
+
+| Item | Rate per unit |
+| :--- | :--- |
+| (i) For changing incandescent bulb | Rs. 0.50 |
+| (ii) For changing Tubelight, Sodium vapour lamp, Chokes, starters, condensers, etc., | Rs. 2.00 |
+
+(G.O. D.No.81, R.D.P. II. dated 3-4-92).
+
+### 93. Portraits: {#section-IV-93}
+
+The portraits of eminent Chairmen and members may be installed if the cost is met from private funds.
+
+(G.O.Ms. No. 1792, RD & LA, dated 13-08-1963).
+
+### 94. Epidemics: {#section-IV-94}
+
+It shall be duty of P.U.C. to make reasonable provision for prevention and remedial measures connected with epidemics. The P.U.C. may incur expenditure on the purchase of medicines, drugs and disinfection suggested by the Assistant Director of Public Health to meet any emergency. In respect of fairs and festivals classified as panchayat union fairs and festivals it is the responsibility of the Panchayat Union Council, to make necessary sanitary arrangements.
+
+Expenditure may also be incurred in connection with the sanitary arrangements in consultation with the District Health Officers concerned.
+
+(G.O. Ms. No.1279, RD & LA, dated 23-05-1963)
+
+A reserve fund of Rs.5000/- per annum shall be provided to each of the panchayat unions which are prone to cyclone and floods for the provision of sufficient drugs and disinfectants, cholera kits etc. to the disaster Relief and Rehabilitation Team. The technical team should also indicate the medicines that have to be purchased to the Panchayat Union who may in turn purchase and supply to them without waiting for sanction up to Rs.5000/- subject to the condition that the Panchayat Union Commissioner should send necessary proposals to the D.R.D. for sanction after the cyclone or flood relief work is over.
+
+(G.O. Ms. NO.964, RD & LA, dated 18-06-90)
+
+Under section 112 (f) of Tamil Nadu Panchayat Act, 1994, the Panchayat Union Commissioner can incur expenditure on Anti-Malaria Scheme only. In respect of Anti-Malaria scheme the Panchayat should obtain separate Government order permitting them to execute the scheme as an agent of Panchayat Union Commissioner and in such cases, the Panchayat Union Commissioner may contribute 2/3 expenditure to the panchayat. In other cases, the P.U.C.S. should obtain the sanction of D.R.D for making such contribution under section 194 of the ACT.
+
+The consolidated payment of Rs. 50/- is raised to Rs.100/- p.m. to the part time, basic sanitary worker for cleaning of the latrines constructed under massive scheme of construction of public latrines in revenue villages. The expenditure should be met by the panchayat union or panchayat concerned.
+
+(G.O.Ms.No.936, RD&LA, dt: 24-06-82 and G.O.Ms.No.228, RD, dated 26-03-1986)
+
+### 95. Deposits {#section-IV-95}
+
+i. Deposits of Panchayat Union councils are generally, of the following kinds:
+
+- Contractors Deposits
+- Other deposits including EMDs
+- Renter's deposits for the prompt payment of kists.
+- Grants and other amounts payable to village panchayats village House Tax Matching Grant.
+
+The deposits in respect of items I to 3 are common in all local bodies. The audit checks to be exercised on those are similar to those mentioned in the Municipal Chapter. Credits in the Register of Deposits should be traced with reference to cash book and Panchayat Union Chalans:
+
+The claim for the refund of lapsed Revenue deposit preferred after six years from the date of lapse shall not be entertained.
+
+(G.O.Ms.No.621 RD & LA dt: 08.04.80)
+
+ii. **Unclaimed Deposits:** It should be seen that at the end of each year any deposit or balance thereof has been credited to the revenue head of account if it has been remained unclaimed for a period of three years from the date of receipt of the deposit or in case the deposit has been received in the cash and the deposit or balance thereof does not exceed one rupee, if it remained unclaimed for a period of one year from the date of receipt of deposit.
+
+In regard to refund of deposits it should be ensured that they are supported by original credits and they have been made on proper vouchers and the entries are initialed by the Panchayat Union Commissioner. It should also be seen:-
+
+- that deposits remaining unclaimed for more than three years are lapsed to General Account.
+- that deposit or balance there of not exceeding one Rupee remained unclaimed over one year is lapsed to General Account.
+- that the items lapsed are entered in the Register of lapsed Deposit.
+
+Refund of Deposits lapsed to General Fund should be made only after obtaining the sanction of Panchayat Union Council.
+
+- that there are no minus entries representing excess payments while making payments.
+- that items of deposits like Income-tax which should be remitted to state funds are not kept pending without remittance and
+- that items outstanding at the close of the year are carried over to the Deposits Register of subsequent year.
+
+### 96. Advances: {#section-IV-96}
+
+The following are the various advances paid by the Panchayat Union:-
+
+Advances are generally of two kinds (viz) personal advances which are recoverable but not debitable to the expenditure and other advances which are ultimately debitable to the expenditure. Personal advances include tour advances. Pay advance, festival advance, etc. Tour advance and pay advance are recoverable in the subsequent months or within three months from the date of payment. Festival, Khadi Advances, etc. are recoverable with in a short span of ten months and hence they cannot be normally kept pending beyond that period. Even in cases of transfers the arrears will be indicated in the last pay certificate and in case of resignations they will not be accepted with out remittance of the balance of advances, if any. Any arrears under this class can only be due to the negligence of disbursing officers in effecting the recoveries. The pendency in this regard should be critically examined and commented in the Audit Reports besides making special reports to the administrative authorities.
+
+i. Advance to staff: such as Festival Advance. Khadi, Handloom and Marriage Advances.
+   - Conveyance advances
+   - Tour advances
+   - Advances for purchase of cement and other materials,
+
+**Register of Advances Recoverable.** - This Register is maintained to record the advances granted to the employees and to watch their recovery. The entries in the debit and credit sides of the register should be checked with reference to vouchers, Miscellaneous receipt Register and adjustment vouchers, respectively. The register should be further examined to see.
+
+- Whether opening balances have been authenticated by the initials of the previous auditors, if not they should be checked with the previous years Registers.
+- Whether the monthly totals of receipts and payments agree with the corresponding figures shown in the Register of Miscellaneous Receipts Register Bills passed for payment and posting Register.
+- Individual credits for recoveries of advances should be traced in the Register of Advance Recoverable for one month in a year according to the pay bills for the month selected by the Assistant Director for audit.
+- All other vouchers for adjustment of advances after detailed audit should be traced in full for all the months in the Advances Recoverable Register without any omission.
+- Cash recoveries if any should also be test checked at random.
+
+(H.O. Circular Roc.No.29168/M, dated 3rd April 1976.)
+
+- Whether the closing balances have been correctly brought forward in the column set apart for this purpose as well as in the succeeding years Register as opening balance entries. The entries should be initialed in token of verification.
+- Whether the several totals are correct.
+- Whether in the case of advances outstanding on account of stock of forms, etc., such as contract agreement, the value of stock on hand Agrees with the Advance outstanding in the Register.
+- Whether any advances are left unadjusted at the end of the year without sufficient cause.
+
+The above items should be details in the Audit Report or Audit Notes unless the Explanation furnished are satisfactory.
+
+Any item of expenditure classified under advances by the Auditor himself during the course of audit should be inserted in the Register in the proper places and the totals revised.
+
+Advances on behalf of village panchayat should be adjusted with the least possible delay. Inordinate delay in the adjustment should be commented upon in audit.
+
+It should be seen that an abstract is prepared in the advance Register detailing the advances pending year wise and category wise.
+
+Advances given for cement steel, etc., should be adjusted with reference to the company invoices initially and the total cost including freight, etc., should be taken to Engineering stock and accounted for as detailed in the Municipal chapter.
+
+When an employee from whom personal advances are due to be recovered is transferred to another panchayat union, the panchayat Union in which the employees last worked should record in the last pay Certificate of the transferred employees or intimate the panchayat Union to which he was transferred should immediately on the employee joining duty draw the entire amount noted in the last pay certificate or intimate the Panchayat Union from which the incumbent was transferred and treat the same as an advance granted to the transferred employee from its own funds and watch the recovery of the advance by making necessary entries in the Advances Recoverable Register. The M.O. or Bank Commission, if any incurred shall be borne by the Panchayat Union to which the employee is transferred.
+
+As regards other advances made towards the purchase of materials, cement, etc., they should have been utilised for the purpose immediately or refunded. Cases of advances of this kind pending for more than six months should be critically examined with reference to files to see whether the advances are kept unnecessarily and if so suitable comments should be made on such cases.
+
+The following Government orders should be borne in mind while auditing the transactions under advances:
+
+- Advances should not be given to village Panchayats plantation, Flood damage work for small saving works, family planning Panchayat and kudimaramath works except Government portion (ORO circular No. 102283) Accounts VI/73, dated 2nd July 1973.)
+- Loans and advances to village panchayats cannot be given by the Panchayat Union council as there is no provision in the Act. It was observed by Government that Panchayat Union councils should not act as money lender to the panchayats. (Memo No. 116506/P/VI/72/RD & LA, dt: 24th January 1973.)
+- There is no provision in TN Pt. Act, 1994 for transfer of funds or loan from one Panchayat Union to another Panchayat Union.
+
+ii. Marriage advance can be granted from the funds of Pt. Union twice during the whole of the service of the Pt. Union servant.
+
+(Memo.No.72944/A/S/72-3 Finance dt: 27th Feb.73)
+
+The ceiling limit of marriage advance originally fixed in G.O.Ms.No.666/Fin./27-06-89 has been enhanced in G.O. Ms. No.201 RD dt: 21-05-91.
+
+It should be ensured in audit that the interest due has been worked out at the time of sanction of advance itself and credited to other receipts.
+
+The Interest due on marriage Advance is to be calculated as follows:
+
+Int = Amount of Adv. x No. of Installment / -------------------------------------------------------
+
+It should be seen whether allotments under budget have been made for grant of Marriage advance and there are no abnormal excess over the budget allotment in granting the advance.
+
+iii. **Warm clothing Advance:** The special advance for the purchase of warm clothing was enhanced to Rs. 1,000 or four months pay whichever is less subject to other provisions in Article 235 (A) of TNFC Vol. I to all the employees of Panchayat Union, Town Panchayats and Panchayat Town Ships in the hill stations subject to availability of funds. The advance should be recovered in twenty monthly instalments and the advance bears the rate of interest chargeable on conveyance advance by Government from time to time.
+
+(G.O. Ms. No. 2043, RD and LA, dated 24th December 1979.)
+(G.O. Ms. No.734, Fin (Sal.), dated 21st July 1978.)
+(G.O. Ms.No.292 / Finance dt: 04-04-1994)
+
+iv. **Cycle Advance:** As per Government orders in force the employees of Panchayat Union councils. Town Panchayats and Panchayat Townships are eligible for the payment of a cycle advance of Rs. 1500 for the purchase of new bicycles subject to the following conditions.
+
+(G.O.Ms. No.485 / Finance (salaries) dt: 08-08-1996)
+
+- The advance should be utilised only for the purchase of new bicycle.
+- The amount of advance sanctioned should be recovered in 40 monthly instalments subject to all the provisions contained in Article 232 of the T.N.F.C. Vol. I.
+- The employees of Panchayat institutions who have completed five years of regular service will be entitled to draw the above advance.
+- The Executive Authorities of the Panchayat Institutions should satisfy themselves that new bicycles has been purchased with the advance. Provision has to be made in the budget and copy of the sanction proceedings should be marked to the concerned Assistant Director of L.F. Accounts, the District Collector and the D.R.D.
+
+While sanctioning the advance, the following procedure should be followed.
+
+The employees who intend to purchase a new bicycle by taking an advance should produce a proforma invoice showing the cost of the cycle, accessories etc. The sanctioning authority after scrutinising the invoice may sanction the advance restricting to a maximum of Rs. 1500 or the cost of bicycle whichever is less. The excess cost over and above Rs. 1500 will have to be borne by the employee. The drawing officer will draw the amount of advance and remit it direct to the dealer by means of demand draft, on receipt of which the dealer will deliver the cycle to the employee. The head of office should also physically verify the new cycle and the bill for the same and furnish a certificate in the form prescribed which should be kept in the file.
+
+It should be seen in audit that budget provision has been made under "Advances" for this item, and (i) it should not exceed the Budget provision (ii) that the new cycle has been purchased from an authorised dealer and not from another individual (iii) that indiscriminate sanction of cycle advance, if any should be reported to the Director for necessary action.
+
+v. **House Building Advance:** The Panchayat Union Employees may avail House Building Advance subject to the following conditions.
+
+- After providing necessary funds for Administrative Expenses, Maintenance and Basic Amenities, the General funds should be surplus.
+- The surplus shall be calculated after excluding necessary funds for Employees salary, pension, Group Insurance scheme contributions, advances, refund of loans and interest thereon.
+- The applications received during the year shall be chronologically numbered and payments shall be made subject to availability of surplus fund. The outstanding applications due to non-availability of surplus fund at the end of the financial year shall be lapsed will not carrying it to the next financial year.
+- The above benefits may not be extended to Temporary and Non permanent employees who are not brought into regular establishment. The employees who are likely to be transferred to other panchayat unions need not be considered for the above benefits.
+- The Government rules and regulations for the above benefits shall be followed.
+- The concessions availed by the Tamil Nadu pensioners are also extended to the panchayat union pensioners.
+
+G.O. Ms. No.113 R.D. (E5) Dept. dt: 06-05-2000
+
+### 97. Expenditure on Works: {#section-IV-97}
+
+The expenditure on work is incurred by Panchayat union Council for execution of Village Works Programme, maintenance of roads with the aid of Local Roads Grant and other Capital works under Village Works Programme. Works are undertaken for Water Supply Schemes also.
+
+The audit of work vouchers should be done on the general lines indicated in the Municipal Chapter. The following registers and records should be examined in audit.
+
+- Estimate.
+- Nominal Muster Rolls in respect of works done departmentally.
+- Contract Certificates.
+- Tender files and contract agreements.
+- Register of estimates and allotments.
+- Measurement books.
+- Completion reports.
+- Road Metal Account.
+- Personal ledger.
+- Tender Register.
+- Register of contractors.
+- Register of Roads.
+- Reimbursement Register.
+- Checkslip for the closure of work as prescribed in Examiner's D.O. Letter No.Rc.H1/16470/78-2, dated 31 March 1978 as explained in the Municipal Chapter..
+
+The checks to be exercised in respect of Registers and Records stated above are similar to those given in the Municipal Chapter.
+
+The important checks to be exercised are detailed below: It should be seen that the estimates have been got approved by the competent administrative and Technical Authorities.
+
+The Administrative authority in respect of Estimates for Panchayat Union Works is the P.U.C. concerned.
+
+ii. **Check of Nominal Muster Rolls in respect of Works:** In regard to departmental works executed by the Village Panchayat Departmentally it should be seen that the instructions issued for works in G.O.Ms.No.2222, RD&LA, dated 7th October 1965 are followed specifically while executing the works. The value of work done as measured and check measured by the Union Engineer after deducting 10% towards Panchayat contribution is paid by the Union and the amount later reimbursed by union from State funds.
+
+It should be seen in audit that the value of work done as recorded in the M.Book corresponds to the actual payment made by N.M.R. If the N.M.R. payment is more than the value of work done, then the payment to the panchayat should be restricted to the actual value of work done and if the N.M.R. payment is less than the value of work done, it would mean that the value of work has been inflated to draw more grant. In such cases the actual payment by N.M.R. should have been paid to panchayat. These aspect should be critically examined and payments to panchayats and consequential overdrawal of Government grant should be commented in audit.
+
+The Pt. Union Commissioner should test check the N.M.R. frequently and ensure that the permanent or temporary addresses of coolies or Labourers employed in the works should be recorded in the N.M.Rs and standard N.M.R. forms should be made available with the necessary additional column therein for recording the addresses of coolies or labourers employed.
+
+The N.M.Rs blank sheets must be under the safe custody of the Cashier. Machine numbers should be assigned to each N.M.R. sheet and office seal affixed in each N.M.R. These sheets must be issued to outdoor staff by the Cashier after obtaining the signature of the outdoor staff, so that use of bogus N.M.R. sheets can be avoided.
+
+If N.M.Rs are prepared for the execution of works, the Commissioners, before making payment, should visit the spot and ensure as to whether the required quantum of work has actually been done for which the N.M.R.s have been prepared and should record in the M.Book that he has verified the work on the spot. Only then, the payment for the N.M.Rs should be made.
+
+Similarly the correctness of the N.M.Rs prepared for the collection of metal, for spreading of road metal, earthwork, etc., should also be verified physically by the panchayat union Commissioners and the fact recorded in the M.Book before payment is made.
+
+(Govt. Memo.No.28850/F III/79-4, RD&LA, dated 28th September 1979)
+
+iii. **Purchase of pipes, cement, etc. and maintenance of stock account:**
+
+A committee consisting of the following persons may be formed for the maintenance of power pumps and Hand pumps.
+
+| Member | Designation |
+| :--- | :--- |
+| District Collector | Chairman |
+| Project Officer - DRDA | Vice Chairman |
+| P.A. to District Collector Pt. Development | Member Secretary |
+| Divisional Engineer Highways - Rural Works | Member Secretary |
+| Executive Engineer - TWAD Board | Member |
+| Executive Engineer - TNEB | Member |
+| Two member nominated by District Development council from the Panchayat Presidents | Member |
+| Asst. Executive Engineer for the maintenance of power pump in collectorate | |
+
+Special Nominee.
+
+**Conditions:**
+
+1. The committee will finalise the annual requirements (indents) of the Panchayat and Panchayat Unions for the financial year. It should be finalised two months before the end of the financial year.
+2. As per G.O. Ms. No.75/- Finance dt:19-02-1997 tenders and quotations shall be called for.
+3. The rate offered by the company may be compared with the local market rates by the committee. The samples may also be received so as to ensure the quality. The rates of the pipes may also be compared with the rates of the pipes and quality approved by the TWAD Board.
+4. The rates and quality approved may be communicated to Panchayat and Panchayat Union by the Purchase Committee.
+5. The panchayat and Panchayat Union may purchase the materials at the approved rates and also from the approved companies.
+6. In respect of repairs of the power pumps and Hand pumps it may be get repaired at the approved rates of District Purchase Committee.
+7. Capital purchase need not be done.
+
+(G.O. Ms. No.159 / Rural Development Department dt:1-05-1997)
+(G.O. (Rt) No.84 / Rural Development (D3) Department dt:05-05-1998).
+
+It should be seen that the issues made are verified with reference to entries recorded in Measurement Book and the balance struck and certified by the Union Engineer. It should be also be ascertained that the purchases have been made after assessing the requirements and that no abnormal purchases have been made.
+
+(HO. Circular RC.No.61722/74-D/dated 27th June 1975)
+(Memo.No.147883/PC/68-5/RD&LA dated 7th March 1969 and Memo NO.92803 PV II/71-5 RD&LA dated 24th November 1971)
+
+iv. **Cement:** Cement is purchased usually by the Pt. Union Council and supplied to contractors after recovering the cost. It should be seen:
+
+- that the quantity of cement purchased has been entered in the stock account, maintained for it.
+- that the sale-price of cement have been worked out as shown below:-
+
+```text
+Cost of cement bag as per company's bill                         ..............
+Transport charges actually incurred to bring the cement bags
+from the factory to the Block                                      ..............
+Loading and unloading charges actually incurred                   ..............
+Incidental charges marginal profit at 0.15 paise per bag          ..............
+                                                                   --------------
+Total cost                                                         ..............
+```
+
+(Govt.Lr.79518/P3/79/RD&LA, dated 25th July 1979)
+(Examiner's Circular Rc.No.34042/79/dated 29th August 1979)
+
+For recovering the cost of materials supplied Departmentally to the contractors the following procedure has to be adopted in case of percentage tender.
+
+```text
+Value of work done                        .....................
+Less: Value of materials supplied          .....................
+Less: Add-Tender percentage                .....................
+                                          ---------------------
+Net Due                                    .....................
+```
+
+NOTE: THE TENDER PERCENTAGE SHALL NOT BE APPLIED TO MATERIALS SUPPLIED.
+
+(G.O.Ms.No.1348, LA, dated 12th October 1955)
+
+It should be seen:-
+
+- that the cement has been issued only after collecting the cost and no credit sales was made.
+- that the quantity issued for the work is correct. For this purpose, the cement requirement should be arithmetically worked out based on the data.
+
+The following additional clause, viz. clause 9 should be included in the agreement for the works relating to panchayat and panchayat union.
+
+For the quantity of cement, steel, Bitumen etc. wasted or used in excess of the prescribed quantity (2½% in the case of bitumen and steel and 5% in the case of cement) not returned in good condition by the Contractor the recovery of the cost will be double the issue rate.
+
+(G.O.Ms.No.985, RD&LA, dated 14th May 1979)
+
+In cases of shortages noticed during physical verification and shortages due to clothing, recovery is to be effected at single cost.
+
+As per G.O.Ms.No.848, RD&LA, dated 9th June 1982 Cement gunny bags in respect of departmental supply should be returned by the Contractors and therefore the observance of the instructions should be verified in audit.
+
+Regarding the rate of recovery for materials, the contract will stipulate the rates where departmental supply was contemplated at the time of invitation of tenders. Otherwise market rate or issue rate whichever is higher will be adopted.
+
+(Para 150, 540 of Highways Manual and Memo.No.67-7/34976/RD&LA, dated 18th March 1968)
+
+Bitumen should be supplied departmentally to the Contractors for works. Utilisation of Bitumen from other source should be objected to in audit. Vide Govt.Lr.60465/A1I86-3/Industries, dated 9th February 1987.
+
+If the quantity of work done is restricted to estimate quantity at the time of payment, the recovery towards the cost of cement for the excess quantity issued over and above the theoretical requirement should be made at single cost only.
+
+(H.O.L.F. Dis.116677/84/D1/dated 8th March 1985)
+
+v. **Important Government Orders relating Panchayat Union Works:** Income Tax at 2% of works costing more than Rs.20,000/- should be recovered from the Contractor and remitted to Income Tax Department. Govt. Lr.No.47650/M4/86-10,/MA&WS/dated 23rd June 1987 & Head Office Rc.No.46501/D1/85/dated 23rd December 1987. (In addition surcharge on I.T. at 10% should also be recorded).
+
+Panchayat Union and Panchayat are the authorities competent to decide the manner of disposal of the blasted well spoils.
+
+(Memo.No.216257/P4/60-7/RD&LA, dated 1st September 1961)
+
+Tenders may be dispensed with or without obtaining the prior approval of the Divisional Engineer (H&RW) in respect of relief works undertaken by Panchayat Union Councils in the drought affected areas when the amount of work does not exceed Rs. 3,000/-
+
+(G.O.Ms.No.63 RD&LA, dated 17th January 1975)
+
+The provision of levy of fines for delayed execution of works by contractors should be incorporated in the agreement entered into by Panchayat Union Council and fines levied as per the terms of agreement.
+
+(Govt. Memo.No.99323/PV-II/73-17, dated 1st July 1975)
+
+vi. The following instructions issued by Chief Engineer, regarding measurement and check-measurement of materials collected should be borne in mind in the audit of work vouchers. Road materials shall be measured only after the whole collection on the well defined stretch of a road is completed and immediately after measurements the stacks shall be marked by white wash or otherwise as directed by the Engineer.
+
+Further collection of the same material shall be allowed to be made only after the materials already collected is spread, either overall measurements of the material in the stretch of the road should be taken and the quantity paid for already is deducted while doing subsequent payment, or a certificate that the material previously collected was intact while measuring the subsequent collection should be furnished by the measuring and check measuring authorities after giving references of pages and Measurement Book in which measurements for the old collection have been recorded.
+
+(C.E. (H.&R.W.) Memo.No.9823/D2/75-11 dated 10th April 1975)
+
+vii. The C.E. has issued the following instruction to the technical authorities for strict adherence in future.
+
+The officers who prepared the estimate and those who executed the work are responsible for the excess. The officer at the time of the preparation of estimate should arrive at the correct earth work quantity according to site conditions so as to avoid any excess later on at the time of execution. If any excess is anticipated the same should be reported to higher technical authorities by the Field Officers very promptly with proper reasons before taking up the execution of additional work. The actual execution should be taken up only after obtaining the approval of higher authority for the excess and such excess on huge variation should be subjected to detailed investigations.
+
+For the excess of earth work already executed, the payment should have to be withheld or recovered from the contractors till the excess is justified after investigation. [C.E.'s (H&RW) memo.53158/L3/75-2/dated 30th July 1975]
+(H.O.Roc.No.64107/74/D1/dated 5th September 1975)
+
+Spreading gravel is done for road in different layers including watering and consolidation with hand roller rolling in general to a thickness varying from 20 mm to 100 mm. There are rates for spreading gravel in the schedule of rates for different thickness.
+
+In certain cases in Pt. Unions where hand roller rolling is not possible in interior places and where the existing surface is very much tracked or uneven filling the surface of roads with gravel is allowed. In the cases of roads with deep cart tracks ruts and gullies gravelling is being done by filling and consolidation will be done by heavy ramming. For this item of gravelling no hand roller can be used and only filling rate is allowed which will be lesser than that of spreading.
+
+When filling of gravel (ie) dry spread is done the payment will be in terms of one cubic metre or 10 cubic metre and when spreading is done with watering and hand roller rolling it will be in terms of one square metre or 10 sq.m.
+
+[Lr.Roc.No.28135/74/D1/dated 19th January 1976 of S.B. (H.&R.W.) Madras circle communicated in H.O.Roc.No.54031/76/D1/18th March 1975]
+
+viii. **Lumpsum provisions** (ie) provisions under contingencies should be limited to 2.5% of the estimate amount. Lumpsum provision should not be made in the estimate without noting the specific item of work. The provision should not be utilised for any other items of works covered in the main estimate. Entrustment of additional items should be got approved by the authority according technical sanction to the original estimate.
+
+For employment of technical persons to supervise the work, the allotment under Lumpsum provision Should be appropriated. The total expenditure should not exceed 2½% of the estimated cost in the case of departmental works.
+
+In some cases estimate may be prepared for road works and culvert, but the entire provisions utilised for road alone and culvert work is abandoned such cases should be suitably commented in audit. The C.E. (H.R.W.) has issued instructions that the fund allotted for culvert should be utilised only for particular items and there should be no deviation from the original provision. If the item is not executed the reason should be explained and got approved by competent authority.
+
+A main estimate for the entire length may be prepared for the continuous reach providing sub-estimate for speedy execution and split up in to convenient operational reaches for the purpose of inviting tenders with the approval of competent authority in order to evoke competition and for completing the work quickly. In no case separate estimate for reaches which form part of continuous stretch should be allowed to be sanctioned, thus avoiding higher sanction.
+
+In the case of work relating to Minor irrigation and Ex-zamin sources, the leads allowed during execution of work is based on the actual distance of the pit located from the top of the bund. As per M.D.S.S. the pit should never located within twice the height of the bund. In such cases the lead may vary from one extra lead to two extra leads according to the size of the pits depending on the quantity of earth work required at the particular reach.
+
+The lifts allowed depend on the difference between the formation of bund and bed level of the tank. The lift might vary according to the location of Pits, viz. the lift will be more in the deep bed and will be less at tanks. Notionally leads and lifts are allowed according to the site condition and the necessity for providing excess lead and lift can only be observed and realised during the execution of work subject to availability of earth at particular location, it should be seen in audit whether the work is properly measured and check measured by the competent authority. This is a serious one if it is proved that extra leads and lifts were allowed for favouring the contractor. The bonafide of the measurement recorded and check measured by the authority competent if doubtful may be got checked by the next superior technical authority.
+
+Earth work excavation is being done as per type design for well work approved by Engineers. In light and loose soils the width of excavation will be greater than that in hard soils. Payment for excavation should be made as per M.D.S.S. Refilling charges of excavated earth cannot be allowed as per M.D.S.S.
+
+In the case of W.B.M. surface no blindage work by departmental gangs is admissible within 6 months from the date of final check-measurement. Further maintenance work with be done after six months of observation period and if blindage is necessary in the observation period, that will be done by the contractor at his expense. After that, depending upon the condition of the road, gravel blinding will be done by department.
+
+Without proper certificate from the officer who check measured the work, the security deposits should not be refunded to the contractor. The security deposit is retained as a source of security so that the contractor should maintain the surface in good condition during the observation period.
+
+[Lr.No.11885/L1/75-15/dated 22nd July 1976 of C.E.'s (HRW) Madras.] Communicated in Examiner's D.Dis.No.203148/74/dated 16th July 1977.
+
+In case of borrow pits, measurements the certificate of removal of deadman should be verified in audit. The borrow pits should not be deeper than 3 feet and longer than 150 feet. Ten percent of out lay of the earthwork done should be deducted from the total value of work done in cases where the deadman is not removed within a period of 15 days (from the date of check measurement as per Article 304, of Highways Manual Vol. I).
+
+When carted earth is brought to the site for formation the payment should be made for the quantity of earth spread after deducting 16% of quantity of earth towards voids.
+
+ix. **No deduction for voids:** With reference to the above, it is informed that if payment is being made for only finished items of works and not for the collection of aggregates for payment courses separately, there is no need for the deduction of voids in the stock measurement of aggregates.
+
+However the Executive Engineer is informed that the collection of aggregates has to be made to cover the extra quantity required for compaction.
+
+(Director Letter No. S.12-191-1 AE(IT) Highways Research Station dt:2-5-2005)
+
+x. **The loss due to incorrect preparation of data has to be regulated as follows:** In the case of work entrusted to the contractor on nomination at % basis on estimate rate without calling for tenders, the loss can be recovered from the persons responsible for preparing data with incorrect particulars.
+
+In the case of work entrusted to the contractor after calling for tenders, the estimate has to be revised with correct data which will affect the rate of particular item or item which would have been noted in a comparative statement of tenders for deciding tenders. Hence to regularise the position a fresh comparative statement has to be prepared to arrive at the revised percent of tenders and based on the revised percentage so arrived at the ratification of the competent authority who can accept that tender consequent on increase in percentage premium has to be obtained.
+
+[Lr. No. Wks. S II (2) 6804/70/dated 17th August 1970 of C.E. (GI) irrigation and P.A. Project.]
+
+Errors in data will not affect payments to contractors who are paid at the rate quoted by them inflated data and consequential excess payments need not be objected in audit.
+
+(C.E. (H&RW) Lr.No.38552/D5/70-1/dated 30th June 1971.
+
+The expenditure on painting the survey stones in pt. Union roads in green colour and in pt. roads in orange colour may be met from Panchayat Union general funds or pt. Funds respectively. (G.O.Rt.No.2202 RD&LA, dated 6th October 1976, D.R.D.'s Lr. No. D.Dis 18534/H2/26th October 1976.
+
+xi. **Maintenance of Own Buildings:**
+
+**Women teachers Quarters:** The women Teachers quarters will continue to be maintained by the Panchayat Union and the expenditure to be met from the General Fund of Pt. Union as laid down in G.O.Ms.No.56 RD&LA dated 11th January 1968. Rent collected for occupation of pt. Union Elementary school Women teacher's Quarters be credited to the General Fund accounts of the Pt. Unions. (Govt. Memo.No.1393/4/77-1/ Education, dated 26th February 1977.
+
+**Noon Meal Centres:** The expenditure towards maintenance of buildings for Noon-Meals centres can be met from the funds of the General fund, provided no separate grant for the purpose is received from Govt.
+
+xii. **Registers relating to works:**
+
+(1) **Register of Estimates and Allotment:** This register should be checked to see:
+
+- that separate set of pages have been set apart for works falling under different categories.
+- that the register is a complete record of estimates and allotments sanctioned.
+- that the original allotments and transfer of lands have been duly noted ..
+- The sanction quoted against the estimates and allotment should be test checked here and there with the copies of the resolution of the P.U.C.
+- that the amount of sanctioned estimates and allotments as shown in this register agree with those entered on vouchers.
+- that in the case of maintenance works credit is taken for materials at site. For this purpose the monthly statement of receipts, issues and balance materials or the annual verification statements should be examined.
+- that the incomplete works have been carried forwards to the next year's register.
+
+2. **Tender Register:** This Register should be examined to see that the register is posted work wise with reference to the original Tenders and shows the name of the tenderers, tender percentage, amount of deposit, recommendations of Engineer and Commissioner and the orders of the authority competent to accept the tender. It should also be seen that a certificate as to the correctness of the entries and of the tabulations has been submitted by the U.E. and that it bears evidence of scrutiny at the hands of commissioner.
+
+3. **Register of Roads:** It should be seen that the names of Panchayat Union Roads have been entered in the register with particulars of length, classification of such as metalled or non-metalled and that renewals or special repairs carried out during each year together with the particulars of kilometre have been noted there and then.
+
+All earthern roads formed by H & RW under Drought Relief programme shall be handed over to Panchayat Unions for further maintenance (G.O.46 RD & LA dated 6th January 1984).
+
+It should be verified in audit that whether the length of roads handed over to the Government from time to time has been deleted and the net length of road arrived at in the ledger.
+
+Unclassified Roads which are subsequently classified as Panchayat Union Roads are entered in the Ledger with full details.
+
+At the end of the financial year an abstract is struck and closed over the signature of the officer.
+
+4. **Register of Contractors:** A register of contractors shall be maintained in the village panchayat, panchayat union and district panchayat offices respectively in Form I a and such register shall be treated as confidential. A copy of the register shall be submitted annually to the block Engineer / Assistant Engineer (Rural Development) in case of village panchayat, and to the Executive Engineer (Rural Development) in case of panchayat union and district panchayat, by the executive authority or commissioner or secretary, as the case may be.
+
+The register of contractors shall be kept up-to-date, and when submitted to the authority under rule 12, such authority shall scrutinise the register at least once in a year and sign it in token of his scrutiny. Any changes in the register considered necessary by such authority shall be referred by him in writing to the executive authority or commissioner or secretary, as the case may be, for orders. The executive authority or commissioner or secretary, as the case may be, shall pass orders on the changes, if any, proposed by the said authority and shall record his reasons for the changes, if any, ordered by him. A copy of the corrections made in the register shall be submitted to the Executive Engineer (Rural Development) concerned and shall be filed with the register in his office.
+
+In the remarks column of the register, the qualifications of the contractor, the quality and magnitude of work previously executed by him and all other relevant particulars shall be entered.
+
+This register should be examined to see that the contractors whose name appear in the register have paid the fees prescribed for registration and that changes in the register have been effected only under the orders of the Commissioner and that the names of the contractors whose names have been removed from the list do not find place in the register.
+
+4. (a) **Personal ledger of contractors:**
+
+The entries in this ledger should be checked in detail with reference to the contract certificate concerned. The checks to be exercised are:
+
+- that a separate folio has been opened for each contractor,
+- that an index is attached to the ledger for facility of reference,
+- that when a contractor is engaged upon more than one work the transactions relating to each of them have been recorded separately,
+- that the entries of debits and credits agree with those in corresponding contract certificate,
+- that the balance due on account of each work agree with that shown in the contract certificate,
+- that the ledger bears evidence of check by the Engineer,
+- that the balances are correctly brought forward, and
+- that the statement of outstanding balance is correctly prepared.
+
+For the purpose of this check, the whole of the items not effected by the months transactions as shown in the ledger, should the traced into the statement referred to. If large outstandings are left unadjusted without sufficient causes, the fact should be stated in the Audit Reports or Audit Notes.
+
+- that in the cases where contractors unduly delay preferring their claims, the accounts concerned are closed and the amounts due are transferred to deposits.
+
+5. **Road Metal Statement:** It should be seen
+
+- that the metal statement has been received every month in all cases,
+- that the opening balance agrees with the closing balances of the previous return, and
+- that the receipts, issues and balances of materials have been correctly shown and references given to the payment vouchers.
+
+For this purpose all the purchases and issues according to the vouchers for works should be traced in to the statement.
+
+- that the closing balance of materials at Road sides at the close of the year have been verified by Commissioner and found to agree with those in the Road Metal statement and the differences between the account balance and the actual quantity at site have been satisfactorily explained or that steps have been taken to write off or to recover the value.
+- that the balance as finally settled have been carried over to the statement of the next year and
+- that the Road metal statement is maintained.
+
+(Govt.Lr.No.28903/83/79-9/RD&LA dt:20-05-80 and D.R.D's Circular NO.RC.81734/80/ Accts/VII dt:07-06-80.)
+
+6. **Measurement Book:** During Local audit measurement books in respect of all work bills should be called for and checked. In respect of detailed measurements it is enough if 10% of the entries are checked. The pagewar totals should however be checked cent percent and ensured that the totals have been correctly carried over to the abstract struck. In checking the measurement books the following points should be kept in view.
+
+- that a stock register of M.Book is maintained in the prescribed form.
+- that the measurements relating to each work are recorded either in separate book or on separate pages set apart for the purposes.
+- that the requisite details as regards locality, lead, size and description of materials etc. have been given in the M.Books.
+- that no erasures are noticeable and that all alterations in the M. Books have been duly authenticated either by the measuring officer or by the check measuring officer in the case of corrections made by the latter.
+- that the totals for each description of work have been correctly entered in the abstract prepared at the end of the measurements recorded in the M. Books.
+- that bills are copies of the abstract prepared in M.Books.
+- that no duplicate bills have been obtained and filled in the office.
+- that in the case of final payments, check measurements are ordinarily made as early as possible after the completion of the works and in any case not delayed for more than two weeks, and that the check measuring officer has attested any corrections made by him in the bills and has filled in and signed the check measurement certificate properly.
+- that in the case of disallowance or increase made by the check measuring officer or fines levied, the necessary deductions or additions have been made in the final bills
+- that the collection and spreading of materials have not been measured together and
+- that in case of measurement and check measurement being done on the same date a certificate has been recorded to the effect that the measurement and check-measurement has been done independently.
+
+No materials should be spread before check-measurement.
+
+Regarding measurement and check-measurement of materials collected the instructions issued in circular memo.No.19823/D2/75-1 dt: 10-04-75 of C.E. (H & RW) should be followed (vide sub-para D (viii) above)
+
+- that the calculations and totals in the measurement are correct.
+- that the measurements of departmental works appear in those books.
+- that the rates at which departmental work is valued are not more than the rates in the current schedule of rates.
+- that the entries of measurements for which bills have been prepared and submitted are duly scored out in red ink and reference is given to bills so prepared.
+- that all the measurements of work done otherwise than departmentally are check measured by Union Engineer or a higher technical Authority.
+- that all measurements are recorded clearly and indeligibly the measuring officer himself.
+- that in the cases where the date of check measurement certificate is prior to that of the measurement by the sub-ordinate, the check-measuring officer's measurements are recorded in separate book kept by him for the purpose which should also be incorporated in the regular measurement book.
+- that the pencil entries if any in column 'L' 'B' and 'D' are not inked over and that those in the contents column are always made in ink in the first instance itself and not inked over after words.
+- that the amounts provided in the estimates for "Sundries" or 'contingencies' have not been paid to the contractor as a matter of course, but the details of the work said to have been executed are available.
+- that all M.Books are eventually returned to the office for file and the fact recorded in the stock register of M.Books.
+- that generally the rules and instructions issued regarding measurement and check measurement have been observed.
+- that the signature of the contractor has been obtained in the M.Book in token of having accepted the measurement and
+- that all M.Books have been numbered serially
+
+7. **Completion reports:** The checks to be exercised are
+
+- that the report is submitted along with the final bill.
+- that the entries in the report are in accordance with those in the Register of works.
+- that the expenditure incurred towards supervision charges, difference cost of cement steel, bitumen, etc, are exhibited in the completion report and the amount there of included in the total value of work done.
+
+If the total value of work done including differential cost of materials, etc. exceeds 5% of the estimated cost, a revised estimate should be prepared and got approved by the competent authority,
+
+- that all deviations are duly sanctioned.
+- that the name of the Engineer or subordinate who supervised the work has been duly filled in
+- that the explanations for differences and proposals for disposal of materials at site are duly given.
+
+xiii. **Imprest Accounts:** It should be seen that the imprest are recouped on proper vouchers duly passed by P.U. Commissioner and amount disallowed if any have been duly recovered.
+
+xiv. **Reimbursement Register:** It should be seen that
+
+- the work bills for which Government grant due has been entered in the Register.
+- that the grant due and contributions due has been worked out correctly, and
+- that the sanction order and adjustment of the grant sanctioned has been noted in the Register.
+
+xv. **Asset Register:** Register of Assets acquired wholly or partly out of Government Grant. It should be seen that all assets acquired out of Government grants have been entered in this Register.
+
+(Government memo. 93229/ Accts/spl. dt: 16-04-1973)
+
+xvi. **Contractor's Agreement:** It should be seen whether the agreement has been executed in P.U. Form NO.60 in respect of original works and in P.U. Form No 60A in respect of maintenance works.
+
+The following clauses viz. 9A has been inserted in P.U. Form NO.60A the works shall be under observation period of 2 years from the date of final check-measurement. The Contractor shall maintain the works in a satisfactory condition during the period of observation at his own cost.
+
+The contractors deposit may be refunded on expiry of the observation period of 2 years, or 3 months as the case may be on remedying any defects that appeared during the observations period whichever happens later.
+
+(G.O.Ms.No.539, RD & LA, dt: 26-03-80)
+(G.O.Ms.No.455, RD, dt: 6th June 1986)
+
+xvii. **Earnest Money Deposit, Additional security Deposit:** Earnest Money Deposit, Additional security deposit and withheld amount for the contractors, bills are dealt with
+
+- E.M.D. should be furnished by the contractors while tendering a work at the rate of 1% of value of contract; and
+- The Additional security deposit will be at the rate of 1% of the estimated value of work as per G.O. Ms. No.581, Finance dt: 13-06-1980.
+- The withheld amount in each successive intermediate bills shall be 5% of the value of work done and in case of lumpsum contracts 2.5% shall be refunded from the with-held amount at the time of final payment.
+- The E.M.D. 1% and additional security deposits 1% shall be released after six months from the date of last check.
+
+In case of structural works, the balance 2.5% of with held amount will have to be retained for a period of 2 years from the date of completion / date of last check measurement of work and shall be released on expiry of 2 years after completion of work and an indemnity Bond from the contractor for a further period of three years to establish the quality of work executed as per G.O. Ms. No.1352 Transport Dept. dt: 27-11-1985 and G.O. Ms. No.1465 P.W. dt: 22-07-1982.
+
+For major works like formation of road including metalling and B.T. 2.5% of the value of the contractor may be retained with the Department for a period of one year after completion of work and an indemnity bond shall be obtained for a further period of 2 years. Works like resurfacting and B.T. 2.5% of value of contract may be retained with the department for a period of 6 months only and no indemnity bond to be obtained for any further period as per G.O. Ms. No.73 Transport dt: 09-01-1987.
+
+DRD's Circular RC. No.106883 / 98 TU-1 dt: 11-6-1999
+
+xviii. **Preparation and sanction of estimates:** Estimates in respect of village panchayats or panchayat unions or district panchayats works whether original or maintenance works costing upto rupees fifty thousand shall be prepared by the panchayat union overseer of the respective panchayat union and got technically sanctioned by the Block Engineer or Assistant Engineer (Rural Development) of the respective panchayat union.
+
+All estimates costing more than rupees fifty thousand shall be prepared by the Block Engineer or Assistant Engineer (Rural Development) with the assistance of the Union Overseer and sent to the Assistant Executive Engineer (Rural Development) concerned, who shall ensure that administrative and technical sanctions are accorded to the estimates in accordance with rules 5 below.
+
+xix. **According of administrative sanction and technical sanction to estimates:** In respect of estimates including revised estimates for original works, maintenance works and electrical works the authorities competent to accord administrative sanction and technical sanction shall unless the Government has stipulated that the sanction of some other authority is required for a particular scheme or particular fund or above a particular limit, be as specified in Tables I, II, III, IV and V below: as per Tamil Nadu Panchayats (Preparation of plans and estimates for works and mode and conditions of contracts) Rules 1998 and also rules 2007.
+
+**Panchayat Union**
+
+| Sl. | Estimate value | Authority to accord Administrative sanction | Authority to accord Technical Sanction for original works |
+| :--- | :--- | :--- | :--- |
+| 1. | Estimate costing upto rupees ten lakhs | Panchayat Union Council | (i) Upto rupees One Lakh Block Engineer or Assistant Engineer (Rural Development) and Panchayat Raj.<br>(ii) More than rupees one lakh but not more than rupees Five lakhs:- Assistant Executive Engineer (Rural Development and Panchayat Raj)<br>(iii) More than rupees Five lakhs but not more than rupees Thirty lakhs Executive Engineer (Rural Development and Panchayat Raj.) |
+| 2. | Estimate costing more than rupees ten lakhs but not more than rupees Fifty lakhs. | District Collector | |
+| 3. | Estimate costing more than rupees Fifty lakhs | | More than rupees thirty lakhs Superintending Engineer (Rural Development) |
+
+**Technical Sanction**
+
+| Sl.No. | Competent authority | Maintenance works | Electrical works |
+| :--- | :--- | :--- | :--- |
+| 1. | Block Engineers / Asst. Engineers (Rural Development and Panchayat Raj) | Not more than rupees Twenty Five thousand | Not more than rupees Twenty Five thousand |
+| 2. | Asst. Executive Engineer (Rural Development and Panchayat Raj) | More than Rs.25 thousand and not more than rupees two Lakhs. | More than Rupees twenty Five thousand and not more than rupees Two lakhs. |
+| 3. | Executive Engineer (Rural Development and Panchayat raj) | More than Rupees two lakhs and not more than rupees ten lakhs | More than rupees two lakhs and not more than ten lakhs. |
+| 4. | Superintending Engineers (Rural Development and Panchayat raj). | More than rupees ten lakhs. | More than rupees ten lakhs. |
+
+**Explanations:**
+
+1. Relaying of Water Bound Macadam (WBM) layer and Black topping (BT) Layer as whole will be deemed as original work and not maintenance work.
+2. Assistant Engineers and Assistant Executive Engineers in water supply and Pradhan Mantri Gram Sadak yojana (PMGSY) selling and any person holding Technical posts equivalent to Assistant Engineer and Assistant Executive Engineer are also competent to accord technical sanction.
+
+**Tender inviting authorities and Tender accepting authorities**
+
+| Sl. No. | Category of works | Tender inviting authority | In case of no tender excess (Tender accepting authority) | For tender excess up to 5% in case of costing not more than rupees 5 Lakhs (Tender accepting authority) | (i) For Tender excess more than 5% in case of works costing not more than rupees 5 lakhs or (ii) For any tender excess in case of works costing more than rupees 5 Lakhs (Tender accepting authority) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. | General Fund works of Panchayat union | B.D.O. (Block Panchayat) | Panchayat Union Council | Collector | Director of Rural Development and Panchayat Raj |
+| 2. | Scheme works entrusted to Panchayat union | B.D.O. (Block Panchayat) | Panchayat Union Council | Collector | Director of Rural Development and Panchayat Raj |
+| 3. | Scheme works entrusted of B.D.O. (Block Panchayat) | B.D.O. (Block Panchayat) | B.D.O. (Block Panchayat) | Collector | Director of Rural Development and Panchayat Raj |
+
+G.O. Ms. No.286 Rural Development and Panchayatraj Dept. dt:31-12-1998.
+G.O. Ms. No.203 Rural Development and Panchayatraj Dept. dt:20-12-2007
+
+**Tender accepting authorities**
+
+| Tender inviting authority | Tender accepting authority: If within estimated cost or for tender excess upto 5% in case of individual works costing not more than rupees 25 lakhs or package of works costing not more than rupees 2 crores | Tender accepting authority: i. For tender excess more than 5% in case of individual works costly not more than Rs.25 Lakhs or package of works costing not more than Rs.2 crores (or) ii. For any tender excess in case of individual works costing more than rupees 25 Lakhs or package of works costing more than Rs.2 crores. |
+| :--- | :--- | :--- |
+| Project Officer, District Rural Development Agency | District Collector | Director of Rural Development and Panchayat Raj. |
+
+G.O. Ms. No.203 Rural Development and Panchayatraj Dept. dt:20-12-2007
+
+**Measurement and check-measurement of works executed by village panchayat, Panchayat union and**
+
+district panchayat.
+
+The authorities competent to measure and check-measure all original, maintenance and Electrical works done or materials supplied whether by contract or by departmental agency for all works other than National Rural Employment Guarantee Scheme (NREGS) works shall be as specified below:-
+
+| Name of work | Measuring officer | Check-measuring officer |
+| :--- | :--- | :--- |
+| 1. All public works (original, maintenance and electrical works) costing not more than rupees fifty thousand | Panchayat Union Overseer | Block Engineer or Assistant Engineer (Rural Development). |
+| 2. All public works (Original, maintenance and electrical works) costing more than rupees fifty thousand. | Block Engineer or Assistant Engineer (Rural Development) | Assistant Executive Engineer (Rural Development) |
+| b) For works under NREGS:- | | |
+| 1) Bill for value of not more than one lakh | Overseer | Block Engineer or Asst. Engr (RD) |
+| 2) Bill for value of more than one lakh | Block Engineer or Asst. Engr (RD) | Asst. Exe. Engineer (RD) |
+
+**Authorities Competent to Pass Excesses over Original Estimates**
+
+| Estimate Value | Authority | Powers |
+| :--- | :--- | :--- |
+| Upto rupees fifty thousand | Assistant Executive Engineer (Rural Development) | Without any excess over technical sanction estimate |
+| | Executive Engineer (Rural Development) | With five percent excess over technical sanction estimate. |
+| | Superintending Engineer (Rural Development) | With ten percent excess over technical sanction estimate |
+| | Government | More than ten percent excess over technical sanction estimate. |
+| More than rupees fifty thousand but not more than rupees three lakhs | Executive engineer (Rural Development) | With five percent excess over technical sanction estimate |
+| | Superintending Engineer (Rural Development) | With ten percent excess over technical sanction estimate |
+| | Government | More than ten percent excess over technical sanction estimate |
+| More than rupees three lakhs but not more than rupees five lakhs | Superintending Engineer (Rural Development) | With ten percent excess over technical sanction estimate |
+| | Government | More than ten percent excess over technical sanction estimate |
+| Exceeding rupees five lakhs | Government | ___ |
+
+G.O. Ms. No.286 Rural Development Dept. dt. 31.12.1998.
+
+**THE TABLE**
+
+| Value or the amount of the work | Authority |
+| :--- | :--- |
+| 1. Not exceeding rupees fifty thousand | (a) The Assistant Executive Engineer (Rural Development), if the tender rate exceeds the estimate rate by not more than three per cent.<br>(b) The Executive Engineer (Rural Development), if the tender rate exceeds the estimate rate by three per cent but not more than five per cent.<br>(c) The Superintending Engineer (Rural Development), if the tender rate exceeds the estimate rate by five per cent but not more than fifteen per cent.<br>(d) State Government, if the tender rate exceeds the estimate rate by more than fifteen percent. |
+| 2. Exceeding rupees fifty thousand but not exceeding rupees three lakhs | (a) Executive Engineer (Rural Development), if the tender rate exceeds the estimate rate by not more than five per cent.<br>(b) Superintending Engineer (Rural Development), if the tender rate exceeds the estimate rate by more than five per cent but not more than fifteen per cent.<br>(c) State Government, if the tender rate exceeds the estimate rate by more than fifteen per cent. |
+| 3. Exceeding rupees three lakhs but not exceeding rupees five lakhs | (a) Superintending Engineer (Rural Development), if the tender rate exceeds the estimate rate by not more than fifteen per cent.<br>(b) State Government, if the tender rate exceeds the estimate rate by more than fifteen per cent. |
+| 4. Exceeding rupees five lakhs | State Government |
+
+G.O. Ms. No.286 Rural Development Dept. dt: 31-12-1998
+
+xx. **Mode and conditions of contracts:** Tenders shall be called for in respect of every work which is to be executed by or on behalf of village panchayat, panchayat union council, district panchayat, as the case may be on contract and the value of the amount of which is rupees five thousand and above. Any work, the estimated cost of which does not exceed rupees five thousand may be entrusted to a village panchayat within a panchayat union and district panchayat without calling for tenders at rates not exceeding estimate rates.
+
+**POWER TO DISPENSE WITH CALLING OF TENDERS:**
+
+In respect of works, the value or amount of which is rupees five thousand and above, village panchayat, panchayat union council and district panchayat, as the case may be, may dispense with the calling of tenders in the following cases and entrust the work at rates not exceeding estimate rates:-
+
+- In the case of any work entrusted for execution for the rates not exceeding annual maintenance, contract fixed by the Government specifically for this purpose;
+- In the case of a supplemental maintenance work relating to road which is found necessary after the annual maintenance contract for that road has been settled, if the contract amount of the supplemental maintenance work does not exceed fifty per cent of the amount of the original maintenance amount or rupees two thousand five hundred, whichever is less;
+- In the case of any work to which a village panchayat contributes not less than twenty five per cent of the estimate cost either from its own resources or by collecting contribution in cash from the public, the work may be entrusted to the village panchayat in which the work lies, if the panchayat passes a resolution to that effect, subject to the condition that where it is not possible to collect a twenty five per cent cash contribution in advance, the contribution amount may be deducted from the bills at a rate not exceeding twenty five per cent of cash bill.
+- In the case of any work to which a sponsor contributes not less than twenty five per cent of the estimate cost in cash if he expresses a desire to execute the work and if the panchayat gives prior approval for entrusting it to such sponsor by passing a resolution, the work may be entrusted to such sponsor.
+  Provided that no part of the contribution which the village panchayat or panchayat union council or district panchayat, as the case may be, may make, shall be taken credit for, to make up to the twenty five per cent of the contribution of the sponsor;
+  Provided further that the sponsor shall not entrust the execution of the works to any contractor.
+- In the case of any work other than those referred to in clauses (a), (b). (c) and (d), the work may be entrusted to a Labour Contract Co-operative Society functioning in the panchayat development block at rates not exceeding estimate rates;
+- Nothing contained in these rules shall affect the mode of entrustment and execution of works under State Scheme or Centrally Sponsored Scheme, for which specific orders in the entrustment of works are issued.
+
+In cases not falling under clauses (a) to (d) of rule 8, tenders may be dispensed with on the ground of urgency or for any other special reason to be recorded in writing by the executive authority or commissioner or secretary, as the case may be:-
+
+- if the value or the amount of the work does not exceed rupees fifty thousand with the previous approval of the Executive Engineer (Rural Development) on the direction from the Collector of the district concerned
+
+xxi. **Power to entrust the works without tender:** Where tenders are not called for or are dispensed with, the executive authority or commissioner or secretary, as the case may be, shall except in cases falling under clause (a) to (d) of rule 8, get the work done through a contractor selected from the register of contractors at rates which shall not ordinarily exceed the sanctioned estimate rates. Where on the ground of urgency or for other special reason it is proposed to allow rates exceeding the sanctioned estimate rates, the previous written approval of the authority competent under these rules to approve the acceptance of tenders at such rates shall be obtained.
+
+Provided that any such work may be entrusted to a person in the locality who is not a registered contractor, but who is interested, in its execution, if in the opinion of the executive authority or commissioner or secretary, as the case may be, its execution through such agency is desirable and if the value or the amount does not exceed rupees two thousand:
+
+Provided further that the selection of contractors for works, the value or the amount of which is rupees two thousand or less shall be made by the Block Engineer or Assistant Engineer (Rural Development):
+
+Provided also that in cases falling under clause (c) of rules, the supplemental maintenance work shall be entrusted to the contractor for the original maintenance work at the same rates as for the original maintenance work.
+
+xxii. **Dispense with further call of tender:** Notwithstanding anything contained in these rules, the executive authority or commissioner or secretary, as the case may be, may upto such date as the State Government may by general or special order specify from time to time dispense with further call of tenders either when no tender is received in the first instance or only high premium tenders which are not considered reasonable are received and are rejected-
+
+- if the value or the amount of the work does not exceed rupees five lakhs with the approval of the village panchayat or panchayat union council or district panchayat. as the case may be;
+- if the value or the amount of the work exceeds rupees five lakhs but does not exceed rupees ten lakhs with the approval of the collector of the district concerned.
+- if the value or the amount of the work exceeds rupees ten lakhs but does not exceed rupees one crore with the approval of the Director of Rural Development; and
+- if the value or the amount of the work exceeds rupees one crore with the approval of the State Government.
+
+In case tenders are not dispensed with under sub-rule (I), the executive authority or commissioner or secretary, as the case may be, negotiate with the tenderers in order to entrust the work to the most suitable tenderer having regard to all the local conditions and accept an offer at rate other than specified in the tender with approval of the collector or the district concerned:-
+
+- if the value or the amount of the work does not exceed rupees five lakhs with the concurrence of village panchayat or panchayat union council or district panchayat as the case may be;
+- if the value or the amount of the work exceeds rupees five lakhs but does not exceed rupees ten lakhs with the concurrence of the collector of the district concerned;
+- if the value or the amount of the work exceeds rupees ten lakhs and does not exceed rupees one crore with the approval of Director of Rural Development; and
+- if the value of the work exceeds rupees one crore with the concurrence of the State Government.
+
+XXIII) **REGISTRATION OF CONTRACTORS:**
+
+Any person desirous of being registered as a contractor shall apply to the concerned village panchayat or panchayat union council or district panchayat, as the case may be, enclosing a receipt from the village panchayat or panchayat union or district panchayat office, as the case may be, for the fee fixed under sub-rule (4) and stating his qualifications and previous experience.
+
+The village panchayat or panchayat union council or district panchayat, may fix a fee not exceeding rupees five hundred to be paid by an applicant for registration as a contractor.
+
+On receipt of an application under sub-rule (3). the executive authority or commissioner or secretary, shall refer such application to block Engineer or Assistant Engineer (Rural Development), who shall make a full enquiry and submit the application to the executive authority or commissioner or secretary, with the record of the enquiry made by him and his views on rejections or recommendation in regard to the particulars mentioned in columns (4) and (5) of the register.
+
+The executive authority or commissioner or secretary, shall place the details of enquiry along with the application for consideration of village panchayat or panchayat union council or district panchayat, who shall pass orders on the application after which the same shall be entered in the register.
+
+The said register and connected records shall be made available for the perusal of the audit or supervising officer, who shall bring to the notice of the Inspector and Superintending Engineer (Rural Development) of any material irregularities. The Superintending Engineer (Rural Development) shall cause the material irregularities to be enquired into and to place the details before the Inspector, who after giving an opportunity to the concerned executive authority or commissioner or secretary, as the case may be, shall pass order which will be binding on the respective panchayat.
+
+The names of the contractors may be removed from the register of contractors by the executive authority or commissioner or secretary, for any misconduct or for any financial incapacity or for any other reasons:
+
+Provided that before ordering the removal of the name of any contractor from the register, a notice in writing shall be given to him to show cause against such removal and his explanation be obtained in writing for consideration, and place the details for consideration of the village panchayat or panchayat union council or district panchayat.
+
+xxiv. **Tender procedure:** Subject to the provisions of rule 18, tenders in sealed covers shall be invited by the executive authority or commissioner or secretary, as the case may be in the most open public and transparent manner possible-
+
+- by displaying the tender notice in Tamil on the notice board of the village panchayat or panchayat union or district panchayat, and in such other places as the executive authority or commissioner or secretary, may direct;
+- by sending copies of the tender notice to the Assistant Executive Engineer (Rural Development) and Executive Engineer (Rural Development) for displaying in the notice board of their offices concerned; and
+- by publication of the tender notice in the District Gazette.
+
+Provided that tender notice in respect of a work, if the value of which exceeds rupees ten lakhs and does not exceed rupees twenty five lakhs shall be published in two Tamil newspapers at the district level.
+
+Every notice published under sub-rule (1) shall state
+
+- When and where the contract documents may be inspected;
+- The precise form of tendering, that is, whether it shall be at specified percentage below or above estimate rates, or whether definite rate issued be quoted for each item of work included in the schedule;
+- When and where tenders are to be submitted;
+- When and where they are to be opened;
+- The amount of earnest money which shall accompany the tender and the amount and nature of security required in case the tender is accepted; and
+- The authority competent to accept the tender, reserve the right to reject any or all received without assigning any reasons.
+
+a) **Precise form of tender:** The precise form of tendering, namely, whether it shall be at specified percentage below or above the estimate rates, or whether definite rates shall be quoted for each item of work included in the schedule independently of the rates provided for in the sanctioned estimate, shall be decided by the executive authority or commissioner or secretary, as the case may be.
+
+Contractors who are required to tender on percentage basis, may be permitted to examine the estimates for a work, but the data statement showing the actual cost of materials and the distance of the leads on which the estimate is really based shall not be shown to them nor shall it form part of the contract documents.
+
+b) **Valid Tenders:** No Tender shall ordinarily be treated as valid unless it is accompanied either by the earnest money specified in the tender notice or by a receipt in token of the party having remitted the amount of the earnest money into the panchayat office concerned. A separate list of all sums deposited as earnest money shall be maintained under the signature of the officer opening the tender.
+
+c. **Tender from the registered contractors:** Only tenders from the registered contractors shall be considered. This condition shall not be enforced in the case of capital works the value or amount of which exceeds rupees fifty thousand in the case of steel work or in cases in which the Assistant Engineer (Rural Development) or Block Engineer certifies that the work, requires the use of special plant of materials and specially trained labourers and that tenders from unregistered contractors may be considered. In the case of capital works the value or amount of which exceeds rupees fifty thousand, tenders from engineering firms of standing and from contractors registered in or outside the village panchayat or panchayat union or district panchayat area for such capital works may be considered. A tender register shall be maintained in the village panchayat, panchayat union and district panchayat offices respectively in Form II as appended to these rules and such register shall be treated as confidential.
+
+d. **Forfeiture of EMD:** The amount of earnest money to be deposited shall be as specified in tender notice. In case of the contractors failing to furnish the required security within the appointed time after the acceptance of his tender or until the sums due to him form a sufficient guarantee, or fails to execute the work as per the agreement, the earnest money deposit shall be forfeited.
+
+e. **Opening of sealed tender cover:** The executive authority or commissioner or secretary, as the case may be, or any responsible official authorised by him in this behalf shall at the time and place specified for the purpose, open the sealed covers containing the tender In the presence of two officials in that office in addition to the presence of such of the tenderer or their authorised agents as may be present. Until the sealed covers containing tenders are so opened, they shall be kept in the personal custody of the executive authority or the official authorised by him to open the tenders. All corrections in each tender which may have been made by the tenderer should be attested by him. If there are corrections in the tender unattested by the tenderer a note of such corrections shall be made on the tender itself when it is opened. The executive authority or the official authorised by him to open the tenders shall enter the total number of tenders received in the tender register. against each work.
+
+f. **Tender register:** After the tenders are opened, they shall be tabulated and posted in a tender register maintained in the village panchayat or panchayat union or district panchayat office, in Form II appended to these rules. The executive authority or commissioner or secretary, shall scrutinise the entries in the register and certify that the tabulation is correct with reference to the original tenders which shall be preserved and made available for the purpose of audit.
+
+A contractor who withdraws his tender after the acceptance of tender by competent authority without valid reasons to be decided by the executive authority or commissioner or secretary, shall be liable to have his name removed from the register of contractors for a period ranging from one to five years. The orders of executive authority or commissioner or secretary, removing the name of the contractor from such register shall be communicated to the contractor concerned by the executive authority or commissioner or secretary, An appeal shall lie to the Superintending Engineer (Rural Development) against the order of the executive authority or Commissioner or secretary, Such appeal shall be preferred through the Block Engineer or Assistant Engineer (Rural Development) and the executive authority or commissioner or secretary and the Executive Engineer (Rural Development), within seven days from the date of receipt by the contractor of the orders of the executive authority or commissioner or secretary. The orders of the Superintending Engineer (Rural Development) on such appeal shall be final.
+
+The Government have examined the proposal of the DRD and Panchayat Raj for appointing authorities competent to scrutinize the tender proposals before putting up to the Tender Accepting Authority and direct that the authority to scrutinize the Tender proposals of all the works shall be as specified in the Table below:
+
+**Authority to scrutinize the Tender proposal**
+
+| Sl.No. | Authority | Value of work |
+| :--- | :--- | :--- |
+| 1. | Block Engineer / Assistant Engineer (R.D. & P.Raj) | Not more than Rupees one Lakhs. |
+| 2. | Assistant Executive Engineer (Rural Development and Panchayat Raj) | More than Rupees one Lakhs and not more than Rupees 5 Lakhs. |
+| 3. | Executive Engineer (Rural Development and Panchayat Raj) | More than Rupees five Lakhs. |
+
+(G.O. Ms. No.204 Rural Development and Panchayat Raj (PR-1) Dept. dt: 24-12-2007)
+
+xxv. **Acceptance of tender:** The lowest tender shall be accepted. Where it is considered undesirable to accept the lowest tender the reasons shall be clearly recorded in writing by the authority competent to accept the tender and the case shall be disposed of in the manner specified in rules 23 and 24.
+
+Where the capacity for the work and the integrity of a tenderer are not known, his tender need not necessarily be rejected. Such additional security not exceeding ten per cent of the contract amount as the authority competent to accept the tender considers necessary shall however be taken from the tenderer if the circumstances warrant such a course.
+
+Where the lowest tender is rejected, the next lowest tender shall be considered. If it is considered undesirable to accept that tender also, the next higher tender shall be considered. In every case of rejection of a tender under this sub-rule, the reasons therefore shall be recorded in writing by the authority competent to accept tenders.
+
+In no case shall a tender be accepted at rates other than those specified in the tenders. In cases, where the authority competent to accept the tender considers the rate for certain items are pitched too high in the lowest tender, he may negotiate with the above tenderer with the approval of the next superior authority and secure reasonable rates for those items without higher sanction.
+
+There shall be no avoidable delay in the disposal of tenders after they are opened. In cases where the executive authority or commissioner or secretary, is competent to dispose of tenders without obtaining concurrence of others, the executive authority or commissioner or secretary, as the case may be, shall do so ordinarily within a week of the date on which they are opened and in any case within a period not exceeding one month. In other cases no tenders shall remain undisposed of for a period exceeding one month. In other cases no tenders shall remain undisposed of for a period exceeding two months from the date on which they are opened.
+
+**Passing of orders:** The executive authority or commissioner or secretary, with the approval of the village panchayat or panchayat union council or district panchayat, shall pass orders in accordance with the provisions of rule 22 in the case of works the value or the amount of which does not exceed estimate rate. If the lowest tender is not accepted and the person making such a tender is a person competent according to the register of contractors to execute the works, the matter shall be referred to the Executive Engineer (Rural Development) concerned and the decision of the Executive Engineer (Rural Development) shall be final. The reference and the order thereon shall contain clear and convincing reasons for not accepting the lowest tender.
+
+**Exceeding the estimate amount:** In the case of works the value or the amount of work which exceeds the estimate amount the tender shall be settled after obtaining concurrence from the authority competent to sanction or as specified in rule 25.
+
+**Acceptance of tender for special reasons:** Tenders which exceed the estimated rate or amount shall not ordinarily be accepted. Where on the ground of urgency or for other special reasons, if it is proposed to accept such tenders, the previous approval of the authority specified in column (2) of the Table below shall be obtained:
+
+**Transparent Execution of works:** All works executed by the respective panchayats shall be placed before the village panchayat, panchayat union council and district panchayat, as the case may be, and necessary follow up action taken.
+
+A display board on each work exceeding rupees fifty thousand executed by the contractor or otherwise in village panchayat, panchayat union, or district panchayat, shall be placed at the work site by the contractor or the executor executing the works at his cost as part of the work contracted with the following details:- (a) name of the scheme; (b) name of the work (including year of sanction), (c) estimate value; (d) name of the contractor; (e) date of commencement of work and (f) date of completion of work.
+
+xxvi. **Utilisation of Surplus Funds:** A minimum balance of Rs.5 lakhs should be kept as reserve under General Fund Account (ordinary) and then this has to be excluded for the purpose of arriving at surplus for utilisation. The District Collectors are authorised to sanction an expenditure up to 50% of the surplus fund after keeping minimum balance of 5 lakhs as reserve. Proposals in excess of the Financial limit of 50% of the surplus funds referred to above shall be sanctioned by the D.R.D. The priority of item of works to be taken up shall be as follows.
+
+The administrative approval for the works carried out from the surplus funds shall be as follows:
+
+| Work value | Authority |
+| :--- | :--- |
+| The individual works up to 5 lakhs | Panchayat Union Council |
+| Above 5 lakhs and up to 10 lakhs | District Collector |
+| Above 10 lakhs - 1 Crore | Director of Rural Development |
+| Above 1 Crore | Government |
+
+The Collector may incur expenditure up to 50% of the surplus fund.
+
+(G.O. Ms. No.85 / R.D. Dept. dt: 06-05-1998)
+
+The Collectors are authorised to accord sanction for the utilisation of surplus funds for the above items of work in the order of priority, subject to the following conditions:
+
+- A minimum of 10 percent of the cash balances should be kept by the panchayat union councils in their budget. This minimum cash balance should be computed by excluding the grants, debts and endowments in the budget.
+- A minimum amount of Rs.5 lakhs should also be kept in the General funds as reserve so as to provide for any unforeseen expenditure such as increase in D.A., for the staff, etc, during the course of the year.
+- All proposals for the utilisation of surplus funds should be sent to the Collector with requisite resolutions of the panchayat union councils with detailed list of works and their approximate cost.
+
+(G.O.Ms.No.1376, R.D. & L.A., dated.30th May 1974)
+
+Upto 50% the Panchayat Union Council may accord administration sanction and incur expenditure.
+
+(G.O. Ms. No.85 RD Dept. dt: 6-5-1998)
+
+**Procedure for incurring expenditure for surplus funds of Panchayat Union Councils**
+
+i) **Water Supply Scheme:** Distribution system to serve Harijan colonies alone should be taken up with the concurrence of D.R.D. public taps in select points only. should be provided. There should be no street by extension.
+ii) **School Buildings:** - Construction of buildings including construction of additional school building to the Pt. Union schools. Construction of first buildings in each school will get first priority.
+iii) **Road works:** improvements to roads such as gravelling, metalling vested with the Pt. Union or Panchayats. construction of revetments, road dams on the roads vested with Panchayat Union and Panchayats. Aforestation in Panchayat lands:- It should be remunerative to Panchayats and Pt. Unions.
+iv) Simple drainage works.
+v) Construction of Thrashing floors
+
+(G.O.Ms.No.310, RD & LA dt: 03-03-81)
+
+The sanction for the utilisation of surplus fund by the Collector is restricted to the following items of works:
+
+a) Direct Purchase centre and Godowns to be operated by the civil supplies corporations and subject to the guaranteed economic rent being given by Tamil Nadu Civil Supplies Corporation
+b) Drinking water supply
+   i) Provision of wells including tube-Wells and deep borewells,
+   ii) Deepening of wells in cases where the ground water cell gives clearance of the Asst. Geologist of the Technical cell attached to the collectors office.
+   iii) construction of Ground level Reservoirs
+   iv) construction of over Head Tanks without a distribution system in accordance with the procedure indicated under the village works programme and subject to obtaining the permission of the D.R.D. wherever necessary under village works programme
+   v) Improvements to existing wells such as construction of plat-forms.
+c) i) Improvements to roads such as gravelling, metalling black topping vested with the Pt. Unions or Panchayats.
+   ii) constructions of culverts, bridges, causeways revetments, road, dams on the roads vested with Pt. Union and Panchayats.
+d) Constructions of building including construction of Additional school buildings to the Pt. Union Schools.
+e) The Pt. Union whose financial position is found surplus as defined in G.O.Ms.No.1531 RD & LA dt: 29-07-76 are permitted to take up the work of sinking community wells for irrigation purposes for the benefit of the small formers. The pt. Unions should take up each well work with the prior approval of the Collectors Concerned and that the total cost. of each well work should not exceed Rs. 40,000.
+
+(G.O.Ms.No.641, RD & LA dt: 29-04-78)
+
+Note: T.V. Sets to Panchayats, Town Panchayats by Utilising the surplus General funds of Panchayat Union and the recoupment negatived.
+
+(Govt. Lr. NO.64272/A/Pn/O-1 dt: 20-02-91 DRD.)
+
+The proforma for arriving at the financial position of the Pt. Union for purpose of sanction of schemes from G1. Funds has been prescribed by Government in G.O.Ms.No.641 RD & LA dt: 29-04-78. DRO's circular Roc. 167627/ Acts. VI/76-3 dt: 22-09-76 and circular Even NO.dt: 15-12-76.
+
+### 98. Checks to Avoid Malpractices: {#section-IV-98}
+
+To avoid malpractice in remitting the Panchayat Union Funds in Treasury/ State Bank the following instructions are issued.
+
+- To follow the procedure as per Rules contained in Panchayat Union Manual
+- To check atleast once in a week the receipted chalan from the Treasury by comparing them with the counterfoils.
+- The cashiers should not be allowed to write up the pass book or scroll.
+- To watch the writing up of treasury pass book by the sub-Treasury officers then and there and furnish certificate of acceptance of balance as on 31st March of every year.
+- No Panchayat Union employee should be allowed to continue as cashier for more than 3 years. (Circular Roc.No.73688/Accts. III-I/85, dated 26-8-86 of the DRD Madras)
+- The entries on the receipt side of the cash book should be made from the duplicate copy of receipted chalan and not from chitta. It would suffice if the entries for ten days a month are tested.
+
+All moneys received on account of Panchayat Union councils shall be kept in the Panchayat Union cash chest and whenever the amount exceeds Rs.300 it should be remitted into the treasury to the credit of Local Fund Deposit Account No.1.
+
+It should be seen that the cash book is closed at the end of every month, a reconciliation of closing balance as per pass book and cash book is effected and recorded over the signature of the Commissioner. While checking the reconciliation, the following points should be borne in mind-
+
+- The entries appearing in the reconciliation viz. "amount remitted but not taken credit in pass book should be thoroughly examined if they are being shown for months together. There may be possibilities that the said amount might not have actually been remitted but defalcated.
+- When uncashed cheques for more than three months are written, it should be examined whether the expenditure relates to grant work and how the grant was drawn on the basis of unexpended expenditure. Similarly, if the vouchers relate to refund of the overdrawal of grant the objections relating to overdrawal of grant not admitted since the amount has not actually been refunded.
+- In an instant case it was noticed that a credit entry under Bank column of the cash book was made as Treasury adjustment of Government grant before it was taken credit in the Treasury pass book and thereby inflating the Treasury balance in the cash book, cheques involving huge amounts were drawn and shown under uncashed cheques in the reconciliation statement. The amount covered by uncashed cheque will be more than the amount at credit in Treasury as per treasury pass book. In another case the cash book closed with a minus balance.
+- Cheques were drawn without sufficient funds which had resulted in the cheques remaining uncashed at the end of the year. In both cases the cheques had been drawn by the panchayat union commissioners with the intention to reimburse the Government grant allotted for the year by boosting the expenditure. Presumably the cheques would not have been drawn after proper completion of work and issued to the contractors concerned hence the following aspects should be carefully examined in audit.
+- To verify that the closing balance in the Treasury as per Treasury pass book, does not show minus balance if the amounts covered by uncashed cheques are deducted from the Treasury pass book balance. In other words the amount of uncashed cheques should not be more than the balance in Treasury pass book.
+- Making credit in the cash book the amount of bills of adjustment of Government grant before they are actually realised or adjusted to the credit of the panchayat union accounts in treasury should be considered as fictitious entry and suitably commented upon in audit.
+- And verify that the cheques issued at the close of the year and shown as uncashed are not issued just to reimburse the grant without actually incurring the expenditure in this regard. For example in one instant case the cheque was drawn even before the work was measured and check measured. Hence the uncashed cheques and date of encashment of the cheque should be noted in the reconciliation statement itself. The Government grant drawn if any on the expenditure covered by uncashed cheques shown in the reconciliation statement should be commented.
+
+(H.O. Circular Roc.No.75386/D1/76. 7th August 1976.)
+
+The cash balance on hand on penultimate day during audit should be verified by the auditor and the fact recorded by him. While verification, the Government side cash kept in the cash chest should also be verified.
+
+All the counterfoils of cheques for the period of audit should be traced into the cash book.
+
+If the cheque includes amounts due for payment or more than one voucher the totals should be tested to see that the amount drawn on the cheque is correct.
+
+The cancelled cheque should be destroyed in audit it should be seen whether note has been recorded on the counterfoil of the cheque under the initials of the commissioner.
+
+When cheques are post dated, they should be entered in the cash book only when they became due.
+
+If before the cheque becomes due, there is change of commissioner the cheque shall be revalidated.
+
+(Memo No.123298/E2/66-24, Education, dated 6th March 1967).
+
+The panchayat union commissioner cannot draw self cheques for amounts more than Rs. 500 in Local Fund Deposit Account No. 1 except in the following cases.
+
+- for making adjustment from Local Fund Deposit Account Nos. I & II.
+- Disbursement of salary of the staff on the first of every month.
+- Festival Advance to the members of the staff.
+- Arrears of salary to the staff.
+- Travelling allowance for the members of the panchayat union council and staff. (i.e.) Advances.
+- for effecting payment to persons outside the block (Commissioners having transactions with non-Banking sub-treasuries only)
+
+(Memo.No.160974/LF/60-2 Labour Administrative, dated 15th January 1960).
+(Memo No.139424 Rural Development Accounts E1/61-2, R. D. and Labour Administrative, dated 18th November 1961
+Memo. No.251746, Rural Development Accounts E/62-4/, R. D. and Labour Administrative dated 18th June 1962.)
+
+Cheques issued to third parties should be crossed irrespective of the amount involved
+
+(G.O. Ms. No. 2194, Rural Development and Labour Administrative, dated 28th December 1979).
+
+### 99. Check of Registers: {#section-IV-99}
+
+i. **Investments:** The checks to be exercised are (1) that the investments are covered by proper sanction:
+
+Earmarked funds other than unspent loan funds and provident Funds may be invested in Tamil Nadu Government Securities and Securities issued by the Government of India including savings certificates.
+
+(G.O.Ms.No. 420 RD & LA dated 21st February 1962 as amended in G.O.Ms.No. 2785 RD & LA dated 23rd December 1971.)
+
+No other fund shall be withdrawn from Panchayat Union account for investment without the special sanction of Government.
+
+- that the income from investments have not been disposed of except for specific purpose for which they have been made and if not required for utilisation they have been reinvested without delay.
+- that in the case of investments withdrawn the proceeds have been duly credited in the accounts.
+- that interest due has been realised on due dates and credited in the accounts and the total for the year agree with those in the account for March.
+- that interest accruing from investments made for a specific expenditure at a further date has been reinvested and added to such reserve.
+
+ii. **Register of Investments.** - This register should be examined to see:
+
+- that separate pages have been set apart for recording investments relating to Endowment fund, etc.
+- that the interest due on investments is entered in this register to watch its realisation that it has been realised on the due dates and credited in the account and an abstract showing the total amount of interest due, realised and balance due for the year has been recorded in the Register.
+
+The credit entries for the realisation of interest in the Register should be traced in the Register of Miscellaneous Receipts.
+
+- It should be seen that necessary exemption certificate have been obtained from the income Tax Officers and Income tax, if any deducted, got reimbursed.
+- that the balance of interest as well as of the investments are correctly carried forward to the register for the next year.
+- The entries carried over should be verified in audit.
+- that the total of investments made as shown in the year agree with the figures in the posting Register and Annual account; and
+- that the investments have been verified half-yearly by the Commissioner and a certificate to the effect that all the securities entered in the register and remaining uncashed on the date are available and that action has been taken to realise all amount of interest and Principal which have fallen due has been recorded in the register.
+
+The investments on the date of audit should be verified physically by the Inspector / Head of Audit party and the fact recorded in the register.
+
+(H.O. Circular Rc. 68401/D4/87/dated 4-8-87)
+
+As per the Postal Time Deposit Revised Act 1995 the investments in Postal Departments by local bodies Institutions are completely banned. The investments if any made by them shall be refunded without interest.
+
+(H.O. Circular ROC. No.8962/05 MA5 Dt: 27-06-2005)
+
+That the investments not be made in the name of Commissioner instead of designation.
+
+That any matured Investment not encashed due to the fact that the investments were made in the name of deceased commissioner / commissioner who were transferred and name transfer not made.
+
+(H.O. Circular ROC. No.19684/PUA1/05 Dt: 27-09-2005)
+
+**100. Stock account of money value forms** The checks to be exercised are- (i) that a separate account for all money value forms such as NMR Forms, Tender Schedule, service books, etc. is maintained.
+
+that the issues upto date are totalled when new supplies are received, the balance struck and the new supply
+
+added to the balance so as to show the total quantities available for issue under each kind of forms:
+
+- that the receipts of forms are correct with reference to the invoice received from the press, the machine numbers being indicated in the remarks column.
+- that the issues are supported by the acknowledgement of the receiving officer of sub-ordinate the machine numbers being indicated both in the acknowledgement and in the remarks column of the Register.
+- that the issues are not made in excess of the requirement and that books issued are forthcoming either as used or unused and that in respect of forms and books sold for cash such as service books, etc. issues are supported by the necessary credits representing their cost:
+- The actual number of forms etc. should be entered on the date of audit and physically checked with the book balance. Discrepancy if any noted should be commented upon in the Audit notes or in the Audit Report.
+- Any unused books not required for immediate use should be verified at the time of audit.
+- that the stock of forms has been verified and the fact certified to in the register at the end of each half-year by the commissioner.
+
+### 101. Register of Tools and Plant. {#section-IV-101}
+
+The checks to be exercised are
+
+- that a register of tools and plant showing opening balance, receipt issues and closing balance in the Panchayat Union office is maintained.
+- that a register is maintained in the office for each sub-ordinate unit/institution.
+- that the receipt of articles during the year is correct with reference to the suppliers bills or advises and that the voucher numbers have been indicated against each entry:
+
+While verifying entries it should be seen that full description of articles. make, size etc. along with voucher number, invoice number, name of company are noted.
+
+- that in the case of articles shown as written-off in the register, the sanction of the competent authority for the write-off is forthcoming:
+- that in the case of shortage, adequate action has been taken to recover the cost from the persons concerned.
+- that when articles are distributed among several institutions sub-ordinate to the panchayat Union a certificate of availability of all the furniture, etc. has been obtained annually from the head of such institution and checked with the register maintained in the office and discrepancies, if any, reconciled.
+- that an annual verification of the tools and plants etc is made by the commissioner or other responsible officer deputed for the purpose and a certificate to that effect recorded in the register.
+- that the closing balance of tools and plants etc. at the end of the year has been struck and carried forward to the register of the subsequent year as opening balance. The opening balance in the subsequent year's register should be checked in audit.
+
+### 102. Register of Immovable Properties: {#section-IV-102}
+
+The checks to be exercised are:
+
+- that the register contains a complete record of all immovable properties belonging to or vested in the panchayat union council and that separate set of pages or separate registers are used for the different kind of properties like roads, bridges, lands and buildings etc.
+- that all new purchase and acquisitions have been noted therein together with their value.
+- that if any property is rented out, the rent has been fixed by the competent authority and realised regularly and credited to the accounts: This should be watched through Miscellaneous Demand Register.
+- that no immovable property has been transferred by sale, mortgage, exchange or otherwise without competent sanction.
+
+No immovable property wholly or partly acquired out of grants received from Government, should be transferred by sale, mortgage, exchange or otherwise without the prior sanction of Government.
+
+The total value of the properties according to this register should be shown in the statement of assets and liabilities appended to the Annual Account:
+
+A separate register of immovable properties viz. Register of Assets wholly or partly acquired out of grant is maintained.
+
+(G.O.Ms.No.1494 Fin. dated 30th December 1960 and Memo No. sp.1/93229/Accts., dated 16th April 1973.)
+
+All panchayat Union Commissioners should maintain a Register of Assets created out of Government loan/ grant. They should send an Annual report to the Director of Rural Development about the continued existence and public utility of each asset created by Government loans/grants. (G.O. Rt. No. 652 RD & LA, dated 9th April 1980.)
+
+### 103. Stamp Account: {#section-IV-103}
+
+It should be seen that an account of stamps showing purchases, issues and balances has been maintained and that there is evidence to show that the issues and the balance of stamps have undergone verification at the hands of the Manager.
+
+The purchases according to the vouchers should be traced into the stamp account in full.
+
+It should be seen whether the stamps have been perforated and a certificate to that effect is recorded in the stamp account Register by the Manager.
+
+The stock of stamps as on the date of audit should be verified by the auditor.
+
+The total value of stamps spent and noted in the stamp account should be checked with the Dispatch Register for 3 days in a month.
+
+(H.O. Rc. No.47730/75/M4, dated 6th March 1976).
+
+### 104. Stock Accounts of Stationery: {#section-IV-104}
+
+It should be seen,-
+
+- that the stationary purchased have been brought to stock and issues noted.
+- that the stock has been verified and the fact certified to in the register at the end of each half-year by the commissioner.
+- that the issues made are acknowledged in the Register.
+- that the issues made are in accordance with the scale, if any prescribed.
+
+The arithmetical accuracies of the additions and deductions should be test-checked to point out any manipulation in stock.
+
+### 105. Contingent Register: {#section-IV-105}
+
+It should be seen,-
+
+- that all items of contingencies paid from the permanent advance by the panchayat union commissioner are entered in different columns in this register:
+- that the progressive totals are made for the expenditure at the time of recoupments and that the contingent bills are passed for payment.
+- that every entry has been initialed by the commissioner.
+
+### 106. Register of Permanent Advance: {#section-IV-106}
+
+Permanent Advances have been given only to officers who have to incur actual expenses:
+
+- that the advances paid are based on the monthly or any other periodical average expenditure.
+- that the sanction of the council has been obtained in each case.
+
+It should be examined to see that it is a clear record of the several permanent advances held by the officers of the panchayat union including the additions or deletions from time to time.
+
+All permanent advances sanctioned and drawn according to the vouchers should be traced in the register and the acknowledgements, of the concerned officers should be verified.
+
+It should be seen that annual acknowledgements have been received from the officers concerned.
+
+Note 3.- When the existing advance is enhanced the original advance should be refunded and the new advance drawn separately.
+
+### 107. Register of Security Deposits: {#section-IV-107}
+
+The security deposits furnished by the staff or by the contractors in the shape of bonds are entered in this register. The bonds should be kept under the personal custody of the Panchayat union commissioner. The Register should be examined to see
+
+- Whether all the security bond received are entered serially in this Register with the name of the employee or contractor with bond numbers, amount etc.
+- Whether the acknowledgements have been obtained in the Register at the time of refunds.
+- Whether the bonds have been physically verified half-yearly and a certificate to that effect is furnished by the Panchayat Union Commissioner:
+- Whether the abstract of pending items have been struck and totalled and
+- that the interest realised in respect of security deposit of Panchayat Union employees has to be paid to the employee concerned.
+
+The bonds tendered as securities should be got pledged in the name of panchayat union commissioner. When a deposit is forfeited, the commissioner cannot encash the bonds and adjust the proceeds to the credit of Panchayat Union funds, if the bonds were not pledged in the name of the commissioner.
+
+During the course of audit, if any forfeiture is noticed, the auditor should call for the security Register and verify whether a note against the security deposit about the order of forfeiture has been recorded, to guard against the bonds being refunded.
+
+The bonds should be physically verified during audit and a certificate should be recorded in this Register by the auditor.
+
+The register should be a running one and the items refunded should be rounded off in the Register. There is no need to write a fresh register or carry over the pending items.
+
+The remittances upto the date of audit should be traced from the chitta into the pass book through remittance chalans and the cash book and pass book.
+
+### 108. Chitta and Remittance Challans: {#section-IV-108}
+
+The checks to be exercised are-
+
+i. that the entries in the chitta are made in accordance with the rules and instructions on the subject
+ii. that the amount shown as realised are remitted into the treasury without delay and that no portion is withheld.
+
+Note: The remittance up to the date of audit should be traced from chitta into the pass book through the remittance chalans and the cash book;
+
+iii. that the total cash balance at the end of each day including balance, if any, left unremitted from the previous day's collection is verified by the manager or other head ministerial officer at the close of each day and by the Commissioner at least once a week, and the balance so verified is stated in words over the initials of the verifying officer.
+iv. that the totals are correct;
+
+Note: The totals for all days in a month should be checked.
+
+[H.O.L.F. (AI) 3715, dated 11th March 1969 and Rc. 62192/C2/72, dated 6th January 1973.]
+
+v. that revenue brought to credit by transfer of adjustment as well as amounts of grants, etc. adjusted in the treasury are not entered into the register;
+vi. that cheques received in payment of municipal dues are not credited before realisation;
+vii. the remittance chalans Counterfoils should be checked in the chitta, cash book and in the pass book. It should be seen that the amount noted as remitted in the chitta and the cash book has been acknowledged by the Treasury officer and credited in the pass book.
+viii. the remittance chalans (Counterfoil) should be checked in the chitta, cash counterfiets or the currencies mutilated is taken credit for in the chitta and included in the next day's remittance;
+ix. that the remittance chalans are signed by the Executive Authority or the Manager and it the chalans are signed by the manager. The Commissioner checks the remittances and verifies the actual remittance with reference to receipted chalans at least once a week and initial them in token of verification;
+x. that the remittance chalans are receipted by the Treasury Officer or by the Agent of the State Bank.
+
+### 109. Cheques. {#section-IV-109}
+
+The checks to be exercised are-
+
+- that the cheque books used are those supplied by the Treasury or Bank;
+- that the total number of pages in each book is certified to on the cover;
+- that the cheques are issued only for payment of Rs. 50 or more;
+
+Note: Government have issued orders to the effect that the cheques issued should have the signature of two authorised officers where the face value of the cheque exceeds Rs. 1000/-
+
+(G.O. Ms. No. 2075, Rural Development and Local Administration, dated 28th December 1979.)
+
+- that cheque have not been signed unless required for immediate delivery to the person concerned;
+- that cheques were drawn in favour of the Commissioner for payment of salaries, etc., to the establishment, for recouping permanent advance and payment to persons residing outside the town, Festival advances, Travelling Allowances and other advances and to deposit Provident Fund recoveries in T-Deposits;
+- that all cheques issued have been duly recorded in the cash book;
+
+Note: For this purpose, the counterfoils of all cheques issued during the period under audit should be traced into the cash book, care being taken to see that the amount, number and date of the cheques have been correctly entered.
+
+- that the cheques are in the personal custody of the drawing officer who signs the cheque.
+- the amount drawn on self cheque should be traced both in the cash book and the petty cash book till the date of audit.
+
+### 110. Cash Book {#section-IV-110}
+
+- that the Cash and Bank columns are correctly used;
+- that the entries in the receipts side have been correctly made from the chitta;
+
+Note: It is suffice that the entries for three days in a month are tested.
+
+- that there are no errors and that all the corrections have been neatly made and attested by Commissioner or the Manager;
+- that the book is closed every month and that a reconciliation of the closing balance of the Pass books and the Cash books is effected and recorded under the Signature of Commissioner.
+- that the total of receipts arrived under column 4 is agreed with the progressive total of receipts for a month as in the register of miscellaneous receipts;
+- that the book is written up daily and the cash balance at the time of audit is correct.
+
+Note: The balance on anyone day should be verified. As the debits appearing in the cash book are checked only for the period and no checks are exercised beyond the period of audit and upto the period of audit, certificate of verification should be in the following form.
+
+"sums of Rs ...... which represents the balance noted above has been checked and found correct."
+
+- that all receipts paid by the parties in the Treasury direct and the amount of grant, etc., adjusted to the personal account in the Treasury are entered in red ink in the Treasury or Bank Column of the cash book;
+- that the amounts entered in the Treasury or Bank column on the charge side of the cash book agree with those in the counterfoils of cheques;
+
+Note: For this purpose all the counterfoils of cheques for the period of audit should be traced in the cash book and also into the Pass Book of the Treasury or Bank.
+
+If the cheques included the amount due for the payment on more than one voucher, the totals should be tested to see that the amounts drawn are correct;
+
+Only crossed cheques be issued in the case of payments to private parties irrespective of the amount involved (G.O. 2690, Rural Development and Local Administration, dated 24th December 1974;)
+
+- that the cancelled cheques are forthcoming.
+
+Note 1: The cancelled cheques should be destroyed in audit. It should be seen that a note has been recorded in red ink under the initial of the drawer of cheque on the counterfoil regarding the fact of cancellation.
+
+Note 2:- If the cheque is cancelled before the cash transactions of the month in which it was issued have been totalled, the entry in the cash book shall be struck out in red ink under the initials of the Commissioner with a note the cheque has been cancelled. If however the cash book has been totalled and the correction is required to be made in a year subsequent to that in which the cheque was issued the amount of cheque shall be credited in the cash book in the Treasury column under the head refunds of expenditure of previous year". If however the correction is made in the year in which the cheque was issued it should be posted on the payment side of the cash book in the Treasury column as a minus under the head of expenditure to which it was originally charged.
+
+Note 3:- Cheques are current only for six months as no payments will be made in the Treasury after the above period The lapsed cheque should be redated after alteration are attested by the Commissioner and the fact entered in the cash book against the original transaction and on the counterfoils of cheque.
+
+Note 4:- That the uncashed cheques shown in the reconciliation statement in the cash book especially for three months old should be critically examined in audit to see that any grant is drawn based on the time barred cheques issued for the purchase of materials, etc., but without actually incurring the expenditure and that in respect of cheques drawn for repayment of overdrawal of grants if the objections are not settled to the amounts actually remitted by chalans in to the Treasury (H.O.Rc.40741/75, dated 30th September 1975).
+
+That the amount drawn on self cheque are in addition to the entries in the cash book brought in to the Petty Cash Book with particulars of Voucher No. and the purpose of payment.
+
+It should be seen that the cash book is written as below:
+
+Vouchers relating to pay bills drawn on a single day should be arranged and written chronologically. The gross amounts should be written in the inner column on the payments side for particulars and the net amount only written up in the Bank column. The deductions from pay bills towards recoveries such as Festival Advance, Khadi Advance etc., which go to the fund of the institution and which do not involve issue of separate cheques, and other deductions such as P.F., C.T.D., L.I.C., premium which involve issue of separate cheques detailed recoveries should be given headwise and voucher wise in red ink in the inner column on the receipt side. The progressive totals of the pay bill should be struck and the amounts for which separate cheque are to be issued may be noted on the payment side and the bank column for issue of cheques. In regard to deduction not involving issue of cheques a contra entry for the total deductions should be made in red ink as both side.
+
+(H.O. Rc. 106350/M1/75, dated 29th November 1975).
+
+The Assistant Director and Regional Deputy Director should ensure during their inspections that the following instructions are adhered to by the Commissioner. Any failure on the part of the Commissioners should be immediately brought forth to the notice of Assistant Director (Panchayat).
+
+The Commissioner should ensure (i) that the Cash Book is totalled progressively page-war as and when each page is completed.
+
+- that the adjustments etc., are recorded in the Cash Book as and when they come to notice in the course of the month and also at the end of the month and the cash book is closed most expeditiously within 3 days after the end of the month and reconciled with the balance in Treasury and Bank.
+- that the Pass Book is sent to the Treasury periodically and got written up and attested by the Treasury Officer every week.
+
+The certificate of agreement of closing balance of the Cash Book with that of the Pass Book must be in the following form:-
+
+"Certified that the reconciliation has been correctly prepared and that the closing balance as per the Cash Book viz., (in words and figures) agrees with the balance in the Treasury and bank Pass Book as reconciled above"
+
+(Examiner's Lr. Roc. No. 7369/IC/77, dated 24th January 1977).
+(Examiner's Lr. Roc. No. C2/7369/79, dated 29th June 1978).
+
+### 111. Pass Book {#section-IV-111}
+
+The pass book should have undergone check when the remittance chalan and the counterfoils of cheques were traced.
+
+The following points should be observed:-
+
+- that the collections remitted in the Treasury or the Bank have been duly credited and that only the amounts of cheques issued by the Commissioner upon the Treasury or the Bank have been debited in the pass book;
+- that all receipts from local Boards or other Institutions paid into treasury direct to the credit of the Panchayat Union Funds and the amount of grants adjusted to the credit of the Panchayat Union at the Treasury and credited in the pass book have been duly taken credit for in the cash book;
+- that the book is written up at the Treasury or the Bank and that each entry is duly authenticated.
+- that the book is balanced monthly under the signature of the Treasury officer or bank Agent;
+- that the pass book is sent to Treasury Office in a week or ten days for being written up;
+- that the balance shown in the pass book at the close of the year agrees with that entered in the Bank or Treasury column of Cash Book for the month of March after making necessary allowances for the uncashed cheques, etc.
+- that a reconciliation of the balance between the cash books and pass books should be effected as follows:
+
+```text
+Amount
+Closing balance as shown in the Treasury column of the Cash Book          X
+ADD: total amount of uncashed cheques                                      Y
+Revenue credited in the pass book but not taken credit to the Panchayat
+Union accounts                                                            Z
+Total                                                                     X + Y + Z
+DEDUCT: amount remitted into Treasury by the Panchayat Union during the
+month but not taken credit in the Pass book in the following months.      A
+Balance                                                                   (X + Y + Z) - A = B
+```
+
+The balance arrived at as above should agree with the closing balance as shown in the balance in the Treasury and the Bank Pass Book.
+
+Note:- The uncashed cheque should be verified with reference to the subsequent encashment in the pass book and items pending for long time examined and commented.
+
+### 112. Petty Cash Book: {#section-IV-112}
+
+A petty cash book is maintained in Form No. III. In the receipt side all sums withdrawn by the Commissioner on self cheques except those relating to recoupment of Permanent Advance should be entered. The payments made from sums drawn on self cheques from time to time should be entered on the disbursement side in a chronological order and a number allotted to each case consecutively. The serial number of such payment shall be noted simultaneously against the receipt entry for the voucher concerned in column 6 and the balance remaining to be paid shall be noted in column 13. If payment made is other than the first payment on a voucher, the Serial number of payment will be entered against the balance shown in column 13 against the latest payment made on account of the voucher concerned in addition to the entry against the original receipt. The columns 5 and 13 against which no numbers are noted in column 6 and 14 will represent the undisbursed items and amount involved should be worked-out in the remarks column at the end of the day. This should agree with the daily balance to be struck in column 15 after balancing both sides of petty cash book. The balance should be verified by the Manager every day.
+
+The details making up the total undisbursed amounts at the end of each month and vouchers in which they were drawn should be given at the end of every month in the petty cash book itself as an abstract. Out of the undisbursed, the balance up to the previous month should be refunded to the Treasury except the pay and allowance drawn for the month of March. The undisbursed items after refunds should be carried forward as opening entries at the commencement of each month to facilitate noting subsequent disbursement numbers against them. At the end of March there should be no carry over of any item for April except the amount drawn as pay and allowances for March. The refunds should be exhibited in the Treasury or bank column of Cash book as receipt.
+
+Note:- The following points should be seen in the course of verification of the register.
+
+- that the instructions detailed above regarding the maintenance of the register have been observed;
+- that the cash balance noted in column 15 at the close of everyday is verified by the manager
+- the balance in the Petty cash book on the day of audit should be verified with the actual cash in hand. Before verifying the cash balance, the counterfoils of cheques since last verification upto the date of audit should be examined to see that all amounts drawn in favour of the Commissioner have been duly shown in the Petty cash book. The entries on the disbursement side need not be verified with payment vouchers but it need only be seen that the accounts have been closed every month and the undisbursed balances refunded into the Treasury.
+- While verifying the amounts drawn on self-cheques it should be seen that entries or dates are correct with reference to dates of encashment as per Pass Book.
+
+The checks prescribed for the scrutiny of petty cash book in the Municipal chapter should be exercised. In addition it should be seen
+
+- that payments from permanent advance or sums received in recoupment of permanent advance have not been entered in this register.
+- that a memorandum is drawn up showing the details of items making up the undisbursed amount.
+- that all the undisbursed amount relating to previous months have been refunded into the treasury on the last day of the month.
+
+The procedure for the maintenance of the petty cash book has been detailed in H.O. Circular Rc. No. 106350/M1/75, dated 29th November 1975 and it should be borne in mind.
+
+### 113. Transfer Entry Register. {#section-IV-113}
+
+The checks to be exercised are-
+
+All transfer adjustments effected from one head to another by means of Transfer entry vouchers are noted in the register. The transfers are necessary-
+
+- to rectify an error of classification in the original accounts.
+- to adjust an item of expenditure on receipt of a bill against an advance or when an advance is written off.
+- to credit a head of receipts by debit to deposits.
+- to adjust refunds of revenue or recoveries of expenditure by deduction from the heads of revenue or expenditure concerned.
+
+It should be seen-
+
+- that the register contains a complete record of all adjustments made by transfer from one account to another or from one head to another in the same account.
+- that all adjustments are entered in a serial order and straightaway posted in the posting register.
+- that it contains a complete record of all adjustments made by transfer from one account to another or from one Head of account to another; and
+- that all adjustment made are entered in the Serial order and posted in the register of expenditure and register of receipts.
+
+### 114. Register of Cheques Received in Payment of Dues: {#section-IV-114}
+
+The checks to be exercised are-
+
+- that all cheques received in payment of money due to the Panchayat Union council are entered in this register and the same is reviewed daily by the Executive Authority;
+- that particulars regarding date of encashment bank commission, if any charged, the net amount realised and date of credit have been noted in this register
+- that there are no delay in the encashment of cheques;
+- that only provisional receipt were issued in cases of payments by cheque;
+- the dishonoured cheques should be returned to the parties concerned and action taken to realise the amount covered by the cheques.
+
+### 115. Register of Money Order Received: {#section-IV-115}
+
+The Checks to be exercised are-
+
+- that amounts received by Money Order are entered in this register and the Money order coupons bear the dated initials of the officer authorised to receive money orders and are stamped with Panchayat Union Office seal;
+- that the amounts received are credited in the chitta without delay; and
+- that the register undergoes scrutiny at the hands of the Commissioner daily.
+
+Note: All items entered in this register should be traced into the Chitta.
+
+### 116. Register of Loans {#section-IV-116}
+
+(a) Loans sanctioned by Government for specific purpose are entered in this register. The realisation of the loans and their repayment as per orders of Government are recorded in the register.
+
+The checks to be exercised are-
+
+- that loan have been obtained by Panchayat Union Councils only in accordance with the provisions of the Local Authorities Loan Act and the rules framed thereunder;
+- that the loan has been taken for an authorised purpose;
+- that the orders of Government sanctioning the loan have been noted in the register;
+- that payment of principal and interest have been regularly made in accordance with the conditions of the loans;
+- that the loan was not taken long before the money was required;
+- that the amount raised by loan has been spent only for the purpose for which the loan was obtained.
+
+Note 1:- Unspent loan funds which are not likely to be utilised for a period of atleast six months should be deposited in the Treasury in the head of account newly opened for the purpose. Till then they are to be kept in the public account under the deposits bearing interest.
+
+(G.O. Ms. No. 482, Rural Development and Local Administration, dated 17th March 1969 and G.O. No. 132, Rural Development and Local Administration, dated 24th January 1973.)
+
+2. Government have ordered that if a loan has remained unutilised even after a period of nine months from the date of drawal it should be refunded to Government forthwith. If it is decided to retain the loan amount longer, the specific sanction of Government should be obtained.
+- the orders of Government are obtained for the retention of the loan beyond the period if any specified in the order;
+- that there is no delay in the payment of loan annuities;
+- in case penal interest had to be paid then the responsibility has to be verified and fixed; and
+- differential loss of interest, if any due to non-utilisation of the loans should be objected to based on the circumstances of each case.
+
+### 117. Appropriation Register of Loans, Endowments and Other Funds. {#section-IV-117}
+
+This register is intended to watch that the funds by a loan or special contributions or endowments are appropriated for the purposes for which they are raised. The receipts and payments would be posted from the posting register as soon as it has been posted for the month. The checks to be exercised are-
+
+- that without the sanction of Government previously obtained no portion of the funds has been appropriated even temporarily to any object other than that for which they have been raised;
+- that a separate page or set of pages have been set apart for each endowment or fund;
+- that an abstract has been prepared at the beginning of this register showing the monthly closing balance of each fund; and
+
+### 118. Establishment Audit Register. {#section-IV-118}
+
+This register will have been checked under the process of check laid down in the preceding paragraphs relating to check of establishment pay bills, etc. It should be seen that all recurring charges have been entered in the register and authorities sanctioning them quoted in support. The authorities should be verified in every case in which the charges have been newly sanctioned or there has been a change in them since last audit. The checks to be exercised are-
+
+- any excesses over the sanctioned scale appear in any month of the whole period under audit and all excess over the sanctioned monthly scale have been satisfactorily explained;
+- the order sanctioning the establishments have been noted in all cases the amounts entered in the sanctioned scale columns authenticated by the initials of the Manager or Commissioner;
+- the alterations in the scale column have also been initialled by the Manager or the Commissioner and the dates from which they take effect have been invariably noted;
+- Pensionary contributions, if any, as well as house rents and fixed contingencies drawn along with pay have been properly posted in the audit register;
+- refunds by short drawals, fines and amounts withheld for future payment have been correctly noted;
+- the fly leaves have been correctly prepared;
+- the temporary establishments have been entered separately after the permanent establishment in the audit register, the period for which sanction holds good has been noted and lines have been drawn across the pages or months previous and subsequent to such period; and
+- the register has been maintained correctly and posted monthly when pay bills are passed for payment.
+
+### 119. Service Register. {#section-IV-119}
+
+The checks to be exercised are-
+
+- whether a separate service register has been maintained for every employee borne on the establishment of a Panchayat Union;
+- whether the record of service of each officer is complete;
+
+Note.- When checking establishment bills it should be seen that all leave, increments, etc. have been recorded in the Service Register.
+
+- Whether it bears evidence of having undergone annual verification at the hands of the Commissioner.
+
+Note.- The auditor should see that all omissions or inaccuracies noticed by him in the registers are rectified, if possible before the completion of the audit.
+
+- Whether leave accounts have been maintained for each officer;
+
+Note.- Whenever an employee's leave salary comes up for audit, the leave account should be referred to and the eligibility for leave verified. The auditor should check the leave account to see that the entries of leave credited taken and the balance at credit are correct.
+
+- whether in the case of an employee who had served under another local body, the liability of the other local body for leave earned by service under it and the amount of leave allowance as determined and communicated by that body have been entered in the Service Book;
+- whether the leave allowance recoverable from another local body under the preceding instructions has been recovered; and
+- the service registers should be called for and checked completely and comprehensively.
+
+(H.O. Rc. 70407/D1/75, dated 4th September 1975.)
+
+### 120. Register of Miscellaneous Receipt: {#section-IV-120}
+
+This Register is maintained to record the various items of receipts realised by the Panchayat Union either by cash or by adjustment under various heads of account. The items of receipts for which there are no specified columns are entered in the miscellaneous column and this column is further amplified showing the amounts under various account head shown separately according to convenience at the time of closing the register. The monthly totals under each head of account is struck and the total receipts for the month is tallied with the total in the cash book. During audit the receipts as per chitta are traced into the various columns of this register. Similarly all adjustments as per adjustment chalans and cash book are traced into the respective heads. The monthly totals under various heads are then posted in the posting Register.
+
+### 121. Register of Bills Passed for Payment: {#section-IV-121}
+
+This Register is a record of expenditure incurred under various head of account. Separate sets of pages are set apart for different account heads and the expenditure incurred are posted under each head with number. The budget allotment under each head of account is also noted on top of the folio, to facilitate checking of expenditure within the budget allotment. Progressive totals under each head of account are struck and the monthly total are taken to the expenditure side of the posting register in audit.
+
+All the audited vouchers should be traced in this register under various heads of account. This can be done either after audit of vouchers pertaining to a head or after completion of entire vouchers audit.
+
+It should be seen that the expenditure has been correctly classified and adjustment entries noted in red ink.
+
+- the totals under each head should be checked and it should be seen whether they have been taken to the posting register under relevant heads of account.
+
+### 122. Posting Register: {#section-IV-122}
+
+The receipt side of the posting Register is to be written from the Register of Miscellaneous Receipts and receipt chalans and the expenditure side from the register of bills passed for payment.
+
+It should be seen.-
+
+- that the amount are correctly noted under proper heads of account and that there is no misclassifications;
+- that the opening balance has been correctly brought forward from the previous year;
+- that progressive totals have been struck and the total for the year arrived at;
+- that the closing balance struck tallies with the closing balance as per cash book at the end of every month; and
+- that the signature of the commissioner has been obtained monthly after closing the monthly accounts.
+
+### 123. Accounts
+
+**Chart of Accounts**
+
+```text
+Panchayat Union Accounts
+Receipts                      Expenditure
+Cash                          Cheques
+Bank Adjustments              Voucher Adjustments
+Bills Received                Chalan
+Register of Voucher           Cheques Received
+Chitta                        Cash Book
+Pass Book                     Mis. Register of Receipts
+Bills Passed for Payment
+Posting Register
+Annual Accounts
+```
+
+The accounts should be prepared in the form prescribed (PU Form No. 82). The yearly total under each head as per posting register are noted in the annual account form together with opening and closing balances. In the annual account the budget figure under each head of account are also noted in column 5 against the expenditure in column 4.
+
+An abstract of account at page 2 of the annual account should then be prepared with reference to previous years account as regards opening balance and the body of present years account for receipt and expenditure. The closing balance should be worked out and tallied with the closing balance as per cash book.
+
+The following statements are appended to the Annual Accounts:
+
+- Endowment Account.
+- Special Government grants account for capital works and other special purposes.
+- Loans Account.
+- Loan statement.
+- Investment account.
+- Statement of Liabilities and Assets.
+- Abstract of Account of security and other deposits not in cash.
+- Abstract of Provident fund transactions.
+- Abstract of transactions under advances.
+- Abstract of permanent Advances.
+
+The checks and preparation of various statements stated above are given below:-
+
+i. **Endowment account:** The receipts and charges with opening balance and closing balance in respect of various endowment are noted in this statement. It should be seen that the balance in excess of probable expenditure during the year has been invested in permissible forms of securities.
+
+Audit fees as 0.75 per cent of gross receipts in respect of endowments are to be realised. It should be seen whether the audit fees has been calculated and remitted to state funds under the Head "0070 Other Administrative Services - 60 other services - 110 fees for Government Audit DP Code NO.007060 - 110 - AA 0001".
+
+Necessary audit objection may be raised for non-realisation of receipts under Endowment account besides making a special report, to the District Collector.
+
+(H.O. Circular ROC.No.27621 / P.U.A1/2001 dt: 15-06-2001)
+
+**Special Government grant account for capital works and other special purposes.** - The opening balance representing the unspent balance of grant under various heads such as communication, water supply, etc. are noted from the previous years' statement. The receipts and expenditure are noted from the body of the Annual account. The entries in this statement are also made from the Appropriation Register. It should be seen that the grant is utilised only for the purpose for which it was sanctioned and that the unutilised balance after the completion of the work has been refunded to state funds.
+
+In respect of expenditure covered by full grant the entire expenditure may be taken in full. In respect of other items of expenditure covered partly by grant and partly by contribution the expenditure covered by Government grant alone should be exhibited in the grant account.
+
+ii. **Loan Account:** This account should be prepared from the register of loans.
+iii. **Loans statement:** The statement is prepared from the Register of Loans.
+vi. **Investment Account** - This is prepared from the Register of Investments.
+v. **Statement of liabilities and Assets:** The figures under the heads falling under liabilities and assets should be taken from the registers and accounts mentioned against each.
+
+| Head | Register or record from which figures should be taken | Remarks. |
+| :--- | :--- | :--- |
+| **Liabilities:** 1. Balance of Loans | Register of Loans | This should agree with total of the figures in col.9 of loan statement at page 36 of Annual Accounts. |
+| 2. Provident Fund (i) Cash (ii) Investments | Closing balance as per provident fund cash book. From the Register of Investments. | This should agree with closing balance in the treasury as shown in this statement at page 41. This should agree with figures noted in the statement at page 37. |
+| 3. Deposits | Closing balance of Deposit Registers and Register of security Deposit of Panchayat Union employees. | This should agree with figures noted in the statements at pages 39 and 40. |
+| 4. Funded capital of Endowed Institutions | Investments of Endowment funds as per Register of Investments. | |
+| 5. Cash balance of Endowed Institutions | Closing balance of Endowment account at page 2 of the Annual Account | This should agree with the closing balance shown in the statement at page 30. |
+| 6. Cash balance of special Accounts. | Closing balance of Production fund Account (Since no separate cash book for production fund is to be maintained here after. | |
+| 7. Other amounts | Contractor's dues and other liabilities from the respective Registers. | |
+| **Assets:** 1. Closing balance. | Closing balance as per cash book. | This should agree with the figures in the Abstract at page 2. |
+| 2 Provident fund Investments. | Register of Investments. | This should agree with the figures at page 37. |
+| 3. Deposits | Security and other deposits as at page 81 of the Annual Account | |
+| 4. Sinking fund Investments | Register of sinking fund and Register of Investments. | |
+| 5. Other investments | Register of investment | |
+| 6. Funded Capital of endowed institutions securities and landed property. | As under the same head appearing on the liabilities side. | |
+| 7. Arrears of Taxes and fees. | Balance as per concerned demand Register. | |
+| 8. Other Assets | Immovable property Register and other Register | |
+| 9. Advances recoverable (i) Permanent | Closing balance as per the Register of permanent Advances. | |
+| 10. Others | Closing balance as per the Register of Advances recoverable. | |
+
+**Abstract of deposits in cash:** This statement is prepared with reference to the Register of Deposits.
+
+**Abstract of Account of Security and other deposits not in cash:** This is prepared from the Register of security deposits and the register of other Deposits.
+
+**Abstract of Provident fund transactions:** These statements are prepared from the Provident Fund cash book.
+
+**Abstract of transactions under advances:** This statement is prepared from the Register of Advance Recoverable.
+
+**Abstract of permanent Advances:** The figures in this statement are noted from the Register of permanent advance.
+
+After the statement has been prepared, total should be struck and by noting the difference as closing balance the totals of both sides should be agreed.
+
+The Annual Accounts should be prepared in five copies, one for the panchayat union, one for R.D.D.'s office. one for Head office and A.D. audit (RD Department) the remaining copy to be retained as office copy. The accounts should be signed by the Inspector of Local Fund Audit and should be submitted along with draft audit report for enclosing them with the approved Audit report copies intended for the commissioner, RDD, Head Office and A.D. Audit.
+
+The expenditure under various heads should be examined with reference to the Budget allotment during audit and necessary comments made in the audit report calling for sanction for the excess expenditure if any incurred.
+
+### 124. Local Fund Deposit Account No. III {#section-IV-124}
+
+i. **Education Fund:** The teaching and non-teaching staff are provincialised with effect from 1st June 1981 and their pay and allowances are being paid by Assistant Education Officers. The salary for the Conductresses and watchman are however met from Education Fund for which quarterly grant is received from the Director of School Education. The rent and Electricity consumption charges are also continued to be paid from Education Fund of the Panchayat Unions.
+
+A separate cash book and bank account is maintained to accommodate the transactions of Education Fund in the Sub-Treasury of the Taluk in which the panchayat union is situated. The account in the sub-treasury is designed as LFD Account III and is operated by the Commissioner of Panchayat Union. (Block Panchayat)
+
+ii. **Receipts:**
+
+- Government grant
+- Grant to meet the pay and allowances of conductress and menials paid from Contingencies.
+- Interest on Treasury balance.
+- Other special grants.
+
+iii. **Interest on Treasury balance:** The interest on the minimum balance held in LFD III will be adjusted by the Treasury Officer Half Yearly.
+
+Note:- The interest should be transferred to L.F.D. Account I.
+
+iv. **Expenditure:**
+
+The following are the items of expenditure incurred from Education Fund-
+
+- Pay and allowance of conductress and menials paid from contingencies.
+- Repairs to School Buildings.
+- Other Expenditure out of special grants.
+- Refund of deposits.
+
+v. **Registers to be maintained**
+
+- Cash Book
+- Pass Book LFD. III
+- Cheque Book
+- Chitta
+- Vouchers and Establishment bill
+- Register of Bills passed for payment
+- Register of Estimates and allotments
+- Measurement Books
+- Tender Register
+- Posting Register
+- Transfer Entry Register
+- Register of Immovable property
+
+vi. **School conductress brought to regular establishment - Eligibility for consequential benefits:**
+
+Panchayat Union School conductress brought to regular establishments with reference to G.O. Ms.. No.878 RD&LA dt.15.5.81 and G.O.Ms.No.87 RD Department dt.6.5.96 are eligible to draw increment and arrears of pay, if any consequent on completion of 10 years of continuous service in the contingent category. They are also eligible for other benefits like Earned leave. Provident fund, Group Insurance, Pongal Bonus, etc as admissible to other L.G.S. like O.A. borne on regular establishment of Panchayat Unions.
+
+The rule 2 of T.N. Panchayat Union and Town Panchayat services pension Rules 1976, which came into force with effect from 1.4.74 stipulates that the said rules shall apply to officers and servants (both in superior and last grade service) under all P. U. C.s (except P.D. Teacher, contingent employees, contract officers, casual employees and officers and servants under work charged establishment) hence, the School conductresses brought to regular establishments of the PU.C. are eligible for pensionary benefits also, subject to satisfying the relevant rules and conditions.
+
+Proposals for the sanction of pension shall be sent to the Director of Local Fund Audit.
+
+(Govt.Lr.190 RD(E5) Dept.dt.10-6-97)
+
+The Conductress who are working in Panchayat Union Schools who have put in ten years of service and more without break as on 01-04-1981 and after that are brought into regular establishment with a time scale of pay by the District Collector.
+
+The correctness of regularisation may be ensured in audit.
+
+The following points shall be borne in mind while verifying the correctness of regularisation.
+
+- Whether necessary entries for date of birth are made in the service register with reference to relevant records.
+- The date of appointment and periodical service verification done by the panchayat union commissioner and attested.
+- The correctness of salary claims for the past ten years
+- The correctness of fixation of pay and annual increment.
+- The age of superannuation retirement is 58 years.
+
+Audit shall be taken at the Collectorate by this department
+
+(G.O. Ms. 87/R.D. Dept dt: 06-05-1996)
+(G.O. Ms. 127 / RD. (E5) Dept. dt: 9-12-2002)
+(H.O. Circular R.O.C. No.5316 / P.U. A / 2003 dt: 03-06-2003)
+
+vii. **Check of Pay Bills:** The claim for the monthly pay and allowances for conductress and menials paid from contingencies received from the A.E.O's. The bills are passed by the Commissioner and a cheque for the entire amount is drawn and sent to the A.E.O. for disbursement. It should be verified in audit.
+
+- that the acknowledgements for the pay and allowances are obtained and filed in along the original vouchers.
+- that the entire expenditure incurred has been reimbursed from DSE and any short / excess drawal should be commented in the Audit Report.
+
+**Maintenance of school buildings.** - The instructions contained in Municipal chapter in respect of works should be borne in mind during audit.
+
+viii. **Refund of Deposits:** The instructions contained in a General fund will apply to this item also.
+
+### 125. Village Industries: {#section-IV-125}
+
+Carpentry and blacksmith units. The following are the registers generally maintained in blacksmith and carpentry units:
+
+- Purchase Register
+- Stock Register of Raw Materials
+- Work order register
+- Job card
+- Stock register of finished goods
+- Register of sales
+- Register of wages paid
+- Invoice Books (Both credit and cash sales)
+- Register of tools and plants
+
+The following audit checks are to be exercised:
+
+a) **Purchase Register:**
+
+- That all purchases made are entered in this register with bill number and cost including transport charges.
+- That purchases have been made only after invitation of tenders and that no abnormal purchases are made.
+- That while calling for tenders a declaration form quoting sales tax number as prescribed in G.O. Ms.No. 2416, Revenue, dated 19th June 1974 has been obtained. It should also be ensured that the cheapest rate quoted is not more than the prevailing market rate.
+- That wastage of 20 per cent is allowed in the case of logs converted into sizes.
+- Purchase of timber has been banned by Govt. from 1988-89.
+
+b. **Stock Register of Raw materials:**
+
+- that the materials purchased are entered in the register under various categories;
+- that issue have been made for various works with reference to work orders and that there is no excess issues.
+
+**Work Order Register.** - Each work order is given a number and are noted in this register serially. The total cost for each item of work with reference to job card are entered and the sale price fixed is correct. It should be seen in audit whether the sale price fixed is correct.
+
+While fixing sale price it should be seen that centage charges fixed by the council are added. It should be 20 per cent over cost of material and labour.
+
+This work should be prepared by the Extension Officer (Industries) and approved by the Commissioner in respect of each item of work.
+
+c) **Job cord:**
+
+- That various materials issued for the job has been entered in the register against particular job with their cost. The issue of material should be recorded in the stock Register concerned.
+- That the wages paid for the particular job has been noted.
+- That the total cost of the job has been worked out and the same taken to work order register.
+
+d) **Stock Register of Finished Goods:**
+
+- that all the finished goods have been entered with their cost on various pages set apart for the purpose.
+- The issues have been made, noting the credit or cash sales invoices.
+
+e) **Register of Sales:** It should be seen that all sales both credit and cash are entered in this register and the entries of daily sales traced in the finished goods register.
+
+f) **Register of wages:** It should be seen that wages paid on vouchers are entered in this register and the wages pertaining to various jobs are taken to the job chart to arrive at the total cost.
+
+Wages should be approved by the council, wages paid should correspond to those paid in units runs by the Khadi Board or Jail Department.
+
+i) **Invoice Books (Credit and cash).** - The sales invoice are to be signed by the Block Development Officer and are to be checked with the issue in the sale register. It should be seen that cash sales are remitted into the panchayat union treasury without delay and in respect of credit sales action taken to realise the amount or to effect adjustment if it is departmental supply.
+
+Sale of articles produced in Industrial units of panchayat union to private individual on credit basis should not be resorted in future (G.O. Ms. No. 78, RD/21-7-84.)
+
+Stock entries must be checked in cases of adjustment of supplies to panchayat union school or other panchayat union institution.
+
+All invoices are to be signed by the Panchayat Union Commissioner.
+
+Sale of furniture manufactured by carpentry units.
+
+h) **Register of tools and plant.** - It should be seen (a) that all tools and plant are noted in the register that the balance in previous years register has been brought forward that physical verification has been conducted by the Extension officer (Industries) and certificate recorded.
+
+### 126. Blacksmithy and Carpentry Unit: {#section-IV-126}
+
+i. **Proforma Account** - To ensure that the units are running profitably a proforma account as ordered in G.O. Ms. No. 806, RD&LA, dated 29th April 1976 is to be prepared and suitable comments made in the audit report if losses are incurred.
+
+ii. **Expenditure:**
+
+- cost of raw materials
+- rent for buildings
+- pay and allowances
+- wages and contingencies
+- expenditure on non-recurring items
+- machinery
+- furniture
+- Tools
+- Depreciations
+- Miscellaneous Excess income
+
+iii. **Invoice:**
+
+- Sale proceeds of finished goods
+- Miscellaneous excess expenditure
+
+iv. **Checks in General** - it should be seen:
+
+- Whether physical verification of raw materials and finished goods are conducted by the Extension Officer (Industries) and Commissioner every year. Any shortage should be commented upon in the Audit Report. If not done every year it should be commented and brought to the notice of Collector.
+- That while making appointment to the Blacksmithy and Carpentry units the establishment rules communicated in G.O. Ms. No. 2798, Rural Development and Labour Administrative, dated 18th December 1974 are followed for age qualification.
+- That the expenditure proposed to be incurred during the year is provided in the budget estimated.
+- If unit works in loss, it should be commented in Audit Report.
+
+In G.O. Ms. No. 884, Rural Development and Labour Administrative, dated 15th April 1965 it was ordered by the Government that a simple statement of Income and Expenditure in respect of the Industries units run by the Panchayat Union Council is to be prepared by each Panchayat Union Councils at the end of the financial year. As the statement of Income and Expenditure does not Serve any useful purpose and it does not exhibit the result of the working of the unit the stocks on hand etc. It has been ordered by Government in supersession of the above Government Order that the proforma consisting of Manufacturing Account, Trading and Profit and Loss Account and Balance Sheet similar to the one existing in the carpentry units run by Khadi and Village Industries Board should be prepared and produced to Audit. In audit the correctness of the proforma accounts should be ensured. A model proforma accounts is furnished below.
+
+(G.O. Rt. No. 806, Rural Development and Labour Administrative, dated 29th April 1976 Government Memo. No. KVI 112133/76-7, Industries Department dated 3rd May 1997).
+
+**Proforma Account of the carpentry / Blacksmithy unit run .................. Panchayat Union ................. District for the year ......................**
+
+**Manufacturing Account:**
+
+| Debit | Amount Rs. | Credit | Amount Rs. |
+| :--- | :--- | :--- | :--- |
+| To opening stock of Raw materials - Wood; Work in progress | | Raw materials utilised - Wood; Iron; scrap; other materials / closing stock of raw materials | |
+| purchase of raw materials - wood Iron Other materials Scrap | | wood Iron Other materials | |
+| Wages directly charged to manufacture | | cost of production contingencies of manufacture | |
+| | | Transferred to Trading account | |
+| (i) Electricity<br>(ii) Consumable tools and stores<br>Depreciation on building<br>Depreciation on machinery<br>Loss revaluation of tools | | | |
+| Total .. | | | |
+
+**Trading and profit and loss Account for the year:**
+
+| Debit | Amount Rs. |
+| :--- | :--- |
+| Opening stock of finished goods | |
+| Packing materials | |
+| Cost of production transferred from manufacturing account | |
+| Pay of establishment for management - Instructor; Skilled Assistants; Watchman | |
+| Rent on buildings | |
+| Electricity | |
+| Contingencies Advertisement charges | |
+| Depreciation on furniture | |
+| Interest on capital | |
+| Improvement and maintenance to buildings | |
+| remittance of S. T. | |
+| Net profit transferred to capital / total | |
+
+**Balance sheet of carpentry / Blacksmithy unit run by ——**
+
+| Liabilities | Assets |
+| :--- | :--- |
+| Opening capital<br>Add withdrawal<br>Less remittance<br>Add supplemental credit bills raised in the year.<br>Closing capital<br>Net profit<br>Tender Deposit<br>Permanent Advance (with spl. sanction)<br>Outstanding expenses:<br>Pay of establishment including Watchman, rent, electricity, charges, raw materials<br>Labour charges (wood iron and others)<br>contingencies<br>property tax<br>permanent advance<br>tools sundry creditors overdraft or subsidy Tender deposit / Net loss/ U.D.P.<br>UDP (including outgoing cheques)<br>Total | Total |
+
+In the industrial units run by the panchayat unions (carpentry unit, blacksmithy unit, cumbly unit, chalkorayan unit, bell metal unit, Tailoring unit etc.) the stock should be physically verified. The cost of the goods sold on credit and the cost of stock found missing during verification should be recovered. The audit should ensure whether the following instructions have been followed:
+
+- The instructor or skilled Assistant who is incharge of the unit should close the accounts of the unit invariably on the 31st March of each year.
+- Physical verifications of stocks, raw materials should be done promptly on Ist April of each year by the Deputy Block Development Officer of some other blocks.
+- The panchayat union commissioner must do cursory physical verification of any important item of raw materials of stores or finished goods in every half-year (30th September and 31st March)
+- The Development Officer while visiting the block every month must see the credit sales items and give instructions to deputy Block Development Officer to recover the cost within a prescribed period.
+- The Office manager must check the cash book and credit sales register once in a week with reference to the receipts and remittance chalans.
+- The Deputy Block Development Officer must thoroughly check the production register, indents, issues and ensure that the quantities issued for manufacturing articles are not inflated and that only the correct quantity required for the work is issued
+- Prompt action should be taken by the pt. union commissioners to recover the cost as per physical verification shortages.
+- The Collectors are required to obtain the physical verification reports before 15th April of each year along with the amount due towards credit sales in respect of all the units and send the consolidated reports to the D.R.D. before 15th May of each year. (Memo. No. 205884/79/J5/dt. 18th December 1979 of DRD.)
+- The A.D. Panchayats are to inspect the industrial units atleast once in a quarter. They should send reports of such inspection to the District Collectors besides furnishing details of inspection in their fortnight monthly tour diaries submitted to the District Collectors. The A.D. Panchayats should also conduct surprise physical verification of stocks of raw materials and finished goods and send a special report to the D.R.D. and the District Collectors. If they come across any serious irregularities, special report should be sent to the D.R.D and to the Director of Local Fund Accounts besides reporting the matter to the District Collector and taking suitable action against the persons responsible as per rules in force.
+
+(Memo. Rc. No. 165438/81/G4/dt. 30th November 1981 of D.R.D.)
+
+### 127. Provident Fund: {#section-IV-127}
+
+According to G.O.Ms.No.533 Finance, dated 17th June 1967 all provident fund amounts kept by local bodies as on 30th June 1967 have been ordered to be remitted into Government account under the account called "T. Deposit Account". The recoveries made from the pay bills of Panchayat Union staff are to be remitted monthly into this T. Deposit account. Similarly for drawal of temporary advances the amounts are drawn by the commissioner from T. Deposit account and disbursed to the staff. Likewise the investments made upto 30th June 1967 from Provident fund accumulations have been ordered to be endorsed in favour of State Government and the Examiner of Local Fund Accounts is the custodian of all such investments on behalf of Government. Government will pay interest on the amount kept under T. Deposit.
+
+The interest on investments held by Director are sanctioned every year by the Director.
+
+In G.O.Ms.No.1300, RD and LA, dated 22nd may 1974 all panchayat union employees have been allowed pension benefits from 1st April 1974 under liberalised pension Rules. The contribution adjusted upto 31st March 1974 are to be remitted to the fund constituted under the pension scheme. As such the contribution portion in the shape of investment has to be lapsed to the pension fund or to the Panchayat Union funds and till such time the proceeds of provident fund Investment will be held by the Director in the personal Deposit Account vide Memo.No.12433/Fin, (Funds) 8/74-18, dated 13th December 1975.
+
+The following registers are maintained in respect of provident fund transactions:
+
+(1) Cash book
+(2) T. Deposit pass book and cheque book
+(3) Abstract Register
+(4) Ledger
+(5) Register of temporary withdrawals.
+(6) Register of subscribers.
+
+The audit checks to be exercised in respect of the above registers in general are detailed below. The checks detailed in the Municipal chapter in respect of these registers should also be referred to.
+
+i. **Cash Book:** The checks to be exercised are:-
+
+- that the monthly recoveries are entered on the receipt side and remittance to T. Deposit shown in the cash book,
+- that other amounts adjusted to the credit of T. Deposit are noted in the bank column,
+- that withdrawals are noted with voucher numbers chronologically,
+- that a monthly abstract is struck and the closing balance as per cash book is reconciled with that of T. Deposit passbook,
+
+As ordered in G.O.Ms.No.396, RD and LA, dated 8th March 1975. The Panchayat Union Council should keep a proper account regarding the interest realisation, etc., on a proforma basis showing the opening balance, interest realised from T. Deposits, investments, amount transferred from General funds and payment made to the subscriber together with the closing balance.
+
+A monthly abstract should be struck reconciling the realisations with the closing balances in T. Deposits, investments and cash book balance.
+
+At the end of each year a reconciliation between the closing balance as per provident fund Abstract Register and cash book should be incorporated in the provident fund abstract by the Executive Authority.
+
+The P.F. Subscription and loan amount recovered from the Teaching and Non-teaching staff of P.U. Schools are promptly remitted by the A.E.O's in to the T. Deposits account. Any delay in remittance of P.F. subscription and loan amount which results in loss of interest should be commented to audit.
+
+ii. **Deposit pass books:** The monthly remittances should be traced with reference to the adjustment chalans and withdrawals with reference to the counterfoils of cheque books. The pass book should be got written up and closed over the signature of the sub-Treasury officer. It should also be seen that the interest due for the year on the balances under T. Deposit account has been claimed in the prescribed proforma.
+
+iii. **Abstract Register:** It should be seen (I) that the monthly recoveries from pay bills are noted against the individual subscriber and the total recoveries during the year minus withdrawal is arrived at and the closing balance struck at the end of the year.
+
+- The Vth Pay Commission arrears relating to the period from 01-06-88 to 31-05-89 adjusted to the T. Deposit account should be shown separately for each employee in respect of Pt. Unions.
+- The Vth Pay Commission arrears will carry interest at the rate admissible to T. Deposits with effect from August 1989.
+- The amount should be refunded at the time of retirement.
+- The arrears portion should not be taken into account for sanction of temporary advances or part final withdrawal.
+
+(Govt.Lr.No.3349/P.C.1/90. dt: 20-03-1990 Finance)
+
+- that the total monthly recoveries of all subscribers tally with the figures in the cash book.
+- that at the end of each year a reconciliation between the closing balances, as per this register and cash books is incorporated,
+- that the closing balances have been carried over to the next years register.
+
+The recovery of P.F. Subscription and temporary advance should be posted in the subsequent month of recovery. As this procedure is being adopted in A.G.'s office the same should be followed in respect of T. Deposits also. (H.O. Circular S.O. 34/91 dt: 22nd July 1991)
+
+The rate of subscription shall be fixed by the subscriber in multiple of rupees five, subject to the minimum rate of subscriptions as per the slab prescribed in G.O.Ms.No.374 Fin. (Allow) dt: 26-5-92 on the basis of the pay plus D.A. drawn on the first April of each financial year and subject to a maximum of his total emoluments.
+
+Emoluments include pay, spl. pay, personal pay, Dearness pay and Dearness Allowance including Additional Dearness allowance.
+
+The Provident fund recoveries in pay bills need not be traced in full in the Abstract Register. It is enough, if the monthly totals of receipts as per provident fund cash book and Abstract register agree. If there is disagreement then the recoveries should be verified in full. (H.O. standing order 6/72 dt: 12th January 1972)
+
+iv. **Provident fund ledgers:** It should be seen that the recoveries are properly posted and interest due for the year has been worked out and adjusted to the credit of individual subscriber.
+
+The figures under several heads should be traced from the Abstract Register in full.
+
+The interest should be calculated at the rate of interest allowed to General Provident Fund from time to time. No special sanction is necessary (G.O.Ms.No.533, Fin. dated 1st July 1967)
+
+The pay commission arrears adjusted to P.F. should be exhibited separately.
+
+The interest calculated and adjusted to the credit of subscribers should be debited to advances which has to be wiped out on receipt of interest on T. Deposit accounts.
+
+The recoveries of P.F. subscription and temporary advance should be credited only in the subsequent month in which the amount was recovered.
+
+(H.O.S.O. 34/91/dt. 22nd July 1991)
+
+A test check of calculation of interest alone has to be done. This is to be rationalised by subjecting every fourth account to a detailed check, to avoid the same account being checked every year the 4th account to be calculated from the last digit of the year of audit viz. If it is 4,8,12,16 for 1974-75 it will be 5, 9,13,17 for 1975-76 and so on.
+
+All cases of final closure of account should be subject to cent percent check.
+
+(H.O. standing order 6/72 dt: 12th January 1972).
+
+The P.F. subscription should be stopped four months prior to retirement. In respect of such cases, the interest should be calculated upto the date of retirement only on the following lines.
+
+Cumulative amount x Rate of interest x No. of months in which a/c was current.
+
+(H.O.S.O.34/91 dt: 22nd July 1991)
+
+v. **Register of Temporary withdrawals:** It is to be seen that all temporary advances sanctioned are noted in this register and their recovery watched.
+
+A detailed check of this register is not necessary. Only review of the maintenance of the Register may be done.
+
+(H.O. standing order 6/72 at: 12th January 1972).
+
+vi. **Register of subscribers:** It should be seen that-
+
+- It is complete record containing the name of all employees subscribing to the fund and that they are eligible to subscribe to the fund.
+- that particulars of date of birth, age on the date of admission. Designation of each subscriber have been noted in the Register.
+- that a certificate of heirship has been obtained from all subscribers and filed.
+- that the name of nominees, their ages, relationships etc. have been noted; and
+- that the nomination of a subscriber which purports to leave any amount otherwise than to a member or members of his family has been accepted only after it has been ascertained that the subscriber has no family.
+
+The following Govt. Orders should be borne in mind while auditing the Provident fund transactions.
+
+If the Provident Fund deductions were held up and not remitted to T. Deposit due to paucity of funds and diverted by local bodies (which should have been done with the prior approval of Government) for meeting their commitments, the local body concerned should bear the interest from its own funds. If the deductions were omitted to be remitted even though there were funds available in whole or part, the payment of interest for the period during which funds were actually available due to the omission to remit the available sum to T. Deposit Account is to be considered as loss and is to be recovered from persons responsible.
+
+The loss should be worked out as shown below:
+
+If deductions made are available in the local bodies funds they will earn interest in the public account at 4 1/2 percent per annum. So the loss of interest on T. Deposit Account should be made good by the persons responsible will be the difference between the rate admissible to P.F. account and 4 1/2 percent. The local body can bear the 4 1/2 % interest which the unremitted P.F. deduction would earn on personal Deposit account deposited in the treasury.
+
+vii. The loss of interest should be worked out as shown below:
+
+| Month | Opening Balance | Credits Amount deducted from Pay bills | Debits Amount remitted into T. Deposit account | Cumulative monthly balance. |
+| :--- | :--- | :--- | :--- | :--- |
+| April | 1000/- | 10000/- | 5000/- | 6000/- |
+| May | 6000/- | 10000/- | 5000/- | 11000/- |
+| June | 11000/- | 10000/- | | 11000/- |
+| Total | | | | 28000/- |
+
+Viii. **Loss of interest:** Cumulative Total X Rate of interest for provident fund - Minus 4 1/2 per cent for that year.
+
+(Memo.No.76141/M1/70-3 RD&LA dt: 10th July 1970) and H.O. Circular NO.6/43627/75 dt: 17th June 1975.)
+
+While calculating the interest claim of local body accounts which are opened in the middle of the year the following procedure should be followed:-
+
+Illustration
+Cumulative Total: Rs.6810/-
+Date of opening of account: August 8
+No. of Months: 8 months
+Rate of interest: 12%
+Method of calculation of Interest:
+6810 x 12 / (12 x 100) = Rs.68/-
+
+The No. of months in which the account remained need not be taken into account.
+
+The provident Fund Subscription and interest amount of erstwhile Panchayat Union Teachers standing credit on 1-4-1992 shall be remitted to Government Account.
+
+(Head Office Letter No.51517/PUAudit1/2001 dt: 31-12-2001 & 521/PUAudit-1/03, dt: 25-11-2004 (cirucular No.18/04)
+
+ix. **60% VI Pay Commission Arrears:** Payment of Interest beyond 31-3-2003 is ordered.
+
+(G.O. Ms. No.484 Finance (Paycell) Dt: 08-10-2007)
+
+### 128. Check of Pension Payment: {#section-IV-128}
+
+The pension and other retirement benefits have been extended in G.O. Ms. No. 1300, RD&LA, dated 22nd May 1974 to the employees of panchayat Union Councils, Town panchayats and Panchayat Township Committees in superior service and inferior service who retire on or after 1st April 1974., except contingent employees, contract officers, casual Employees, and Officers and servants of work charged establishments. The Tamil Nadu panchayat Unions and Town panchayats service pension Rules, 1976 were issued in G.O. Ms. No. 2131, RD and LA, dated 19th October 1976. A central fund namely Tamil Nadu Panchayat Union and Town panchayat Employees Pension fund has been constituted for this purpose. The Director of local Fund Audit has been appointed as the administrator of this fund.
+
+(G.O. Ms. No. 2131, RD&LA, Dated 19th October 1976).
+
+ii. **Payment of Pension:** The pension and Gratuity papers received from the Executive Authorities are scrutinised and sanctioned by the Director of Local Fund Audit.
+
+Pension or Gratuity payment orders are issued by the Director to the Pensioners concerned under intimation to the Executive Authorities.
+
+### 129. Pension Contribution: {#section-IV-129}
+
+As per Director of Rural Development Letter R.O.C. No.41458 / 99/R.D dt: 5-6-1999. the entire pension contribution due to pension fund shall be borne by Government.
+
+Hence from the year 1999-2000 onwards the pension contribution due from panchayat union need not be worked out and sent to Directorate of Local Fund Audit
+
+(H.O. Circular K. Dis. 8069 / 99 / S1 dt: 15-6-1999)
+
+In counting the period of service for calculation of pension and gratuity in respect of employees of Panchayat Union who retired in between 1-4-74 to 4-2-93 the pension contribution at 6 1/4% together with interest thereon shall be recovered from the employee and remitted to pension fund maintained by the Director of Local Fund Audit.
+
+In respect of employees who retired on or after 5-2-1993 onwards the management share of bonus fund contribution for the period between the date of appointment and the date of admission to provident Fund shall be recovered from the Panchayat union concerned and credited to the pension fund.
+
+(Govt. Letter 39255/E5/97 – 12 / R.D. Department dt: 17-11-1999)
+
+ii. **Other important Government orders Counting of Service for Pension:** In counting the period of service for calculation of pension and gratuity in respect of employees of Panchayat Unions, Town Panchayats and panchayat Township Committees, the services of employees from the date of their regular appointment shall be reckoned subject to the following conditions:-
+
+- The Management share of Bonus fund contribution for the period between the date of appointment and the date of admission to P.F. should be recovered from the employee / Retired employee at 6 1/4% together with the interest thereon and remitted to pension Fund maintained by Director.
+
+(Vide G.O. Ms. No. 234, RD&LA, dated 17th February 1984 and G.O. Ms. No. 210, RD Dept., dated 16th March 1990).
+
+iii. **Administrative sanction for pension:** Administrative sanction is not necessary for sanction of pension, family pension and other retirement benefits except in the following cases;
+
+i. Sanction of commutation of pension in cases where reference to Medical Board is necessary;
+ii. Sanction of family pension or Death-cum-retirement Gratuity to the family of the employees whose where abouts are not known.
+
+The district Collector shall be the competent authority to issue the administrative sanction in respect of the cases specified in items (i) and (ii) above.
+
+**Grant of family pension to the family members of an employee who deserted family:**
+
+(i) When an employee has deserted his family, and his where about cannot be traced after a reasonable search the family may be paid in the first instance the amount of salary due, leave encashment due and the amount of General provident Fund, having regard to the nomination made by the employee.
+
+After the lapse of a period of one year, Death-cum-retirement Gratuity / Family pension may also be granted to the family of such employee.
+
+The above benefit may be sanctioned by the administrative department of Secretariat after observing the following conditions;
+
+- The family must have lodged a report with the concerned police station and obtained a report that the employee has not been traced after all efforts had been made by the police.
+- An indemnity bond must be taken from the nominee or dependents of such employee that all payments shall be adjusted against the payments due to the employee in case he appears on the scene and makes any claim.
+
+(Vide G.O. Ms. No. 159, R.D. Dept., dated 28th July 1992.)
+
+iv. **Adhoc pension:** Ad-hoc pension was sanctioned in G.O. Ms. No. 1364, RD and LA, dt. 4-9-82 in respect of employees of the Panchayat Unions, Town Panchayats and Panchayat Township Committee who retired prior to 1-4-1974 and alive on 1-8-1982. This was made effect from 1-8-1982. Such payments should be made by the concerned panchayat institutions.
+
+In G.O. Ms. No. 29, R.D. Dept., dated 10-1-1989 the Government have extended all benefits including DCRG, family pension, etc., now enjoyed by the regular pensioners of the Panchayat institutions to the adhoc pensioners with monetary benefit from 1-1-1989.
+
+In G.O. Ms. No. 612, R.D. Dept., dated 27-7-90, the Government have ordered for the payment of family pension to the families of those employees who were retired prior to 1-4-1974 and not in receipt of adhoc pension. It was also decided in the above G.O. to extend the above concession to the families of those employees who died while in services prior to 1-4-1974. This concessions are made applicable with effect from 1-7-1990.
+
+The benefits ordered in items (2) and (3) above have to be paid from the pension fund maintained by the Director.
+
+The concession of encashment at a maximum of 240 days of E.L. at credit on the date of retirement has been extended to employees of Panchayats and Panchayat Unions with effect from 30th October 1987.
+
+(G.O. Ms. No. 77, RD Dept., dated 8th February 1990.)
+
+Orders have been issued for counting of half of service paid from contingencies with regular service from 1st January 1961 for purpose of pension to the employees of Panchayat institutions subject to the following conditions:
+
+- The condition in Para 2(a), (b), (c) of G.O. Ms. No. 437, Finance (Pension), dt; 23rd June 1988 are required to be satisfied by the Executive Authority.
+
+[G.O. Ms. No. 955, Finance (Pen.) Depts dated 23rd December 1991)
+
+The absorption of the contingent employees in regular employment without break in Panchayat Union is to be made by the DRD, as on 1st April 1981 as required in G.O. Ms. No. 878, RD&LA, dated 15th May 1981.
+
+[G.O. Ms. No. 261, RD(E7), Dept., dated 3rd April 1990.]
+
+### 130. Issue and Disposal of Audit Report: {#section-IV-130}
+
+i. **Issue of Audit Report:** The Procedure for drafting of Audit Report has been detailed in the result of Audit Chapter and the Audit Report is to be prepared on the lines indicated therein.
+
+From 1984-85 onwards a single consolidated Audit Report incorporating the various defects noticed under General, Education Fund and Provident Fund has to be prepared. The defects noticed under each fund are to be arranged chronologically under separate part. The certificate of agreement of closing balance, financial review has to dealt with separately in the opening paras for all funds. Result of Audit, receipt and charges form part of closing paras of Audit Report.
+
+Separate Receipts and charges statement should be prepared for Education Fund and Production fund with reference to posting register and appended to the annual Account relating to General Fund.
+
+In addition to the usual docket sheet in the Audit Report, another docket sheet to be appended to the Audit Report, containing distribution of work to the auditors with their signature against the work done by them. They should also put their full signature in the Registers audited by them.
+
+(Vide H.O. Circular C4/40715/75-1 of 19th July 1975) and Circular No.K.Dis.12148/87/D4/dt: 3.3.87)
+
+The Audit Report will be forwarded along with a copy of audited Annual Account to the Commissioner with a request to send his replies in duplicate within two months from the date of receipt of Audit report to the Collector through the A.D. (Audit) Copies of the Audit report will be sent to the District Collector and D.D.O. A copy of Audit Report should also be submitted to Head Office (Director's Office) along with a copy of Audited Annual Accounts and overdrawal statement.
+
+Similarly, a consolidated Accounts incorporating irregularities of minor nature relating to various funds are to be drafted and issued by the Assistant Director and incorporated as a separate para in the Audit Report.
+
+(H.O. K. Dis. No, 12148/87/D4, Dated 3rd March 1987)
+
+---
+
+## References & Source Attribution
+
+- **Issuing Authority:** Local Fund Audit Department, Government of Tamil Nadu (Finance Department).
+- **Official URL:** <https://drive.google.com/file/d/1wjSJ2udiAx7dH-OmDa5um03r0DjiDL3U/view>
+- **Last Verified:** 2026-12-17 (OCR applied: `false`)
+- **Disclaimer:** Unofficial Markdown archive. The official printed Gazette or authoritative departmental copy remains final.

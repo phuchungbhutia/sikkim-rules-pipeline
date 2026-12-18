@@ -421,12 +421,13 @@
       "link_text": "Local Fund Audit Depart Manual Vol - II.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1wjSJ2udiAx7dH-OmDa5um03r0DjiDL3U",
       "drive_folder": "Manual/Other States",
       "drive_slug": "local fund audit depart manual vol ii",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Local Fund Audit Depart Manual Vol - II.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/finance-accounts/lfa-tn-manual-v2-the-tamil-nadu-local-fund-audit-department-manual-volume-ii.md"
     },
     "https://drive.google.com/file/d/1lrj14hpI8wNikCr9DH6f_E4dcAb8ogvx/view": {
       "source_id": "google_drive",
@@ -2718,6 +2719,14 @@
       "url": "https://drive.google.com/file/d/1U7VnzA_yJzJZvIXl-Vdr9hRxy0fDkPu7/view",
       "file": "tgs guidelines.pdf",
       "note": "Formatted to Markdown: cag-tgs-pg-2022-tgs-practice-guide.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1wjSJ2udiAx7dH-OmDa5um03r0DjiDL3U/view",
+      "file": "Local Fund Audit Depart Manual Vol - II.pdf",
+      "note": "Formatted to Markdown: lfa-tn-manual-v2-the-tamil-nadu-local-fund-audit-department-manual-volume-ii.md"
     }
   ]
 }
