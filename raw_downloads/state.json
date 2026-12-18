@@ -437,12 +437,13 @@
       "link_text": "ODISHA_LOCAL_FUND_AUDIT_MANUAL_2014.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1lrj14hpI8wNikCr9DH6f_E4dcAb8ogvx",
       "drive_folder": "Manual/Other States",
       "drive_slug": "odisha local fund audit manual 2014",
       "extracted_path": "raw_downloads\\extracted\\google_drive__ODISHA_LOCAL_FUND_AUDIT_MANUAL_2014.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md"
     },
     "https://drive.google.com/file/d/1IUt8rtY2JbIFGvfi9yw29c1qipHt7Eom/view": {
       "source_id": "google_drive",
@@ -2700,6 +2701,14 @@
       "url": "https://drive.google.com/file/d/1IUt8rtY2JbIFGvfi9yw29c1qipHt7Eom/view",
       "file": "CPWD_Works_Manual_2024.pdf",
       "note": "Formatted to Markdown: cpwd-wm-2024-cpwd-works-manual-2024.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1lrj14hpI8wNikCr9DH6f_E4dcAb8ogvx/view",
+      "file": "ODISHA_LOCAL_FUND_AUDIT_MANUAL_2014.pdf",
+      "note": "Formatted to Markdown: olfam-2014-the-odisha-local-fund-audit-manual.md"
     }
   ]
 }
