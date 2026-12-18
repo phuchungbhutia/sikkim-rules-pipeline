@@ -143,12 +143,13 @@
       "link_text": "draft sikkim municipal financial rules 2018.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1-6Op0cjppe6jDBymEj_iL-ATVkC3to7H",
       "drive_folder": "Local Bodies",
       "drive_slug": "draft sikkim municipal financial rules 2018",
       "extracted_path": "raw_downloads\\extracted\\google_drive__draft sikkim municipal financial rules 2018.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md"
     },
     "https://drive.google.com/file/d/1pF73GcF5s51itX9F9QtDiCXTNzFdQcNv/view": {
       "source_id": "google_drive",
@@ -2790,6 +2791,14 @@
       "url": "https://drive.google.com/file/d/1JADBItp9SLA8i58JWYxXLIXt8PiOkckU/view",
       "file": "Compliance-Guidelines-approved-final-preface-05de4efef9159d0-85033036.pdf",
       "note": "Formatted to Markdown: cag-cg-2016-compliance-auditing-guidelines.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1-6Op0cjppe6jDBymEj_iL-ATVkC3to7H/view",
+      "file": "draft sikkim municipal financial rules 2018.pdf",
+      "note": "Formatted to Markdown: smfr-2018-the-sikkim-municipal-financial-rules-2018.md"
     }
   ]
 }
