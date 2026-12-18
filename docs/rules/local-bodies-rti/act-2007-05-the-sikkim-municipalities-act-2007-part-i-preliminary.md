@@ -203,29 +203,28 @@ review_notes: "Parsed verbatim from the official Gazette publication of the Sikk
 | 143. | Licence for use of site for purpose of advertisement to be void in certain cases |
 | 144. | Presumption in case of contravention |
 | 145. | Power of Chief Municipal Officer in case of contravention |
----
-| 146. Removal of poster, hoarding, etc. | |
+| 146. | Removal of poster, hoarding, etc. |
 | **Chapter XVII** | **Other Taxes and Tolls** |
-| 147. Surcharge on tax on entertainment | |
-| 148. Tax on tourists and congregations | |
-| 149. Toll on roads | |
-| 150. Toll on bridges | |
-| 151. Toll on heavy trucks and buses | |
+| 147. | Surcharge on tax on entertainment |
+| 148. | Tax on tourists and congregations |
+| 149. | Toll on roads |
+| 150. | Toll on bridges |
+| 151. | Toll on heavy trucks and buses |
 | **Chapter XVIII** | **Payment and Recovery of Taxes** |
 | **A.** | **Recovery of Taxes by Municipality** |
-| 152. Manner of recovery of taxes under the Act | |
-| 153. Time and manner of payment of taxes | |
-| 154. Presentation of Act | |
-| 155. Regulations regarding payment and recovery of tax | |
-| 156. Requirement of payment of rent by occupier towards property tax on land or building due to Municipality | |
-| 157. Recovery of property tax on lands and buildings or any other tax or charge when owner of land or building is unknown or ownership is disputed | |
-| 158. Power of Chief Municipal Officer to prosecute or to serve notice of demand | |
-| 159. Cancellation of irrecoverable dues | |
+| 152. | Manner of recovery of taxes under the Act |
+| 153. | Time and manner of payment of taxes |
+| 154. | Presentation of Act |
+| 155. | Regulations regarding payment and recovery of tax |
+| 156. | Requirement of payment of rent by occupier towards property tax on land or building due to Municipality |
+| 157. | Recovery of property tax on lands and buildings or any other tax or charge when owner of land or building is unknown or ownership is disputed |
+| 158. | Power of Chief Municipal Officer to prosecute or to serve notice of demand |
+| 159. | Cancellation of irrecoverable dues |
 | **B.** | **Recovery of Tax on Lands or Buildings by Person Primarily Liable to Pay to the Municipality** |
-| 160. Apportionment of property tax on lands and buildings by person primarily liable to pay | |
-| 161. Mode of recovery | |
+| 160. | Apportionment of property tax on lands and buildings by person primarily liable to pay |
+| 161. | Mode of recovery |
 | **Chapter XIX** | **Commercial Projects** |
-| 162. Commercial projects and receipts therefrom | |
+| 162. | Commercial projects and receipts therefrom |
 
 ---
 
