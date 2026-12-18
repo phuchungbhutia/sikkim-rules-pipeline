@@ -1360,12 +1360,13 @@
       "link_text": "LBA-Manual-20200702124158.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1yVmhI4sGptOw77_MUVuaG_rv4szJjbOp",
       "drive_folder": "CAG",
       "drive_slug": "lba manual 20200702124158",
       "extracted_path": "raw_downloads\\extracted\\google_drive__LBA-Manual-20200702124158.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md"
     },
     "https://drive.google.com/file/d/1-iUrzRPoD1DYy2phwXnvyMqWNAnEr8C0/view": {
       "source_id": "google_drive",
@@ -2664,6 +2665,14 @@
       "url": "https://drive.google.com/file/d/1Rr5zB1DU9h0fcrLIc_NdnBSO3JyweM1u/view",
       "file": "spwd manual 2009.pdf",
       "note": "Formatted to Markdown: spwd-manual-2009-sikkim-public-works-manual-2009.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1yVmhI4sGptOw77_MUVuaG_rv4szJjbOp/view",
+      "file": "LBA-Manual-20200702124158.pdf",
+      "note": "Formatted to Markdown: cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md"
     }
   ]
 }
