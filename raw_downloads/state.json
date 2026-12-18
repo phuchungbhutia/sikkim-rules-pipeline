@@ -160,12 +160,13 @@
       "link_text": "NMAM-ER.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1pF73GcF5s51itX9F9QtDiCXTNzFdQcNv",
       "drive_folder": "Local Bodies",
       "drive_slug": "nmam er",
       "extracted_path": "raw_downloads\\extracted\\google_drive__NMAM-ER.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md"
     },
     "https://docs.google.com/document/d/13dgaEN1AP2iAVvakgOEDbQQkL3kUNkMSI3dlYe6DIg8/edit": {
       "source_id": "google_drive",
@@ -2799,6 +2800,14 @@
       "url": "https://drive.google.com/file/d/1-6Op0cjppe6jDBymEj_iL-ATVkC3to7H/view",
       "file": "draft sikkim municipal financial rules 2018.pdf",
       "note": "Formatted to Markdown: smfr-2018-the-sikkim-municipal-financial-rules-2018.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1pF73GcF5s51itX9F9QtDiCXTNzFdQcNv/view",
+      "file": "NMAM-ER.pdf",
+      "note": "Formatted to Markdown: nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md"
     }
   ]
 }
