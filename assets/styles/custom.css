@@ -28,18 +28,15 @@
 
 /* Small repository link below the sidebar title. */
 .book-repo-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
   margin: -0.3rem 0 0.7rem;
   padding: 0 0.4rem;
-  font-size: 0.7rem;
-  line-height: 1.25;
   opacity: 0.7;
   text-decoration: none;
 }
 .book-repo-link:hover { opacity: 1; color: var(--color-link); }
-.book-repo-link svg { flex: none; margin-top: 0.1rem; }
+.book-repo-link svg { flex: none; }
 
 .book-theme-toggle { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0.4rem 0 0.6rem; }
 
