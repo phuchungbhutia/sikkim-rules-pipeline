@@ -1,16 +1,22 @@
 # Browse Rules by Tag
 
-### `act` (4)
+### `act` (5)
 
 - [The Sikkim Fiscal Responsibility and Budget Management Act, 2010](rules/finance-accounts/frbm-act-2010-the-sikkim-fiscal-responsibility-and-budget-management-act-2010.md) — `FRBM-ACT-2010` (`Active`)
 - [Sikkim Fiscal Responsibility and Budget Management (Amendment) Act, 2011](rules/finance-accounts/frbm-amend-2011-sikkim-fiscal-responsibility-and-budget-management-amendment.md) — `FRBM-AMEND-2011` (`active`)
 - [The Sikkim Local Fund Audit Act, 2012](rules/finance-accounts/lfa-act-2012-the-sikkim-local-fund-audit-act-2012.md) — `LFA-ACT-2012` (`Active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 
-### `active` (42)
+### `active` (47)
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) — `CAG-CG-2016` (`Active`)
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) — `CAG-DAG-2017` (`Active`)
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) — `CAG-LBA-ASSAM` (`Active`)
+- [Performance Auditing Guidelines 2014](rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md) — `CAG-PAG-2014` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
 - [General Financial Rules, 2017](rules/central-govt-reference/gfr-2017-general-financial-rules.md) — `GFR-2017` (`Active`)
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) — `NMAM-ER-2007` (`Active`)
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) — `OAD-MANUAL-2018` (`Active`)
 - [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) — `OLFAM-2014` (`Active`)
 - [The Sikkim Fiscal Responsibility and Budget Management Act, 2010](rules/finance-accounts/frbm-act-2010-the-sikkim-fiscal-responsibility-and-budget-management-act-2010.md) — `FRBM-ACT-2010` (`Active`)
@@ -52,8 +58,9 @@
 - [Sikkim Public Works Code, 2009](rules/works-procurement/spwc-2009-sikkim-public-works-code-2009.md) — `SPWC-2009` (`Active`)
 - [Sikkim Public Works Manual, 2009](rules/works-procurement/spwd-manual-2009-sikkim-public-works-manual-2009.md) — `SPWD-2009` (`Active`)
 
-### `amended` (1)
+### `amended` (2)
 
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 - [Sikkim Travelling Allowance Rules, 1980](rules/pension-benefits/sta-1980-sikkim-travelling-allowance-rules.md) — `STA-1980` (`Amended`)
 
 ### `amendment` (6)
@@ -65,9 +72,14 @@
 - [Sikkim Travelling Allowance (5th Amendment) Rules, 2006](rules/pension-benefits/sikkim-ta-5th-amend-2006-sikkim-travelling-allowance-5th-amendment-rules-2006.md) — `sikkim-ta-5th-amend-2006` (`active`)
 - [Sikkim Travelling Allowances (Amendment) Rules, 2012](rules/pension-benefits/sta-amend-2012-sikkim-travelling-allowances-amendment-rules-2012.md) — `STA-AMEND-2012` (`Active`)
 
-### `audit` (16)
+### `audit` (21)
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) — `CAG-CG-2016` (`Active`)
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) — `CAG-DAG-2017` (`Active`)
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) — `CAG-LBA-ASSAM` (`Active`)
+- [Performance Auditing Guidelines 2014](rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md) — `CAG-PAG-2014` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) — `NMAM-ER-2007` (`Active`)
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) — `OAD-MANUAL-2018` (`Active`)
 - [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) — `OLFAM-2014` (`Active`)
 - [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) — `CAG-AS-PRI-ULB-2002` (`active`)
@@ -84,8 +96,12 @@
 - [Sikkim Public Works Code, 2009](rules/works-procurement/spwc-2009-sikkim-public-works-code-2009.md) — `SPWC-2009` (`Active`)
 - [Sikkim Public Works Manual, 2009](rules/works-procurement/spwd-manual-2009-sikkim-public-works-manual-2009.md) — `SPWD-2009` (`Active`)
 
-### `base-rule` (36)
+### `base-rule` (42)
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) — `CAG-CG-2016` (`Active`)
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) — `CAG-DAG-2017` (`Active`)
+- [Performance Auditing Guidelines 2014](rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md) — `CAG-PAG-2014` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
 - [General Financial Rules, 2017](rules/central-govt-reference/gfr-2017-general-financial-rules.md) — `GFR-2017` (`Active`)
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) — `OAD-MANUAL-2018` (`Active`)
 - [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) — `CAG-AS-PRI-ULB-2002` (`active`)
@@ -104,6 +120,8 @@
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
 - [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) — `SGFR-2003` (`active`)
+- [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) — `SMFR-2018` (`Draft`)
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 - [Sikkim Government Employees' Group Insurance Scheme, 1993](rules/pension-benefits/gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md) — `SGIS-1993` (`Active`)
 - [General Provident Fund (Sikkim Services) Forms (GPF 1 to GPF 5)](rules/pension-benefits/gpf-forms-sikkim-general-provident-fund-sikkim-services-forms-gpf-1-to-gpf-5.md) — `GPF-FORMS-SIKKIM` (`active`)
 - [General Provident Fund (Sikkim Services) Rules, 1984](rules/pension-benefits/gpf-sikkim-1984-general-provident-fund-sikkim-services-rules-1984.md) — `GPF-SIKKIM-1984` (`Active`)
@@ -131,10 +149,15 @@
 - [Sikkim Panchayat (Financial) Rules, 1990 & Sikkim Zilla Panchayat (Financial) Rules, 1991](rules/finance-accounts/sikkim-panchayat-fin-1990-sikkim-panchayat-financial-rules-1990-sikkim-zilla-panchayat.md) — `SIKKIM-PANCHAYAT-FIN-1990` (`active`)
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 
-### `central-india` (11)
+### `central-india` (16)
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) — `CAG-CG-2016` (`Active`)
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) — `CAG-DAG-2017` (`Active`)
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) — `CAG-LBA-ASSAM` (`Active`)
+- [Performance Auditing Guidelines 2014](rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md) — `CAG-PAG-2014` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
 - [General Financial Rules, 2017](rules/central-govt-reference/gfr-2017-general-financial-rules.md) — `GFR-2017` (`Active`)
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) — `NMAM-ER-2007` (`Active`)
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) — `OAD-MANUAL-2018` (`Active`)
 - [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) — `OLFAM-2014` (`Active`)
 - [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) — `CAG-AS-PRI-ULB-2002` (`active`)
@@ -160,10 +183,14 @@
 
 - [Sikkim Government Servant's Conduct Rules, 1981](rules/service-personnel/sg-conductrules-1981-sikkim-government-servants-conduct-rules-1981.md) — `SG-CONDUCT-1981` (`Active`)
 
-### `contains-tables` (41)
+### `contains-tables` (46)
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) — `CAG-CG-2016` (`Active`)
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) — `CAG-DAG-2017` (`Active`)
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) — `CAG-LBA-ASSAM` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
 - [General Financial Rules, 2017](rules/central-govt-reference/gfr-2017-general-financial-rules.md) — `GFR-2017` (`Active`)
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) — `NMAM-ER-2007` (`Active`)
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) — `OAD-MANUAL-2018` (`Active`)
 - [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) — `OLFAM-2014` (`Active`)
 - [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) — `CAG-AS-PRI-ULB-2002` (`active`)
@@ -185,6 +212,7 @@
 - [Pay Matrix for Sikkim Government Employees Revised Pay Rule 2018](rules/finance-accounts/sikkim-revpay-2018-matrix-pay-matrix-for-sikkim-government-employees-revised-pay-rule-.md) — `Sikkim-RevPay-2018-Matrix` (`active`)
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
+- [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) — `SMFR-2018` (`Draft`)
 - [Sikkim Government Employees' Group Insurance Scheme, 1993](rules/pension-benefits/gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md) — `SGIS-1993` (`Active`)
 - [General Provident Fund (Sikkim Services) Forms (GPF 1 to GPF 5)](rules/pension-benefits/gpf-forms-sikkim-general-provident-fund-sikkim-services-forms-gpf-1-to-gpf-5.md) — `GPF-FORMS-SIKKIM` (`active`)
 - [General Provident Fund (Sikkim Services) Rules, 1984](rules/pension-benefits/gpf-sikkim-1984-general-provident-fund-sikkim-services-rules-1984.md) — `GPF-SIKKIM-1984` (`Active`)
@@ -217,7 +245,7 @@
 - [The Sikkim Government Servant's (Discipline and Appeal) Rules, 1985](rules/service-personnel/sg-dar-1985-sikkim-government-servants-discipline-and-appeal-rules-1985.md) — `SG-DAR-1985` (`Active`)
 - [The Sikkim Public Service Commission (Exemption from Consultation) Regulations, 1986](rules/service-personnel/spsc-exc-1986-sikkim-public-service-commission-exemption-from-consultation-regulations-1986.md) — `SPSC-EXC-1986` (`Active`)
 
-### `financial-rules` (26)
+### `financial-rules` (27)
 
 - [General Financial Rules, 2017](rules/central-govt-reference/gfr-2017-general-financial-rules.md) — `GFR-2017` (`Active`)
 - [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) — `CAG-AS-PRI-ULB-2002` (`active`)
@@ -239,6 +267,7 @@
 - [Pay Matrix for Sikkim Government Employees Revised Pay Rule 2018](rules/finance-accounts/sikkim-revpay-2018-matrix-pay-matrix-for-sikkim-government-employees-revised-pay-rule-.md) — `Sikkim-RevPay-2018-Matrix` (`active`)
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 - [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) — `SGFR-2003` (`active`)
+- [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) — `SMFR-2018` (`Draft`)
 - [General Provident Fund (Sikkim Services) Forms (GPF 1 to GPF 5)](rules/pension-benefits/gpf-forms-sikkim-general-provident-fund-sikkim-services-forms-gpf-1-to-gpf-5.md) — `GPF-FORMS-SIKKIM` (`active`)
 - [General Provident Fund (Sikkim Services) Rules, 1984](rules/pension-benefits/gpf-sikkim-1984-general-provident-fund-sikkim-services-rules-1984.md) — `GPF-SIKKIM-1984` (`Active`)
 - [Sikkim Travelling Allowance (5th Amendment) Rules, 2006](rules/pension-benefits/sikkim-ta-5th-amend-2006-sikkim-travelling-allowance-5th-amendment-rules-2006.md) — `sikkim-ta-5th-amend-2006` (`active`)
@@ -246,7 +275,7 @@
 - [Sikkim Public Works Code, 2009](rules/works-procurement/spwc-2009-sikkim-public-works-code-2009.md) — `SPWC-2009` (`Active`)
 - [Sikkim Public Works Manual, 2009](rules/works-procurement/spwd-manual-2009-sikkim-public-works-manual-2009.md) — `SPWD-2009` (`Active`)
 
-### `gazette` (10)
+### `gazette` (11)
 
 - [The Sikkim Local Fund Audit Rules, 2014](rules/finance-accounts/lfa-rules-2014-the-sikkim-local-fund-audit-rules-2014.md) — `LFA-RULES-2014` (`Active`)
 - [Sikkim Financial Rules, 2025](rules/finance-accounts/sfr-2025-sikkim-financial-rules-2025.md) — `SFR-2025` (`Active`)
@@ -254,6 +283,7 @@
 - [Sikkim Government Services (Revised Pay) Rules, 2018](rules/finance-accounts/sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md) — `SGS-RP-2018` (`Active`)
 - [Sikkim Government Vehicle Procurement and Maintenance Rules, 2025](rules/finance-accounts/sgvpm-2025-sikkim-government-vehicle-procurement-and-maintenance-rules-2025.md) — `SGVPM-2025` (`Active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 - [Sikkim Zilla Panchayat (Financial) Amendment Rules, 2004](rules/local-bodies-rti/szp-fin-amd-2004-sikkim-zilla-panchayat-financial-amendment-rules-2004.md) — `SZP-FIN-AMD-2004` (`active`)
 - [Sikkim Government Employees' Group Insurance Scheme, 1993](rules/pension-benefits/gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md) — `SGIS-1993` (`Active`)
 - [Notification No. 213/GEN/DOP – Dearness Allowance and Other Allowances](rules/pension-benefits/sgs-allow-2009-dearness-allowance-and-other-allowances-notification-2009.md) — `SGS-ALLOW-2009` (`Active`)
@@ -268,9 +298,11 @@
 
 - [Sikkim Government Service (Leave) Rules, 1982](rules/service-personnel/sg-leave-1982-sikkim-government-service-leave-rules-1982.md) — `SG-LEAVE-1982` (`Active`)
 
-### `local-bodies` (10)
+### `local-bodies` (14)
 
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) — `CAG-LBA-ASSAM` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) — `NMAM-ER-2007` (`Active`)
 - [The Sikkim Local Fund Audit Act, 2012](rules/finance-accounts/lfa-act-2012-the-sikkim-local-fund-audit-act-2012.md) — `LFA-ACT-2012` (`Active`)
 - [The Sikkim Local Fund Audit Rules, 2014](rules/finance-accounts/lfa-rules-2014-the-sikkim-local-fund-audit-rules-2014.md) — `LFA-RULES-2014` (`Active`)
 - [The Tamil Nadu Local Fund Audit Department Manual Volume – II](rules/finance-accounts/lfa-tn-manual-v2-the-tamil-nadu-local-fund-audit-department-manual-volume-ii.md) — `LFA-TN-MANUAL-V2` (`Active`)
@@ -279,11 +311,18 @@
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
 - [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) — `SGFR-2003` (`active`)
+- [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) — `SMFR-2018` (`Draft`)
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 - [Sikkim Zilla Panchayat (Financial) Amendment Rules, 2004](rules/local-bodies-rti/szp-fin-amd-2004-sikkim-zilla-panchayat-financial-amendment-rules-2004.md) — `SZP-FIN-AMD-2004` (`active`)
 
-### `manual` (11)
+### `manual` (16)
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) — `CAG-CG-2016` (`Active`)
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) — `CAG-DAG-2017` (`Active`)
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) — `CAG-LBA-ASSAM` (`Active`)
+- [Performance Auditing Guidelines 2014](rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md) — `CAG-PAG-2014` (`Active`)
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) — `CAG-TGS-PG-2022` (`Active`)
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) — `NMAM-ER-2007` (`Active`)
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) — `OAD-MANUAL-2018` (`Active`)
 - [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) — `OLFAM-2014` (`Active`)
 - [Directorate of Local Fund Audit (DLFA) Sikkim - Manual 2026 (Part 1 of 5)](rules/finance-accounts/dlfa-manual-2026-p1-directorate-of-local-fund-audit-dlfa-sikkim-manual-2026-part.md) — `DLFA-MANUAL-2026-P1` (`active`)
@@ -295,7 +334,7 @@
 - [CPWD Works Manual 2024](rules/works-procurement/cpwd-wm-2024-cpwd-works-manual-2024.md) — `CPWD-WM-2024` (`Active`)
 - [Sikkim Public Works Manual, 2009](rules/works-procurement/spwd-manual-2009-sikkim-public-works-manual-2009.md) — `SPWD-2009` (`Active`)
 
-### `ocr-processed` (20)
+### `ocr-processed` (21)
 
 - [Application Form for Recruitment/Appointment](rules/finance-accounts/app-form-fred-01-application-form-for-recruitment-appointment.md) — `APP-FORM-FRED-01` (`active`)
 - [Auditing Standards for Panchayati Raj Institutions & Urban Local Bodies (Part 1)](rules/finance-accounts/cag-as-pri-ulb-2002-auditing-standards-for-panchayati-raj-institutions-urban-loc.md) — `CAG-AS-PRI-ULB-2002` (`active`)
@@ -313,6 +352,7 @@
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
 - [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) — `SGFR-2003` (`active`)
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 - [Sikkim Zilla Panchayat (Financial) Amendment Rules, 2004](rules/local-bodies-rti/szp-fin-amd-2004-sikkim-zilla-panchayat-financial-amendment-rules-2004.md) — `SZP-FIN-AMD-2004` (`active`)
 - [General Provident Fund (Sikkim Services) Forms (GPF 1 to GPF 5)](rules/pension-benefits/gpf-forms-sikkim-general-provident-fund-sikkim-services-forms-gpf-1-to-gpf-5.md) — `GPF-FORMS-SIKKIM` (`active`)
 - [Sikkim Travelling Allowance (5th Amendment) Rules, 2006](rules/pension-benefits/sikkim-ta-5th-amend-2006-sikkim-travelling-allowance-5th-amendment-rules-2006.md) — `sikkim-ta-5th-amend-2006` (`active`)
@@ -347,7 +387,7 @@
 - [Sikkim Government Service (Confidential Roll) Rules, 1976](rules/service-personnel/sgcrr-1976-sikkim-government-service-confidential-roll-rules-1976.md) — `SGCRR-1976` (`Active`)
 - [The Sikkim Public Service Commission (Exemption from Consultation) Regulations, 1986](rules/service-personnel/spsc-exc-1986-sikkim-public-service-commission-exemption-from-consultation-regulations-1986.md) — `SPSC-EXC-1986` (`Active`)
 
-### `sikkim` (42)
+### `sikkim` (44)
 
 - [Application Form for Recruitment/Appointment](rules/finance-accounts/app-form-fred-01-application-form-for-recruitment-appointment.md) — `APP-FORM-FRED-01` (`active`)
 - [Directorate of Local Fund Audit (DLFA) Sikkim - Manual 2026 (Part 1 of 5)](rules/finance-accounts/dlfa-manual-2026-p1-directorate-of-local-fund-audit-dlfa-sikkim-manual-2026-part.md) — `DLFA-MANUAL-2026-P1` (`active`)
@@ -370,6 +410,8 @@
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) — `SZPFR-2001` (`active`)
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) — `ACT-2007-05` (`active`)
 - [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) — `SGFR-2003` (`active`)
+- [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) — `SMFR-2018` (`Draft`)
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) — `SPA-1993` (`Amended`)
 - [Sikkim Zilla Panchayat (Financial) Amendment Rules, 2004](rules/local-bodies-rti/szp-fin-amd-2004-sikkim-zilla-panchayat-financial-amendment-rules-2004.md) — `SZP-FIN-AMD-2004` (`active`)
 - [Sikkim Government Employees' Group Insurance Scheme, 1993](rules/pension-benefits/gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md) — `SGIS-1993` (`Active`)
 - [General Provident Fund (Sikkim Services) Forms (GPF 1 to GPF 5)](rules/pension-benefits/gpf-forms-sikkim-general-provident-fund-sikkim-services-forms-gpf-1-to-gpf-5.md) — `GPF-FORMS-SIKKIM` (`active`)

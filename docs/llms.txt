@@ -1,7 +1,12 @@
 # Sikkim & Central Government Rules Archive
 
+- [Compliance Auditing Guidelines](rules/central-govt-reference/cag-cg-2016-compliance-auditing-guidelines.md) | Code: CAG-CG-2016 | Category: central-govt-reference | Status: Active | Effective: -
+- [Guidelines on Data Analytics](rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md) | Code: CAG-DAG-2017 | Category: central-govt-reference | Status: Active | Effective: -
 - [Manual of Instructions for Audit of Local Bodies Assam](rules/central-govt-reference/cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md) | Code: CAG-LBA-ASSAM | Category: central-govt-reference | Status: Active | Effective: -
+- [Performance Auditing Guidelines 2014](rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md) | Code: CAG-PAG-2014 | Category: central-govt-reference | Status: Active | Effective: -
+- [TGS Practice Guide](rules/central-govt-reference/cag-tgs-pg-2022-tgs-practice-guide.md) | Code: CAG-TGS-PG-2022 | Category: central-govt-reference | Status: Active | Effective: -
 - [General Financial Rules, 2017](rules/central-govt-reference/gfr-2017-general-financial-rules.md) | Code: GFR-2017 | Category: central-govt-reference | Status: Active | Effective: -
+- [National Municipal Accounting Training Manual for Elected Representatives and Top Management](rules/central-govt-reference/nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md) | Code: NMAM-ER-2007 | Category: central-govt-reference | Status: Active | Effective: -
 - [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) | Code: OAD-MANUAL-2018 | Category: central-govt-reference | Status: Active | Effective: -
 - [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) | Code: OLFAM-2014 | Category: central-govt-reference | Status: Active | Effective: -
 - [Application Form for Recruitment/Appointment](rules/finance-accounts/app-form-fred-01-application-form-for-recruitment-appointment.md) | Code: APP-FORM-FRED-01 | Category: finance-accounts | Status: active | Effective: -
@@ -29,6 +34,8 @@
 - [Sikkim Zilla Panchayat (Financial) Rules, 2001](rules/finance-accounts/szpfr-2001-sikkim-zilla-panchayat-financial-rules-2001.md) | Code: SZPFR-2001 | Category: finance-accounts | Status: active | Effective: 2001-08-24
 - [The Sikkim Municipalities Act, 2007 (Part I - Preliminary)](rules/local-bodies-rti/act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md) | Code: ACT-2007-05 | Category: local-bodies-rti | Status: active | Effective: 2007-05-17
 - [The Sikkim Gram Panchayat (Financial) Rules, 2003](rules/local-bodies-rti/sgfr-2003-the-sikkim-gram-panchayat-financial-rules-2003.md) | Code: SGFR-2003 | Category: local-bodies-rti | Status: active | Effective: 2003-07-10
+- [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) | Code: SMFR-2018 | Category: local-bodies-rti | Status: Draft | Effective: -
+- [The Sikkim Panchayat Act, 1993](rules/local-bodies-rti/spa-1993-the-sikkim-panchayat-act-1993.md) | Code: SPA-1993 | Category: local-bodies-rti | Status: Amended | Effective: -
 - [Sikkim Zilla Panchayat (Financial) Amendment Rules, 2004](rules/local-bodies-rti/szp-fin-amd-2004-sikkim-zilla-panchayat-financial-amendment-rules-2004.md) | Code: SZP-FIN-AMD-2004 | Category: local-bodies-rti | Status: active | Effective: 23.11.2004
 - [Sikkim Government Employees' Group Insurance Scheme, 1993](rules/pension-benefits/gis-sikkim-1993-sikkim-government-employees-group-insurance-scheme-1993.md) | Code: SGIS-1993 | Category: pension-benefits | Status: Active | Effective: 1993-11-08
 - [General Provident Fund (Sikkim Services) Forms (GPF 1 to GPF 5)](rules/pension-benefits/gpf-forms-sikkim-general-provident-fund-sikkim-services-forms-gpf-1-to-gpf-5.md) | Code: GPF-FORMS-SIKKIM | Category: pension-benefits | Status: active | Effective: -

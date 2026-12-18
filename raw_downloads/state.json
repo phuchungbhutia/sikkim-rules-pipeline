@@ -1426,12 +1426,13 @@
       "link_text": "PA-Guidelines2014-05-updated-062f4aa3d0af371-98564945.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1jKq-hV7fos04ol_-L2OYj0daiSCvlHzQ",
       "drive_folder": "CAG",
       "drive_slug": "pa guidelines2014 05 updated 062f4aa3d0af371 98564945",
       "extracted_path": "raw_downloads\\extracted\\google_drive__PA-Guidelines2014-05-updated-062f4aa3d0af371-98564945.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/cag-pag-2014-performance-auditing-guidelines.md"
     },
     "https://drive.google.com/file/d/1fq5LEIEsW-qq6rKi3PUMatmAyY3aJ9UO/view": {
       "source_id": "google_drive",
@@ -2826,6 +2827,14 @@
       "url": "https://drive.google.com/file/d/1VBmEwfUw3L8dCNsPWeQXDJGlmqNOmKTM/view",
       "file": "Sikkim Panchayat act 1993.pdf",
       "note": "Formatted to Markdown: spa-1993-the-sikkim-panchayat-act-1993.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1jKq-hV7fos04ol_-L2OYj0daiSCvlHzQ/view",
+      "file": "PA-Guidelines2014-05-updated-062f4aa3d0af371-98564945.pdf",
+      "note": "Formatted to Markdown: cag-pag-2014-performance-auditing-guidelines.md"
     }
   ]
 }
