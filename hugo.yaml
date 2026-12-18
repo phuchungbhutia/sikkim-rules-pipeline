@@ -1,6 +1,6 @@
 baseURL: https://phuchungbhutia.github.io/sikkim-rules-pipeline/
 title: Sikkim Government Rules Archive
-theme: hugo-geekdoc
+theme: hugo-book
 
 contentDir: hugo/content
 dataDir: hugo/data
@@ -9,22 +9,31 @@ staticDir: hugo/static
 defaultContentLanguage: en
 disablePathToLower: true
 enableRobotsTXT: true
+enableGitInfo: true
 pluralizeListTitles: false
 
 markup:
   goldmark:
     renderer:
       unsafe: true
+    parser:
+      attribute:
+        block: true
+        title: true
   tableOfContents:
     startLevel: 2
     endLevel: 9
 
 params:
   description: Searchable archive of Government of Sikkim rules and Central Government of India reference rules, reproduced verbatim as British English Markdown.
-  geekdocToC: 3
-  geekdocRepo: https://github.com/phuchungbhutia/sikkim-rules-pipeline
-  geekdocEditPath: edit/main/docs
-  geekdocSearch: true
-  geekdocSearchShowParent: true
-  geekdocDarkModeDim: true
-  geekdocPageLastmod: false
+  BookTheme: auto
+  BookLayout: centered
+  BookSection: rules
+  BookRepo: https://github.com/phuchungbhutia/sikkim-rules-pipeline
+  BookEditPath: edit/main/docs
+  BookDateFormat: "2 January 2006"
+  BookSearch: true
+  BookComments: false
+  BookPortableLinks: true
+  BookToC: true
+  BookHrefTargetBlank: false

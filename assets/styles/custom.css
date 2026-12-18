@@ -1,0 +1,246 @@
+/* =====================================================================
+   Spectra design applied to the hugo-book base theme.
+   Design tokens taken from joeyang1412/hugo-theme-spectra
+   (assets/css/_variables.scss): Outfit + Zen Maru Gothic + JetBrains Mono,
+   blue #4a7de0 / pink #e8609e accents, 14px radii, soft card shadows.
+   ===================================================================== */
+
+:root {
+  --bg-primary: #f0f2f8;
+  --bg-surface: #ffffff;
+  --bg-sidebar: #f8f9fc;
+  --bg-code: #f6f8fc;
+  --bg-code-header: #edf0f7;
+  --text-primary: #1c1e26;
+  --text-secondary: #3a4050;
+  --accent: #4a7de0;
+  --accent-soft: #a78bfa;
+  --accent-warm: #e8609e;
+  --accent-glow: rgba(74, 125, 224, 0.12);
+  --accent-warm-glow: rgba(232, 96, 158, 0.1);
+  --border: rgba(74, 125, 224, 0.18);
+  --border-warm: rgba(232, 96, 158, 0.15);
+  --card-shadow: 0 2px 16px rgba(30, 40, 80, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --sidebar-shadow: 2px 0 16px rgba(30, 40, 80, 0.06);
+  --grid-color: rgba(74, 125, 224, 0.05);
+  --selection-bg: rgba(74, 125, 224, 0.2);
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Zen Maru Gothic", "Noto Sans TC", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --radius: 14px;
+  --radius-sm: 10px;
+
+  /* book theme hooks */
+  --body-background: var(--bg-primary);
+  --body-font-color: var(--text-primary);
+  --color-link: var(--accent);
+  --color-visited-link: var(--accent-soft);
+  --border-radius: var(--radius-sm);
+  --content-max-width: 58rem;
+}
+
+:root[data-theme="dark"] {
+  --bg-primary: #0b0f19;
+  --bg-surface: #1a2338;
+  --bg-sidebar: #0f1320;
+  --bg-code: #1a1f2e;
+  --bg-code-header: #151b2b;
+  --text-primary: #e4e8f1;
+  --text-secondary: #b0b8c8;
+  --accent: #5b8dee;
+  --accent-warm: #f472b6;
+  --accent-glow: rgba(91, 141, 238, 0.2);
+  --accent-warm-glow: rgba(244, 114, 182, 0.15);
+  --border: rgba(91, 141, 238, 0.2);
+  --border-warm: rgba(244, 114, 182, 0.15);
+  --card-shadow: 0 2px 30px rgba(0, 0, 0, 0.3);
+  --sidebar-shadow: 2px 0 24px rgba(0, 0, 0, 0.35);
+  --grid-color: rgba(91, 141, 238, 0.04);
+  --selection-bg: rgba(91, 141, 238, 0.3);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    --bg-primary: #0b0f19;
+    --bg-surface: #1a2338;
+    --bg-sidebar: #0f1320;
+    --bg-code: #1a1f2e;
+    --bg-code-header: #151b2b;
+    --text-primary: #e4e8f1;
+    --text-secondary: #b0b8c8;
+    --accent: #5b8dee;
+    --accent-warm: #f472b6;
+    --accent-glow: rgba(91, 141, 238, 0.2);
+    --accent-warm-glow: rgba(244, 114, 182, 0.15);
+    --border: rgba(91, 141, 238, 0.2);
+    --border-warm: rgba(244, 114, 182, 0.15);
+    --card-shadow: 0 2px 30px rgba(0, 0, 0, 0.3);
+    --sidebar-shadow: 2px 0 24px rgba(0, 0, 0, 0.35);
+    --grid-color: rgba(91, 141, 238, 0.04);
+    --selection-bg: rgba(91, 141, 238, 0.3);
+  }
+}
+
+/* ---- base ---------------------------------------------------------- */
+html { scroll-behavior: smooth; }
+body {
+  background-color: var(--bg-primary);
+  background-image:
+    linear-gradient(var(--grid-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
+  background-size: 44px 44px;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+::selection { background: var(--selection-bg); }
+
+/* ---- sidebar menu --------------------------------------------------- */
+.book-menu {
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border);
+  box-shadow: var(--sidebar-shadow);
+}
+.book-menu a { border-radius: var(--radius-sm); transition: background 0.15s ease, color 0.15s ease; }
+.book-menu a:hover { background: var(--accent-glow); color: var(--accent); }
+.book-menu a.active { background: var(--accent-glow); color: var(--accent); font-weight: 600; }
+.book-brand { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em; }
+.book-section-flat { font-family: var(--font-display); text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.08em; color: var(--text-secondary); }
+
+.book-header {
+  background: var(--bg-sidebar);
+  border-bottom: 1px solid var(--border);
+}
+.book-search input {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-primary);
+  padding: 0.45rem 1rem;
+}
+.book-search input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-glow); }
+
+/* ---- page content --------------------------------------------------- */
+.book-page { }
+.markdown h1, .markdown h2, .markdown h3, .markdown h4, .markdown h5 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+.markdown h1 {
+  background: linear-gradient(90deg, var(--accent), var(--accent-warm));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.markdown a { color: var(--accent); text-underline-offset: 2px; }
+.markdown a:hover { color: var(--accent-warm); }
+
+.markdown table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--card-shadow);
+}
+.markdown th { background: var(--accent-glow); font-family: var(--font-display); }
+.markdown tr:nth-child(2n) { background: color-mix(in srgb, var(--bg-surface) 70%, transparent); }
+
+.markdown code { font-family: var(--font-mono); background: var(--bg-code); border-radius: 6px; }
+.markdown pre {
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.markdown pre code { background: transparent; }
+
+.markdown blockquote {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-glow);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 0.6rem 1rem;
+  margin-inline: 0;
+}
+.markdown hr { border-color: var(--border); }
+
+.book-footer { border-top: 1px solid var(--border); color: var(--text-secondary); }
+.book-toc nav a { border-radius: 8px; }
+.book-toc nav a:hover, .book-toc nav a.active { color: var(--accent); background: var(--accent-glow); }
+
+.book-btn, .book-header label {
+  border-radius: 999px;
+}
+
+/* ---- home hero ------------------------------------------------------ */
+.bo-hero { padding: 2.5rem 0 1rem; }
+.bo-badge {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--accent);
+  background: var(--accent-glow);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bo-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 4vw, 2.7rem);
+  line-height: 1.1;
+  margin: 1.1rem 0 0.6rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  background: linear-gradient(90deg, var(--text-primary), var(--accent) 55%, var(--accent-warm));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.bo-hero h1 .accent { color: inherit; }
+.bo-hero p { color: var(--text-secondary); font-size: 1.05rem; max-width: 46rem; font-family: var(--font-body); }
+.bo-actions { display: flex; gap: 0.7rem; margin-top: 1.4rem; flex-wrap: wrap; }
+.bo-btn {
+  display: inline-block;
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff !important;
+  font-weight: 600;
+  font-family: var(--font-display);
+  text-decoration: none !important;
+  box-shadow: 0 4px 16px var(--accent-glow);
+}
+.bo-btn:hover { background: var(--accent-warm); }
+.bo-btn.ghost {
+  background: transparent;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+.bo-btn.ghost:hover { border-color: var(--accent); color: var(--accent) !important; }
+
+.bo-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.9rem;
+  margin: 1.8rem 0 2.6rem;
+}
+.bo-card {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--card-shadow);
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.bo-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.bo-card .count {
+  color: var(--accent-warm);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.bo-card h3 { margin: 0.3rem 0 0; font-family: var(--font-display); font-size: 1rem; color: var(--text-primary); }
