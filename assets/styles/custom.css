@@ -19,6 +19,13 @@
   text-align: left;
 }
 
+/* Collapsible index tree on the home page. */
+.book-index-tree { margin: 1rem 0 1.6rem; }
+.book-index-tree summary { cursor: pointer; font-weight: 600; padding: 0.15rem 0; }
+.book-index-tree details details { margin-left: 0.6rem; }
+.book-index-tree ul { margin: 0.15rem 0 0.4rem 1rem; }
+.book-index-tree li { margin: 0.1rem 0; }
+
 /* Small repository link below the sidebar title. */
 .book-repo-link {
   display: flex;

@@ -8,6 +8,7 @@ keep the path, append a trailing slash) so cross-page links keep working.
 
 Usage: python scripts/07_hugo_stage.py
 """
+import html
 import re
 import shutil
 from pathlib import Path
@@ -71,6 +72,49 @@ def write_section_indexes(labels: dict) -> int:
     return made
 
 
+def index_tree() -> str:
+    """Collapsible <details> tree of links for the home page, from the staged pages."""
+    rules_dir = OUT / "rules"
+    if not rules_dir.exists():
+        return ""
+    parts = ['<details class="book-index-tree">', "<summary>Index of rules</summary>"]
+    for cat in sorted(p for p in rules_dir.iterdir() if p.is_dir()):
+        docs = sorted(f for f in cat.glob("*.md") if f.name != "_index.md")
+        subdirs = sorted(p for p in cat.iterdir() if p.is_dir())
+        if not docs and not subdirs:
+            continue
+        label = html.escape(cat.name.replace("-", " ").title())
+        parts.append(f"<details><summary>{label} ({len(docs)})</summary><ul>")
+        for f in docs:
+            parts.append(f'<li><a href="rules/{cat.name}/{f.stem}/">{html.escape(page_title(f))}</a></li>')
+        for sd in subdirs:
+            sdocs = sorted(x for x in sd.glob("*.md") if x.name != "_index.md")
+            if sdocs:
+                parts.append(f"<li>{html.escape(sd.name.replace('-', ' ').title())}<ul>")
+                for f in sdocs:
+                    parts.append(f'<li><a href="rules/{cat.name}/{sd.name}/{f.stem}/">{html.escape(page_title(f))}</a></li>')
+                parts.append("</ul></li>")
+        parts.append("</ul></details>")
+    parts.append("</details>")
+    return "\n".join(parts)
+
+
+def inject_index_tree(tree: str) -> None:
+    """Insert the tree below the home page's intro paragraph."""
+    home = OUT / "_index.md"
+    if not tree or not home.exists():
+        return
+    lines = home.read_text(encoding="utf-8").splitlines()
+    for i, line in enumerate(lines):
+        if "Consolidated, searchable Markdown archive" in line:
+            j = i + 1
+            while j < len(lines) and not lines[j].strip():
+                j += 1
+            lines[j:j] = ["", tree, ""]
+            break
+    home.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -95,6 +139,7 @@ def main() -> None:
         shutil.copy2(src, original)
         count += 1
     sections = write_section_indexes(labels)
+    inject_index_tree(index_tree())
     llms = SRC / "llms.txt"
     if llms.exists():
         STATIC_OUT.mkdir(parents=True, exist_ok=True)
