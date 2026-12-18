@@ -657,12 +657,13 @@
       "link_text": "Final-WorksManual.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "0B-yqvfHwEiD7Z3V6OFF1VC1qYXM",
       "drive_folder": "Old Documents/pdf",
       "drive_slug": "final worksmanual",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Final-WorksManual.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/works-procurement/cpwd-wm-2007-cpwd-works-manual.md"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7QTVYSUFlWmpxWm8/view": {
       "source_id": "google_drive",
@@ -2646,6 +2647,14 @@
       "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7UGF3VHVHTjI1anM/view",
       "file": "sfr.pdf",
       "note": "Formatted to Markdown: sfr-1979-sikkim-financial-rules-1979.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7Z3V6OFF1VC1qYXM/view",
+      "file": "Final-WorksManual.pdf",
+      "note": "Formatted to Markdown: cpwd-wm-2007-cpwd-works-manual.md"
     }
   ]
 }
