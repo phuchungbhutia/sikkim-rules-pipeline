@@ -292,12 +292,13 @@
       "link_text": "phuchung sir manual.docx",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy",
       "drive_folder": "Manual/2019",
       "drive_slug": "phuchung sir manual",
       "extracted_path": "raw_downloads\\extracted\\google_drive__phuchung sir manual.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/finance-accounts/lfa-manual-2019-manual-of-instructions-for-audit-of-local-bodies-sikkim.md"
     },
     "https://drive.google.com/file/d/11JLWRE7WoIVcz0xAtUBSEm4LLj6kCY61/view": {
       "source_id": "google_drive",
@@ -2673,6 +2674,14 @@
       "url": "https://drive.google.com/file/d/1yVmhI4sGptOw77_MUVuaG_rv4szJjbOp/view",
       "file": "LBA-Manual-20200702124158.pdf",
       "note": "Formatted to Markdown: cag-lba-assam-manual-of-instructions-for-audit-of-local-bodies-assam.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy/view",
+      "file": "phuchung sir manual.docx",
+      "note": "Formatted to Markdown: lfa-manual-2019-manual-of-instructions-for-audit-of-local-bodies-sikkim.md"
     }
   ]
 }
