@@ -601,12 +601,15 @@ grants/assistance to prevent attempts at securing inflated assistance from
 
 Government or to detect mistakes, which may result in reduction in the
 quantum of assistance.
+
 (x)
 Ascertain the system of stock taking, test check of stock sheets and valuation
 and existence of verification certificates from responsible officials as
 prescribed.
+
 (xi)
 Verify existence and ownership of assets and check basis of valuation.
+
 (xii)
 Look for assets created or expenditure incurred which have not been
 productive.
@@ -1355,15 +1358,20 @@ cash payment is justified in cases where it is resorted to;
 (ix)
 Vouchers are correctly classified and duly accounted for.
 [Ref. Para 7.6 of MIA (PRI)]
-* Note:- (i)
+* Note:-
+
+(i)
 The term ‘voucher’ should be taken also to include ‘sub-vouchers’ for all
 purposes of audit.
+
 (ii) Cash memoranda issued by trades men for sales against cash payment should not
 be regarded as ‘sub-vouchers’ unless they contain an acknowledgement of the
 receipt of money from the purchases as named therein for the price of the articles
 sold.
+
 (iii) After audit, the voucher or account concerned should be enfaced with the word
 ‘audited’ in red ink over the initials of the person who conducted the audit.
+
 (iv) If any objection is taken in audit to a voucher or to any item in a schedule or other
 account, a note of the objection should be recorded thereon in red ink in sufficient
 detail to make it easily understood.
@@ -1626,16 +1634,21 @@ as stationery, postage, maintenance, running of vehicles, purchase of uniforms t
 
 cartage (transportation) entertainment expenses etc fall under the category of office
 contingencies. In respect of these transactions it is necessary to see in audit that:-
+
 (i)
 Proper record of expenditure under each category is kept;
+
 (ii)
 Expenditure is regulated according to prescribed scales;
+
 (iii)
 There exists adequate justification for abnormal increase, if any, in expenditure
 under any category;
+
 (iv)
 Control over the expenditure is vested in certain authorities and they have
 performed their assigned duties adequately; and
+
 (v)
 Procedure, if any, prescribed to be followed before incurring any contingent
 expenditure is observed.
@@ -1844,27 +1857,34 @@ Any other document that would facilitate effective audit.
 General Principles governing audit of contracts:
 5.16.3 The following Principles should be observed while auditing contracts or agreement
 involving expenditure from PRI/ULBs fund:
+
 (i)
 The terms of a contract must be precise and definite, and there must be no
 room therein for ambiguity or misconstruction.
+
 (ii)
 Standard forms of contracts should be adopted wherever possible, the terms
 being subjected to adequate prior scrutiny.
+
 (iii)
 As far as possible, legal and financial advice should be taken in the drafting of
 contracts before they are finally entered into.
+
 (iv)
 No contract involving an uncertain or indefinite liability or any condition of an
 unusual character should be entered into without the prior consent of the
 competent financial authority.
+
 (v)
 Similarly, terms of a contract once entered into should not be materially varied
 without the prior consent of the competent financial authority.
+
 (vi)
 Contract should invariably be placed only after inviting open tenders and the
 lowest tender accepted. In cases where it is not considered practicable to invite
 open tenders, or to accept the lowest tender, the reasons for the deviations
 should be recorded.
+
 (vii)
 In selecting the tender to be accepted, the financial status of the tendering
 individuals and firms must be taken into consideration, in addition to all other
@@ -1971,11 +1991,14 @@ the duly constituted attorneys in the case of absent partners, should have signe
 all the documents constituting the contracts. In the later case, the original
 powers of attorney duly registered in a court of Law will be verified and an
 attested copy obtained for audit purposes.
+
 (x)
 The contract should not have been entered into by or on behalf of a minor.
+
 (xi)
 Security deposit, if any, should have been furnished in the appropriate form
 and of the correct amount and within the period stipulated in the contract.
+
 (xii)
 All the conditions and requirements printed on the contract form should have
 been compiled with.
@@ -2358,26 +2381,33 @@ None of the entries in the Service book is tampered with.
 [Ref. Para 8.1.2 of MIA (PRI)]
 ### 5.22 Leave accounts: {#section-5-22}
 The points to be seen are as follows:
+
 (i)
 The nature and extent of leave sanctioned is correctly due and admissible to the
 official under the leave rules.
+
 (ii)
 Leave account has been properly posted and closed soon after the incumbent
 returns to duty from leave and every entry has been duly attested.
+
 (iii)
 Orders of the leave sanctioning authority have been recorded in the body of the
 service book, giving reference to memo no, date etc.
+
 (iv)
 Leave at credit has been correctly worked out in accordance with the rules and
 leave account revised wherever necessary with reference to orders regarding
 completion of probation, confirmation etc.
+
 (v)
 Fact of issue of certificate under the relevant provisions of the leave rules in
 respect of leave sanctioned during the officiating service is recorded in cases
 where the period of leave is counted as service for increment under these rules.
+
 (vi)
 Subsidiary leave accounts have been maintained wherever necessary and debits
 to such accounts have been correctly made.
+
 (vii)
 Excess leave sanctioned or excess leave salary drawn by mistake and
 discovered later has been rectified promptly.
@@ -2436,14 +2466,18 @@ credit of the subscriber.
 
 (v)
 Advances from the fund are recovered regularly in term of the sanction;
+
 (vi)
 Payment of the advance or amount withdrawn has been posted in the
 subscriber’s ledger account;
+
 (vii)
 Balances at the end of each year are correctly worked out and communicated to
 each subscriber and his acceptance obtained;
+
 (viii) Total of all balance of all accounts are worked out and total outstanding
 balances are duly reconciled with annual accounts;
+
 (ix)
 Balances in all accounts are duly drawn up in the form of investment,
 recoverable advances, cash and Bank/treasury Balances.
@@ -3236,13 +3270,18 @@ taken up.
 6.7.31.1 Social audit forum will be convened twice a year by order.
 6.7.31.2 Basic norms to be promoted by Gaon Sabha:
 Transparency
+
 (ii)
 Participation
+
 (iii)
 Consultation
 and
 consent
-(iv) Accountability (v) Redressal.
+
+(iv) Accountability
+
+(v) Redressal.
 6.7.31.3 Public vigilance and verification of implementation will be done in the social
 audit forum.
 6.7.31.4 In the context of NREGA, the process of Social audit should include public
@@ -3283,16 +3322,21 @@ Mandatory social audit in the Gaon Sabha (Social Audit forum)
 families and their adult members.
 6.7.31.6 Subsequent to the initial registration, there shall be public reading at the Gaon
 Sabha of:
+
 (i)
 List of all registered households.
+
 (ii)
 List of registered adults in each registered household.
+
 (iii)
 The final list will be put up for public display at the Gaon panchayat office and
 updated every three months.
+
 (iv)
 The list of job card holder must be updated every month and be available for
 inspection at the Gaon Panchayat office.
+
 (v)
 A file containing photocopies of all job cards issued shall open for inspection at
 the Gaon Panchayat office.
@@ -3541,8 +3585,11 @@ expenditure incurred including balance available.
 Whether the works that were scheduled to be in progress (at the time of audit) as
 per the Perspective Plan were displayed at the G.P’s office.
 42.
+
 (i) Whether the yearly physical and financial audit report were in arrear.
+
 (ii) The period for which the audit was in arrear and
+
 (iii) The risk areas identified and key recommendations made during the last
 audit to assess the extent of compliance made and to comment accordingly.
 43.
@@ -4186,13 +4233,16 @@ Whether the permanent wait lists have been prepared serial wise from the BPL lis
 Whether beneficiaries are taken as per GP’s priority wait list and each and every
 ward of Gaon Panchayat is covered serial wise from the BPL list maintained.
 4.
+
 (i)
 Whether at least 60% of the total IAY allocation during a financial year has
 been utilised for the construction/upgradation of dwelling units for SC/ST
 BPL house holds.
+
 (ii)
 Whether a maximum of 40% of the total IAY allocation during a financial
 year has been utilised for non SC/ST BPL rural household.
+
 (iii)
 Whether 3% of the above categories has been utilised for physically and
 mentally challenged persons.
@@ -5010,14 +5060,17 @@ opinion, as appropriate.
 audit opinions of reports are finalized. It should be carried out as each part of the audit
 progress. Review brings more than one level of experience and judgment to the audit task
 and ensure that:
+
 (a)
 All evaluations and conclusions are soundly based and are supported by
 competent, relevant and reasonable audit evidence as the foundation for the
 final audit opinion or report;
+
 (b)
 All errors, deficiencies and unusual matters have been properly identified,
 documented and either satisfactorily resolved or brought to the attention of a
 more senior officer (s).
+
 (c)
 Changes and improvements necessary to the conduct of future audits are
 identified, recorded and taken into account in later audit plans and in staff
@@ -5237,14 +5290,17 @@ by the Secretary in case of Gaon Panchayat, Executive Officer in case of Anchali
 Panchayat and Chief Executive Officer in case of Zilla Parishad. In case of Gaon
 Panchayat, the Secretary of the Gaon Panchayat shall function as cashier.
 9.7.2 Audit should verify that:
+
 (i) All such receipts have been handed over to the cashier or any other officer
 authorized for the purpose, through the Accountant in respect of Zilla Parishad and
 the Anchalik Panchayat and the Secretary in respect of Gaon Panchayat who should
 account for such receipts.
+
 (ii) Whether the cashier or any other officer authorized in this behalf has entered all
 such receipts in the Cash book on the very date of receipts and each entry in the Cash
 book is authorized by the drawing and disbursing officer concerned with his dated
 initial.
+
 (iii) Auditor should ensure that when contribution or allotment from the Government
 or any other authority is received, the accountant in respect of Zilla Parishad and the
 Anchalik Panchayat and the Secretary in respect of Gaon Panchayat has immediately
@@ -5329,10 +5385,12 @@ exceeding ₹250/- has been imposed as tax/fees/cess.
 For Assam type house with C.I. sheet roofing used for purposes other than
 business ₹50/- per annum payable by the owner or the occupant imposed as
 tax/fees/cess.
+
 (iv)
 For Assam type house with C.I. sheet roof used for business purposes
 ₹200/- per annum payable by the owner or occupant has been imposed as
 Tax/Fees/cess.
+
 (v)
 For house hold with bamboo, mud wall and thatched roof ₹10/- per annum
 payable by the owner or occupant has been imposed as fee/tax or cess.
@@ -5716,15 +5774,18 @@ number of forms noted in the memorandum before entering in the Stock
 Register.
 ### 10.1.11 Audit of Miscellaneous Receipts: {#section-10-1-11}
 The duty of Audit is to:
+
 (i)
 See whether necessary assessment has been made for all dangerous and offensive
 trades, etc. as required by section 229 and also in respect of public
 cinematography exhibitions etc. under section 230 of the Assam, Municipal Act,
 1956;
+
 (ii) Check counterfoils of miscellaneous receipts and licenses granted for dangerous
 and offensive trades, druggist’s shops, slaughter house etc., public
 cinematographic exhibitions, dramatic performances, circuses, variety shows
 with the credits shown in the cashier’s Cash book.
+
 (iii) Point out the balances of license fees outstanding with reference to any record
 kept of the Demand.
 ### 10.1.12 Audit of Remission Register: {#section-10-1-12}
@@ -5759,11 +5820,14 @@ Ledger and the progress statement and if the discrepancies reconciled as laid do
 54 of Appendix-A to the Account rules.
 ### 10.1.15 Miscellaneous Bill Register: {#section-10-1-15}
 The duty of audit is to:
+
 (i)
 Check the correctness in the preparation of the bills entered in the
 miscellaneous Bill register.
+
 (ii) Check the realizations of the amounts of bills shown in the Register with the
 cashier’s Cash Book.
+
 (iii) Report the amount of miscellaneous bill outstanding.
 ### 10.1.16 Vaccination Fees: {#section-10-1-16}
 The duty of audit is to:-
@@ -5857,12 +5921,15 @@ officer.
 As per Rule 151 of the Assam Municipal (Accounts) Rule, 1961 a stock and store
 accounts register is to be kept in Form-48.
 Audit is to verify that:
+
 (i)
 A separate set of pages is assigned to each description of stock or tools and
 plants.
+
 (ii) The figures entered in the column “Balance” are certified to half yearly by the
 Vice-Chairman or Executive Officer as representing articles found by actual
 counting or measurement.
+
 (iii) In case of a large of stores for use by the Engineering Department, registers of
 daily receipts and issues with inner columns for each kind of stores are kept
 instead of Form 48 and the registers are balanced monthly.
@@ -5871,9 +5938,11 @@ instead of Form 48 and the registers are balanced monthly.
 receipt of materials brought to the site of the work and their issues to the sub-
 heads of the estimates on which they are used up, are maintained for each work
 in which materials obtained direct by the Board are used.
+
 (v)
 A separate account of tools temporarily lent to contractors or in use by the
 Municipal subordinate is kept.
+
 (vi) The balance are counted from time to time and the date on which each item of
 stores actually counted are entered in the stock and store register or the half
 yearly balance return.
@@ -5912,12 +5981,15 @@ and see that amounts are entered in the zonal cash book in full and finally ente
 cashier’s cash book.
 10.2.4 License Fees:
 The duty of Audit is to:
+
 (i)
 Check the counterfoils of licenses for carriages and animals with the
 corresponding entries in the carriage and Animal Tax register and also the daily
 or periodical totals in the later. Compare also with the applications for licenses
 forwarded by the owner and filed in the office.
+
 (ii) Trace the totals of the above into the cashier’s Cash book.
+
 (iii) Check the Stock Register of License forms and of tin tickets and verify the book
 balance with the balances actually in stock. See that the tickets are of a different
 colour and size for each half year. Audit also to ensure that all unused forms of
@@ -5971,11 +6043,14 @@ fees with the credits shown in the cashier’s Cash book.
 in the Demand Register.
 10.2.7 Miscellaneous Demand Register:
 The duty of Audit is to:
+
 (i)
 Check the correctness in the preparation of bills in the miscellaneous Demand
 Register;
+
 (ii) Check the realizations of the amounts of bills shown in the Register with the
 cashier’s cash book;
+
 (iii) Report the amount of bills outstanding.
 10.2.8 Miscellaneous Fixed Demands:
 The duty of Audit is to:
@@ -6046,10 +6121,13 @@ with the entries in the cashier’s cash book and also with the postings in the
 Demand Register.
 ### 10.2.12 Warrant register: {#section-10-2-12}
 Audit should:
+
 (i)
 Check the fees shown as realised in the Warrant Register with the Collection
 Registers.
+
 (ii) Ensure that warrants are regularly issued and promptly disposed of.
+
 (iii) See that only one fourth of the fee is remitted in the cases when the amount
 demanded is paid before a sale of the property distrained is held.
 ### 10.2.13 Distraint Register: {#section-10-2-13}
@@ -6993,12 +7071,15 @@ Enclose a statement of such items 01 unscrupulous remission and/or
 write-off, if any, with names and designations of persons responsible.
 PART III – COMMENTS ON TRANSATIONS
 ### 1. Expenditure: {#section-1}
+
 (a)
 Whether all items of expenditure have been approved by the Panchayat and
 sanctioned by appropriate authority.
+
 (b)
 Whether proper vouchers with the signature of authorised person for all
 items of expenditure are available.
+
 (c)
 Whether the expenditure was incurred:
 (i)
@@ -7006,6 +7087,7 @@ as per relevant rules in public interest;
 (ii) as per the provision of budget estimate and
 (iii) the amount was paid to the person entitled to receive it with his
 acknowledgement.
+
 (d)        (i)
 Whether services rendered or supplies made by the payees have been
 properly placed on record and their quality have been ensured and
@@ -7053,17 +7135,22 @@ the Panchayat were avoidable.
 Whether sanction of complement authority has been obtained for each item
 of expenses on law suits.
 ### 4. Works: {#section-4}
+
 (a)
 Whether proper estimate for each work has been prepared? Has it been
 approved by competent authority.
+
 (b)
 Whether prescribed tender procedure has been follows, where necessary.
+
 (c)
 If the work was entrusted on contract, whether proper agreement as per rules
 was obtained from the contractor. Has the payment been made to the
 contractor and penalty levied where necessary, as per the agreement?
+
 (d)
 Whether proper officer took measurement before payment was made.
+
 (e)
 Whether actual labour charges did not exceed the value of the work done.
 

@@ -2819,9 +2819,12 @@ a. The property tax is to be revised / assessed as the case may be on the buildi
 8. Zone
 9. Zonal Basic value
 10. Monthly Rental Value
-    (i) Residence (Col.5XCol.9)
-    (ii) Industrial ((Col.5XCol.9)X2
-    (iii) Commercial ((Col.5X Col.9)X3
+
+(i) Residence (Col.5XCol.9)
+
+(ii) Industrial ((Col.5XCol.9)X2
+
+(iii) Commercial ((Col.5X Col.9)X3
 11. Annual Rental Value (12 X Col.10)
 12. Land Value out of Col.11 (1/6th or 1/3rd of ARV (Col.11) as adopted
 13. Building Value out of Col.11 (Col.11(-) Col.12)

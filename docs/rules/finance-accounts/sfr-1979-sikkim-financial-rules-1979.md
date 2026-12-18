@@ -5932,12 +5932,15 @@ OF MOTOR CONVEYANCES
                 cycle within one month from the date of drawal of the advance?
 13\.  Certified that-
 (i)   the information given above is complete and true;
+
 (ii)  I have not taken delivery of the motor car/scooter/
                    motor cycle for which I apply for the advance;
+
 (iii) I shall complete negotiation for the purchase of,
                             pay finally and take possession of the motor car/
                             scooter/motor cycle before the expiry of one month
                             from the date of drawal of the advance;
+
 (iv) I shall insure it from the date of taking delivery of it.
         Date ...................
 Applicant’s Signature.

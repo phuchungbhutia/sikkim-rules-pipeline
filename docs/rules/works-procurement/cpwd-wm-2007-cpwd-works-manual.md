@@ -11409,10 +11409,14 @@ Disposal
 (c) Has provision been made for road signs? 7. Nature of sub-grade and sub-grade preparation suggested.
 
 8.  
-Earth works : cutting and filling balance, if not, what is the :  
-(a) Quantity of surplus/deficit earth.  
-(b) Site and lead for disposal of surplus earth (in case of excess cutting)  
-(c) Source of obtaining earth required and lead (in case of excess fillings).  
+Earth works : cutting and filling balance, if not, what is the :
+
+(a) Quantity of surplus/deficit earth.
+
+(b) Site and lead for disposal of surplus earth (in case of excess cutting)
+
+(c) Source of obtaining earth required and lead (in case of excess fillings).
+
 (d) Royalty payable, if any.  
 9.  
 Method and salient features of road crust.  
@@ -11445,11 +11449,16 @@ not, has provision been made for extra lead?)
 (d) Market rate at quarry.
 
 (e) Prevalent carriage charges.  
-17. Stone ballast  
-(a) Total quantity  
-(b) Name of quarry  
-(c) Distance of quarry from site (Does schedule rate for supply of stone ballast indicate this lead?)  
-(d) Market rate at quarry.  
+17. Stone ballast
+
+(a) Total quantity
+
+(b) Name of quarry
+
+(c) Distance of quarry from site (Does schedule rate for supply of stone ballast indicate this lead?)
+
+(d) Market rate at quarry.
+
 (e) Prevalent carriage charges.  
 18. Bitumen  
 (a) Total quantity.  

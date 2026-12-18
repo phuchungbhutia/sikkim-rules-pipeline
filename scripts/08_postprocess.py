@@ -55,6 +55,7 @@ NOTE_RE = re.compile(r"(?<=\S)[ \t]+(?=Note\s*\d+\s*:[–-]?)")
 NUM_TOKEN = re.compile(r"\b\d+(?:[.,]\d+)?\b")
 
 FENCE = re.compile(r"^(```|~~~)")
+HEADING_BODY = re.compile(r"^(#{1,6}\s+.*?\{#[\w.-]+\})[ \t]+(\S.*)$")
 
 
 def split_body(text: str) -> tuple[str, str]:
@@ -105,7 +106,7 @@ def split_runs(par: str) -> list[str]:
 
 
 def process_body(body: str) -> tuple[str, dict]:
-    stats = {"toc": 0, "notes": 0, "enum": 0, "table_candidates": 0, "inline_roman_left": 0}
+    stats = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "table_candidates": 0, "inline_roman_left": 0}
     lines = body.splitlines()
     cleaned = []
     for line in lines:
@@ -166,6 +167,14 @@ def process_body(body: str) -> tuple[str, dict]:
             flush()
             out.append(line)
             continue
+        m = HEADING_BODY.match(line)
+        if m:  # heading merged with its body on one line
+            flush()
+            out.append(m.group(1))
+            out.append("")
+            block.append(m.group(2))
+            stats["heading_body"] += 1
+            continue
         block.append(line)
     flush()
     return "\n".join(out), stats
@@ -204,12 +213,12 @@ def main() -> int:
     group.add_argument("--lint", action="store_true", help="Report only (default)")
     args = ap.parse_args()
 
-    totals = {"toc": 0, "notes": 0, "enum": 0, "table_candidates": 0, "inline_roman_left": 0, "changed": 0}
+    totals = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "table_candidates": 0, "inline_roman_left": 0, "changed": 0}
     for f in collect(args.paths):
         st = process_file(f, fix=args.fix)
         for k in totals:
             totals[k] += int(bool(st.get(k))) if k == "changed" else st.get(k, 0)
-        flags = ", ".join(f"{k}={st[k]}" for k in ("toc", "notes", "enum", "table_candidates", "inline_roman_left") if st.get(k))
+        flags = ", ".join(f"{k}={st[k]}" for k in ("toc", "notes", "enum", "heading_body", "table_candidates", "inline_roman_left") if st.get(k))
         if flags or st["changed"]:
             print(f"{f}: {flags}{'  (rewritten)' if args.fix and st['changed'] else ''}")
     print("\nTotals:", ", ".join(f"{k}={v}" for k, v in totals.items()))

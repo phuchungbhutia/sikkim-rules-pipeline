@@ -6944,9 +6944,12 @@ shuttering 2000sqm
 v) Capacity to arrange on
 exclusive hire or lease for
 Buildings and Bridges:-
+
 (vi) Road Roller 8/10 Tone
 Capacity  -2 nos
+
 (vii) Bull Dozer D5 0 -2 nos
+
 (viii) Shovel-cum-Excavator
 /JCB  -1 no.
 Class
@@ -7124,10 +7127,13 @@ shuttering 2000sqm
 Capacity to arrange on
 exclusive hire or lease
 for Bridges:-
+
 (i) Road Roller 8/10
 Tone   Capacity  -2 nos
+
 (ii) Bull Dozer D5 0 -2
 nos
+
 (iii) Shovel-cum-
 Excavator
 /JCB  -1 no.
@@ -7598,11 +7604,14 @@ should be on the bank’s letter-head and in sealed
 cover and shall be addressed to the concerned
 Enlistment Authority.
 Technical Staff:
+
 (i) List of full time technical staff/Designers with
 qualification and experience.
+
 (ii) Attested copies of the degrees/diplomas of the
 technical staff/
 Designers
+
 (iii) Declaration from the technical Staff/ Designers
 that they are employed with the applicant.
 List of M/C. T and P i/c steel centering and
@@ -7884,20 +7893,26 @@ account
 Public Works Department?            YES                         NO
 If yes, give details
 17. Certificates: -
+
 (i) I/ we certify that no criminal case is pending against me/ us in any court of
 law.
+
 (ii)  I/ we (including all partners) certify that I/ we have read the Rules of
 Enlistment of contractors in Public Works Department and shall abide by
 them.
+
 (iii)  I/ we certify that I/we am/are not a dismissed Government servant or
 removed from the approved list of contractors or having business banned /
 suspended by any Government or convicted by Court of Law.
+
 (iv) I/ we certify that I/ we will not get myself/ourselves registered as
 contractor(s) in the Department under more than one name.
+
 (v) I/ we certify that the information given above is to the best of / my/our
 knowledge. I/we also undertake that if any of information is found wrong,
 I/ we am/are liable to be debarred and removed from the approved list of
 contractors.
+
 (vi) I/ we certify that none of the partners / share holders / owners / Directors
 retired as an Engineer of Gazetted rank or as any Gazetted office employee
 of Engineering or Administrative duties. In the last two years. Further, it is

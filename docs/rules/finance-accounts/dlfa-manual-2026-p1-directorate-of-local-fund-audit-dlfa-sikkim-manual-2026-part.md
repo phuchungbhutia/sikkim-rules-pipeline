@@ -316,7 +316,9 @@ Requisitions for the production of documents must be made in Annexure 1 in dupli
 
 Notices requiring the personal appearance of a local authority employee must be made in Form I and sent through the Executive Authority.
 
-### Rule 10: Objection Statements {#rule-10} Objection statements must be returned by the local authority within the specified time, irrespective of whether all the audit objections have been fully answered or not.
+### Rule 10: Objection Statements {#rule-10}
+
+Objection statements must be returned by the local authority within the specified time, irrespective of whether all the audit objections have been fully answered or not.
 
 ### Rule 11: Reporting Fraud, Misappropriation, or Serious Irregularities {#rule-11}
 
@@ -339,7 +341,9 @@ Reconciliation: If the cash book balance differs from the bank passbook at year-
 
 Timeline: Accounts must be presented for audit within three (3) months from the close of the financial year.
 
-### Rule 15: Defective or Incomplete Accounts {#rule-15} If annual accounts are presented in a defective or incomplete manner, they shall be returned to the Executive Authority for rectification. They will only be deemed to have been presented for audit on the date they are received back after full rectification.
+### Rule 15: Defective or Incomplete Accounts {#rule-15}
+
+If annual accounts are presented in a defective or incomplete manner, they shall be returned to the Executive Authority for rectification. They will only be deemed to have been presented for audit on the date they are received back after full rectification.
 
 ### Rule 16: Issue of Audit Report {#rule-16}
 
@@ -359,9 +363,13 @@ The report must specifically highlight clear cases of loss on the payment side, 
 - Excess payments made.
 - Avoidable expenditure.
 
-### Rule 18: Action on the Report {#rule-18} On receipt of the audit report, the Executive Authority must remedy the defects or irregularities pointed out and send a rectification report to the auditor within three (3) months of receiving the report.
+### Rule 18: Action on the Report {#rule-18}
 
-### Rule 19: Consolidated Audit Report {#rule-19} The Director is required to compile a consolidated report of all accounts audited during the previous financial year. This report, containing major particulars to be brought to the Government's notice, must be submitted to the Government not later than 31st March every year.
+On receipt of the audit report, the Executive Authority must remedy the defects or irregularities pointed out and send a rectification report to the auditor within three (3) months of receiving the report.
+
+### Rule 19: Consolidated Audit Report {#rule-19}
+
+The Director is required to compile a consolidated report of all accounts audited during the previous financial year. This report, containing major particulars to be brought to the Government's notice, must be submitted to the Government not later than 31st March every year.
 
 ## Appendix III: Audit Forms and Formats {#appendix-III}
 
