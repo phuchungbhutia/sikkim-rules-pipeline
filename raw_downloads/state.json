@@ -59,12 +59,12 @@
       "link_text": "Sikkim Financial Rules, 2025",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "skipped",
       "drive_id": "1e_PbtLylVnmUkMpv0E-wdT4h6238Jd3KFKWbgRLNG9g",
       "drive_folder": "SFR 2025",
       "drive_slug": "sikkim financial rules 2025",
       "ocr_applied": false,
-      "review_notes": "DOCX is image-based (embedded scanned image(s), sparse selectable text); route via Docling MCP / OCR instead of the AI formatter."
+      "review_notes": "DOCX contains only title text (98 chars) and one non-text embedded image (OCR: 0 chars); no rule text present. SFR 2025 already archived from the Gazette source."
     },
     "https://docs.google.com/document/d/1VByBOtKB3MBHnfZt393HDuzKOm_PR7N5be2PPC1Lk3Y/edit": {
       "source_id": "google_drive",
@@ -414,11 +414,11 @@
       "link_text": "Local Audit Policy.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "skipped",
       "drive_id": "1mxTfo22lJmUCKmiCDPUhwjtpx9F3hie7",
       "drive_folder": "Manual/Other States",
       "drive_slug": "local audit policy",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Out of scope: Andhra Pradesh Government document (Manual/Other States folder, 702-page scan), not a Sikkim publication."
     },
     "https://drive.google.com/file/d/1wjSJ2udiAx7dH-OmDa5um03r0DjiDL3U/view": {
       "source_id": "google_drive",
@@ -621,11 +621,11 @@
       "link_text": "syllabus ssas promotion.doc",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "skipped",
       "drive_id": "0B-yqvfHwEiD7OWJRelNlZUdVaGs",
       "drive_folder": "Old Documents/htm",
       "drive_slug": "syllabus ssas promotion",
-      "review_notes": "Extraction failed: [WinError 2] The system cannot find the file specified"
+      "review_notes": "Legacy .doc with no Word/LibreOffice converter available on this machine; raw UTF-16 strings recover only a jumbled partial syllabus with opening section missing. Not archived rather than publish scrambled text."
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7T3lVbXZDVlpxcWc/view": {
       "source_id": "google_drive",
@@ -823,11 +823,12 @@
       "link_text": "sg_gpfforms.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "duplicate",
       "drive_id": "0B-yqvfHwEiD7ejBSOWtRM1hzMTA",
       "drive_folder": "Old Documents/pdf",
       "drive_slug": "sg gpfforms",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "duplicate_of": "https://drive.google.com/file/d/0B-yqvfHwEiD7UWc1Smh0X0t1Y2M/view"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7RXpkakhjWk1hTlE/view": {
       "source_id": "google_drive",
@@ -1043,11 +1044,12 @@
       "link_text": "Sikkim Government Service Rules GPF forms.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "duplicate",
       "drive_id": "0B-yqvfHwEiD7bmdPUmkwS08zaWs",
       "drive_folder": "Old Documents/pdf",
       "drive_slug": "sikkim government service rules gpf forms",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "duplicate_of": "https://drive.google.com/file/d/0B-yqvfHwEiD7UWc1Smh0X0t1Y2M/view"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7M29jQ3g4ak90LUk/view": {
       "source_id": "google_drive",
@@ -1058,11 +1060,12 @@
       "link_text": "Sikkim Government Service Rules GPF1.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "duplicate",
       "drive_id": "0B-yqvfHwEiD7M29jQ3g4ak90LUk",
       "drive_folder": "Old Documents/pdf",
       "drive_slug": "sikkim government service rules gpf1",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "duplicate_of": "https://drive.google.com/file/d/0B-yqvfHwEiD7Z3RUUUJzWnJTcGs/view"
     },
     "https://drive.google.com/file/d/0B-yqvfHwEiD7am5HQWd1YUgzOG8/view": {
       "source_id": "google_drive",
@@ -1175,11 +1178,14 @@
       "link_text": "CamScan_10-09-2026_14-20-27.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "done",
       "drive_id": "1z5MmGSNmy6ld7IS05Jblv64RcRbtE1Ax",
       "drive_folder": "Works",
       "drive_slug": "camscan 10 09 2026 14 20 27",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "extracted_path": "raw_downloads\\extracted\\google_drive__CamScan_10-09-2026_14-20-27.txt",
+      "ocr_applied": true,
+      "md_path": "docs/rules/works-procurement/dlp-2026-defect-liability-period-notification-2026.md"
     },
     "https://drive.google.com/file/d/1BgwzoIniAHsIBXmHF1_H08ZrgHfuo_DD/view": {
       "source_id": "google_drive",
@@ -1258,11 +1264,14 @@
       "link_text": "Pay-matrix-pdf-for-Sikkim-Government-employees.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "done",
       "drive_id": "1wJWAc3oWheIer9rSlD0poYVfkjouhjXn",
       "drive_folder": "Pay fixation",
       "drive_slug": "pay matrix pdf for sikkim government employees",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "extracted_path": "raw_downloads\\extracted\\google_drive__Pay-matrix-pdf-for-Sikkim-Government-employees.txt",
+      "ocr_applied": true,
+      "md_path": "docs/rules/finance-accounts/sgs-revpay-2018-the-sikkim-government-services-revised-pay-rules-2018.md"
     },
     "https://docs.google.com/document/d/1MRQn74UOeqwU_SaY8Ej2vDNdjvMndea6nIJOg39biy0/edit": {
       "source_id": "google_drive",
@@ -1443,11 +1452,14 @@
       "link_text": "PRI-Manual-05fd07b812e2817-70228684.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "needs_review",
+      "status": "done",
       "drive_id": "1fq5LEIEsW-qq6rKi3PUMatmAyY3aJ9UO",
       "drive_folder": "CAG",
       "drive_slug": "pri manual 05fd07b812e2817 70228684",
-      "review_notes": "Extracted text is nearly empty; requires manual OCR check."
+      "review_notes": "Extracted text is nearly empty; requires manual OCR check.",
+      "extracted_path": "raw_downloads\\extracted\\google_drive__PRI-Manual-05fd07b812e2817-70228684.txt",
+      "ocr_applied": true,
+      "md_path": "docs/rules/finance-accounts/pri-manual-05fd07b812e2817-70228684-manual-of-the-local-bodies-audit.md"
     },
     "https://drive.google.com/file/d/1U7VnzA_yJzJZvIXl-Vdr9hRxy0fDkPu7/view": {
       "source_id": "google_drive",
@@ -2865,6 +2877,78 @@
       "url": "https://drive.google.com/file/d/1jbn08oZgKgy2FfCVDnIXANgKui7Rs2gY/view",
       "file": "Sikkim Municipalities Act, 2007.pdf",
       "note": "Formatted to Markdown: act-2007-05-the-sikkim-municipalities-act-2007-part-i-preliminary.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7ejBSOWtRM1hzMTA/view",
+      "file": "sg_gpfforms.pdf",
+      "note": "Content duplicate of https://drive.google.com/file/d/0B-yqvfHwEiD7UWc1Smh0X0t1Y2M/view (not formatted separately)"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7bmdPUmkwS08zaWs/view",
+      "file": "Sikkim Government Service Rules GPF forms.pdf",
+      "note": "Content duplicate of https://drive.google.com/file/d/0B-yqvfHwEiD7UWc1Smh0X0t1Y2M/view (not formatted separately)"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "duplicate",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7M29jQ3g4ak90LUk/view",
+      "file": "Sikkim Government Service Rules GPF1.pdf",
+      "note": "Content duplicate of https://drive.google.com/file/d/0B-yqvfHwEiD7Z3RUUUJzWnJTcGs/view (not formatted separately)"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://docs.google.com/document/d/1e_PbtLylVnmUkMpv0E-wdT4h6238Jd3KFKWbgRLNG9g/edit",
+      "file": "Sikkim Financial Rules, 2025",
+      "note": "Skipped: DOCX contains only title text (98 chars) and one non-text embedded image (OCR: 0 chars); no rule text present. SFR 2025 already archived from the Gazette source."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1mxTfo22lJmUCKmiCDPUhwjtpx9F3hie7/view",
+      "file": "Local Audit Policy.pdf",
+      "note": "Skipped: Out of scope: Andhra Pradesh Government document (Manual/Other States folder, 702-page scan), not a Sikkim publication."
+    },
+    {
+      "date": "2026-12-18",
+      "action": "skip",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7OWJRelNlZUdVaGs/view",
+      "file": "syllabus ssas promotion.doc",
+      "note": "Skipped: Legacy .doc with no Word/LibreOffice converter available on this machine; raw UTF-16 strings recover only a jumbled partial syllabus with opening section missing. Not archived rather than publish scrambled text."
+    },
+    {
+      "date": "2026-12-19",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1z5MmGSNmy6ld7IS05Jblv64RcRbtE1Ax/view",
+      "file": "CamScan_10-09-2026_14-20-27.pdf",
+      "note": "Formatted to Markdown: dlp-2026-defect-liability-period-notification-2026.md"
+    },
+    {
+      "date": "2026-12-19",
+      "action": "formatted",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1wJWAc3oWheIer9rSlD0poYVfkjouhjXn/view",
+      "file": "sgs-revpay-2018-the-sikkim-government-services-revised-pay-rules-2018.md",
+      "note": "AI formatted (gemini): sgs-revpay-2018-the-sikkim-government-services-revised-pay-rules-2018.md"
+    },
+    {
+      "date": "2026-12-19",
+      "action": "formatted",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1fq5LEIEsW-qq6rKi3PUMatmAyY3aJ9UO/view",
+      "file": "pri-manual-05fd07b812e2817-70228684-manual-of-the-local-bodies-audit.md",
+      "note": "AI formatted (gemini): pri-manual-05fd07b812e2817-70228684-manual-of-the-local-bodies-audit.md"
     }
   ]
 }

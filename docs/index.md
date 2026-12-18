@@ -28,10 +28,12 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 | [The Tamil Nadu Local Fund Audit Department Manual Volume – II](rules/finance-accounts/lfa-tn-manual-v2-the-tamil-nadu-local-fund-audit-department-manual-volume-ii.md) | `LFA-TN-MANUAL-V2` | Finance, Accounts & Audit | Manual | `Active` | - | `central-india` `manual` `audit` `local-bodies` |
 | [Model Accounting System for Panchayats (Formats, Guidelines and List of Codes) - Part 1](rules/finance-accounts/mas-pr-2009-pt1-model-accounting-system-for-panchayats-formats-guidelines-an.md) | `MAS-PR-2009-PT1` | Finance, Accounts & Audit | manual | `active` | 2010-04-01 | `central-india` `code` `manual` `financial-rules` |
 | [Notification No. 29/Fin/SSAS regarding Limited Departmental Competitive Examination for Sikkim Subordinate Accounts Service](rules/finance-accounts/no-29-fin-ssas-notification-no-29-fin-ssas-regarding-limited-departmental-c.md) | `No. 29/Fin/SSAS` | Finance, Accounts & Audit | notification | `active` | 2013-12-26 | `sikkim` `service-conditions` `audit` `circular` |
+| [Manual of the Local Bodies Audit](rules/finance-accounts/pri-manual-05fd07b812e2817-70228684-manual-of-the-local-bodies-audit.md) | `PRI-Manual-05fd07b812e2817-70228684` | Finance, Accounts & Audit | manual | `active` | - | `sikkim` `central-india` `base-rule` `audit` |
 | [Sikkim Financial Rules, 1979](rules/finance-accounts/sfr-1979-sikkim-financial-rules-1979.md) | `SFR-1979` | Finance, Accounts & Audit | Base Rule | `Superseded` | - | `sikkim` `base-rule` `financial-rules` `superseded` |
 | [Sikkim Financial Rules, 2025](rules/finance-accounts/sfr-2025-sikkim-financial-rules-2025.md) | `SFR-2025` | Finance, Accounts & Audit | Base Rule | `Active` | 2025-04-01 | `sikkim` `base-rule` `gazette` `financial-rules` |
 | [The Sikkim Financial (Amendment) Rules, 2013](rules/finance-accounts/sfr-amend-2013-sikkim-financial-amendment-rules-2013.md) | `SFR-AMEND-2013` | Finance, Accounts & Audit | Amendment | `Active` | 2013-02-21 | `sikkim` `amendment` `financial-rules` `delegation-of-powers` |
 | [The Sikkim Financial (Amendment) Rules, 2026](rules/finance-accounts/sfr-amend-2026-sikkim-financial-amendment-rules-2026.md) | `SFR-AMEND-2026` | Finance, Accounts & Audit | Amendment | `Active` | 2026-09-05 | `sikkim` `amendment` `gazette` `financial-rules` |
+| [The Sikkim Government Services (Revised Pay) Rules, 2018](rules/finance-accounts/sgs-revpay-2018-the-sikkim-government-services-revised-pay-rules-2018.md) | `SGS-RevPay-2018` | Finance, Accounts & Audit | rules | `active` | 2016-01-01 | `sikkim` `base-rule` `gazette` `financial-rules` |
 | [Sikkim Government Services (Revised Pay) Rules, 2018 — Complete Pay Matrix (Part-A)](rules/finance-accounts/sgs-rp-2018-matrix-sikkim-government-services-revised-pay-rules-2018-complete-p.md) | `SGS-RP-2018-MATRIX` | Finance, Accounts & Audit | rules | `active` | 2016-01-01 | `sikkim` `base-rule` `financial-rules` `active` |
 | [Sikkim Government Services (Revised Pay) Rules, 2018](rules/finance-accounts/sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md) | `SGS-RP-2018` | Finance, Accounts & Audit | Base Rule | `Active` | 2016-01-01 | `sikkim` `base-rule` `gazette` `contains-tables` |
 | [Sikkim Government Vehicle Procurement and Maintenance Rules, 2025](rules/finance-accounts/sgvpm-2025-sikkim-government-vehicle-procurement-and-maintenance-rules-2025.md) | `SGVPM-2025` | Finance, Accounts & Audit | Base Rule | `Active` | 2025-07-24 | `sikkim` `base-rule` `gazette` `financial-rules` |
@@ -64,6 +66,7 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 | [The Sikkim Public Service Commission (Exemption from Consultation) Regulations, 1986](rules/service-personnel/spsc-exc-1986-sikkim-public-service-commission-exemption-from-consultation-regulations-1986.md) | `SPSC-EXC-1986` | Service, Conduct & Personnel | Base Rule | `Active` | - | `sikkim` `base-rule` `service-conditions` `discipline-appeal` |
 | [CPWD Works Manual, 2007](rules/works-procurement/cpwd-wm-2007-cpwd-works-manual.md) | `CPWD-WM-2007` | Public Works, Engineering & Procurement | Manual | `Active` | 2007-12-31 | `central-india` `manual` `works` `procurement` |
 | [CPWD Works Manual 2024](rules/works-procurement/cpwd-wm-2024-cpwd-works-manual-2024.md) | `CPWD-WM-2024` | Public Works, Engineering & Procurement | Manual | `Active` | 2024-07-01 | `central-india` `manual` `works` `procurement` |
+| [Defect Liability Period (DLP) for all types of Civil engineering works in the State Government Departments](rules/works-procurement/dlp-2026-defect-liability-period-notification-2026.md) | `DLP-2026` | Public Works, Engineering & Procurement | Office Memo | `Active` | 2026-09-10 | `sikkim` `circular` `procurement` `works` |
 | [Sikkim Public Works Code, 2009](rules/works-procurement/spwc-2009-sikkim-public-works-code-2009.md) | `SPWC-2009` | Public Works, Engineering & Procurement | Code | `Active` | - | `sikkim` `base-rule` `code` `works` |
 | [Sikkim Public Works Manual, 2009](rules/works-procurement/spwd-manual-2009-sikkim-public-works-manual-2009.md) | `SPWD-2009` | Public Works, Engineering & Procurement | Manual | `Active` | - | `sikkim` `base-rule` `manual` `works` |
 
@@ -84,6 +87,7 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 | [CPWD Works Manual 2024](rules/works-procurement/cpwd-wm-2024-cpwd-works-manual-2024.md) | `CPWD-WM-2024` | *(None recorded)* |
 | [Central Secretariat Manual of Office Procedure (Fourteen Edition - Part 1)](rules/service-personnel/csmop-2015-p1-central-secretariat-manual-of-office-procedure-fourteen-edit.md) | `CSMOP-2015-P1` | *(None recorded)* |
 | [Directorate of Local Fund Audit (DLFA) Sikkim - Manual 2026 (Part 1 of 5)](rules/finance-accounts/dlfa-manual-2026-p1-directorate-of-local-fund-audit-dlfa-sikkim-manual-2026-part.md) | `DLFA-MANUAL-2026-P1` | *(None recorded)* |
+| [Defect Liability Period (DLP) for all types of Civil engineering works in the State Government Departments](rules/works-procurement/dlp-2026-defect-liability-period-notification-2026.md) | `DLP-2026` | *(None recorded)* |
 | [Fixation of Pay on Promotion under Sikkim Government Revised Pay Rules, 2018](rules/finance-accounts/fix-2018-r12-fixation-of-pay-on-promotion-under-sikkim-government-revised.md) | `FIX-2018-R12` | *(None recorded)* |
 | [The Sikkim Fiscal Responsibility and Budget Management Act, 2010](rules/finance-accounts/frbm-act-2010-the-sikkim-fiscal-responsibility-and-budget-management-act-2010.md) | `FRBM-ACT-2010` | *(None recorded)* |
 | [Sikkim Fiscal Responsibility and Budget Management (Amendment) Act, 2011](rules/finance-accounts/frbm-amend-2011-sikkim-fiscal-responsibility-and-budget-management-amendment.md) | `FRBM-AMEND-2011` | *(None recorded)* |
@@ -99,6 +103,7 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 | [Notification No. 29/Fin/SSAS regarding Limited Departmental Competitive Examination for Sikkim Subordinate Accounts Service](rules/finance-accounts/no-29-fin-ssas-notification-no-29-fin-ssas-regarding-limited-departmental-c.md) | `No. 29/Fin/SSAS` | *(None recorded)* |
 | [Outside Audit Department (OAD) Manual (Second Edition, 2018)](rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md) | `OAD-MANUAL-2018` | *(None recorded)* |
 | [The Odisha Local Fund Audit Manual](rules/central-govt-reference/olfam-2014-the-odisha-local-fund-audit-manual.md) | `OLFAM-2014` | *(None recorded)* |
+| [Manual of the Local Bodies Audit](rules/finance-accounts/pri-manual-05fd07b812e2817-70228684-manual-of-the-local-bodies-audit.md) | `PRI-Manual-05fd07b812e2817-70228684` | *(None recorded)* |
 | [Sikkim Financial Rules, 1979](rules/finance-accounts/sfr-1979-sikkim-financial-rules-1979.md) | `SFR-1979` | [The Sikkim Financial (Amendment) Rules, 2013](rules/finance-accounts/sfr-amend-2013-sikkim-financial-amendment-rules-2013.md) (`17(1)/FIN/ACCTS/23`, 2013-02-21) |
 | [Sikkim Financial Rules, 2025](rules/finance-accounts/sfr-2025-sikkim-financial-rules-2025.md) | `SFR-2025` | [The Sikkim Financial (Amendment) Rules, 2026](rules/finance-accounts/sfr-amend-2026-sikkim-financial-amendment-rules-2026.md) (`No. 07/FIN/ADM (Gazette No. 412)`, 2026-09-05) |
 | [Sikkim Government Servant's Conduct Rules, 1981](rules/service-personnel/sg-conductrules-1981-sikkim-government-servants-conduct-rules-1981.md) | `SG-CONDUCT-1981` | *(None recorded)* |
@@ -115,6 +120,7 @@ Consolidated, searchable Markdown archive of official rules, codes, manuals, and
 | [Sikkim Government Services (Revised Pay) Rules, 2009](rules/pension-benefits/sgs-rp-2009-sikkim-government-services-revised-pay-rules-2009.md) | `SGS-RP-2009` | *(None recorded)* |
 | [Sikkim Government Services (Revised Pay) Rules, 2018](rules/finance-accounts/sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md) | `SGS-RP-2018` | *(None recorded)* |
 | [Sikkim Government Services (Revised Pay) Rules, 2018 — Complete Pay Matrix (Part-A)](rules/finance-accounts/sgs-rp-2018-matrix-sikkim-government-services-revised-pay-rules-2018-complete-p.md) | `SGS-RP-2018-MATRIX` | *(None recorded)* |
+| [The Sikkim Government Services (Revised Pay) Rules, 2018](rules/finance-accounts/sgs-revpay-2018-the-sikkim-government-services-revised-pay-rules-2018.md) | `SGS-RevPay-2018` | *(None recorded)* |
 | [Sikkim Government Vehicle Procurement and Maintenance Rules, 2025](rules/finance-accounts/sgvpm-2025-sikkim-government-vehicle-procurement-and-maintenance-rules-2025.md) | `SGVPM-2025` | *(None recorded)* |
 | [Sikkim Panchayat (Financial) Rules, 1990 & Sikkim Zilla Panchayat (Financial) Rules, 1991](rules/finance-accounts/sikkim-panchayat-fin-1990-sikkim-panchayat-financial-rules-1990-sikkim-zilla-panchayat.md) | `SIKKIM-PANCHAYAT-FIN-1990` | *(None recorded)* |
 | [The Sikkim Municipal Financial Rules, 2018](rules/local-bodies-rti/smfr-2018-the-sikkim-municipal-financial-rules-2018.md) | `SMFR-2018` | *(None recorded)* |
@@ -157,10 +163,12 @@ rules/
 │   ├── lfa-tn-manual-v2-the-tamil-nadu-local-fund-audit-department-manual-volume-ii.md
 │   ├── mas-pr-2009-pt1-model-accounting-system-for-panchayats-formats-guidelines-an.md
 │   ├── no-29-fin-ssas-notification-no-29-fin-ssas-regarding-limited-departmental-c.md
+│   ├── pri-manual-05fd07b812e2817-70228684-manual-of-the-local-bodies-audit.md
 │   ├── sfr-1979-sikkim-financial-rules-1979.md
 │   ├── sfr-2025-sikkim-financial-rules-2025.md
 │   ├── sfr-amend-2013-sikkim-financial-amendment-rules-2013.md
 │   ├── sfr-amend-2026-sikkim-financial-amendment-rules-2026.md
+│   ├── sgs-revpay-2018-the-sikkim-government-services-revised-pay-rules-2018.md
 │   ├── sgs-rp-2018-matrix-sikkim-government-services-revised-pay-rules-2018-complete-p.md
 │   ├── sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md
 │   ├── sgvpm-2025-sikkim-government-vehicle-procurement-and-maintenance-rules-2025.md
@@ -198,6 +206,7 @@ rules/
 └── works-procurement
     ├── cpwd-wm-2007-cpwd-works-manual.md
     ├── cpwd-wm-2024-cpwd-works-manual-2024.md
+    ├── dlp-2026-defect-liability-period-notification-2026.md
     ├── spwc-2009-sikkim-public-works-code-2009.md
     └── spwd-manual-2009-sikkim-public-works-manual-2009.md
 ```

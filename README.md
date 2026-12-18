@@ -41,7 +41,7 @@ Government rules are scattered across Drive folders, gazette scans and departmen
 - **Validate** deterministically (frontmatter, taxonomy whitelist, `<details>` balance, orphaned amendments, US-spelling warnings).
 - **Index** the result into a master index, amendment matrix, category/tag indexes, changelog and `llms.txt`, and **publish** it as a static site.
 
-The archive currently holds 60 formatted rule documents across six categories (plus duplicates and skipped fragments recorded in the registry).
+The archive currently holds 63 formatted rule documents across six categories (plus duplicates and skipped fragments recorded in the registry).
 
 ## Features
 
