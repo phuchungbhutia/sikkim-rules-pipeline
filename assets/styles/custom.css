@@ -22,17 +22,24 @@
   margin-left: 0.3rem;
 }
 
-.book-download {
+/* Floating action bar pinned to the bottom of the viewport. */
+.book-floating-actions {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 300;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem;
-  margin: 1.6rem 0 0.6rem;
-  padding-top: 0.8rem;
-  border-top: 1px solid var(--gray-200);
+  gap: 0.35rem;
+  padding: 0.4rem;
+  background: var(--body-background, #fff);
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 999px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
 }
-.book-download-label { font-size: 0.8rem; opacity: 0.7; margin-right: 0.2rem; }
-.book-download .book-btn { margin: 0; }
+.book-floating-actions .book-btn { margin: 0; white-space: nowrap; }
+.book-floating-actions .book-go-top { font-weight: 700; }
 
-.book-go-top-row { display: flex; justify-content: flex-end; margin: 0.6rem 0 1.2rem; }
-.book-go-top { margin: 0; }
+@media print {
+  .book-floating-actions { display: none; }
+}

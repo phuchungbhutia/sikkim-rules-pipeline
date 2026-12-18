@@ -1,13 +1,10 @@
-{{/* Download row (MD / PDF / HTM) and Go to top, shown at the end of every page. */}}
-{{ with .File }}
-  {{ $rel := replace .Path "\\" "/" }}
-  <div class="book-download">
-    <span class="book-download-label">Download:</span>
-    <a class="book-btn" href="{{ printf "original/%s" $rel | relURL }}" download>MD</a>
+{{/* Floating action bar: download (MD / PDF / HTM) and Go to top. */}}
+<div class="book-floating-actions" role="toolbar" aria-label="Page actions">
+  {{ with .File }}
+    {{ $rel := replace .Path "\\" "/" }}
+    <a class="book-btn" href="{{ printf "original/%s" $rel | relURL }}" download title="Download this page as Markdown">MD</a>
     <a class="book-btn" href="#" onclick="window.print();return false;" title="Print or save as PDF">PDF</a>
     <a class="book-btn" href="{{ $.Permalink }}" download title="Download this page as HTML">HTM</a>
-  </div>
-{{ end }}
-<div class="book-go-top-row">
-  <a class="book-btn book-go-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">&uarr; Go to top</a>
+  {{ end }}
+  <a class="book-btn book-go-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" title="Go to top" aria-label="Go to top">&uarr;</a>
 </div>
