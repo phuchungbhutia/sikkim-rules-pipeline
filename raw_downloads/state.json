@@ -1174,12 +1174,13 @@
       "link_text": "spwd code.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1BgwzoIniAHsIBXmHF1_H08ZrgHfuo_DD",
       "drive_folder": "Works",
       "drive_slug": "spwd code",
       "extracted_path": "raw_downloads\\extracted\\google_drive__spwd code.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/works-procurement/spwc-2009-sikkim-public-works-code-2009.md"
     },
     "https://drive.google.com/file/d/1Rr5zB1DU9h0fcrLIc_NdnBSO3JyweM1u/view": {
       "source_id": "google_drive",
@@ -2619,6 +2620,14 @@
       "url": "https://docs.google.com/document/d/1MRQn74UOeqwU_SaY8Ej2vDNdjvMndea6nIJOg39biy0/edit",
       "file": "SIKKIM  GOVERNMENT EXTRAORDINARY GAZETTEPUBLISHED  BY  AUTHORITY",
       "note": "Formatted to Markdown: sgs-rp-2018-sikkim-government-services-revised-pay-rules-2018.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1BgwzoIniAHsIBXmHF1_H08ZrgHfuo_DD/view",
+      "file": "spwd code.pdf",
+      "note": "Formatted to Markdown: spwc-2009-sikkim-public-works-code-2009.md"
     }
   ]
 }
