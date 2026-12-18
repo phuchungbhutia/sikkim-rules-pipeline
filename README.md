@@ -2,7 +2,7 @@
 
 A version-controlled, searchable Markdown archive of Government of Sikkim rules and core Central Government of India reference rules, with a reproducible ingestion, formatting and validation pipeline.
 
-The archive collects statutory rules, codes, manuals, gazettes and amendments (SFR, SGSR, SPWD Code & Manual, LFA Act & Rules, GFR, FR & SR, CCS Rules, CGA manuals and more) as verbatim British English Markdown with strict YAML frontmatter, controlled taxonomy, inline amendment markers and automated index generation. The same source tree is published both as a MkDocs Material site and as a Hugo/Geekdoc site on GitHub Pages.
+The archive collects statutory rules, codes, manuals, gazettes and amendments (SFR, SGSR, SPWD Code & Manual, LFA Act & Rules, GFR, FR & SR, CCS Rules, CGA manuals and more) as verbatim British English Markdown with strict YAML frontmatter, controlled taxonomy, inline amendment markers and automated index generation. The same source tree is published as a Hugo site (pure `hugo-book` base theme) on GitHub Pages; a MkDocs Material configuration is retained as an alternate static build.
 
 [![Validate archive](https://github.com/phuchungbhutia/sikkim-rules-pipeline/actions/workflows/validate.yml/badge.svg)](https://github.com/phuchungbhutia/sikkim-rules-pipeline/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -41,18 +41,19 @@ Government rules are scattered across Drive folders, gazette scans and departmen
 - **Validate** deterministically (frontmatter, taxonomy whitelist, `<details>` balance, orphaned amendments, US-spelling warnings).
 - **Index** the result into a master index, amendment matrix, category/tag indexes, changelog and `llms.txt`, and **publish** it as a static site.
 
-The archive currently holds 50+ formatted rule documents across six categories.
+The archive currently holds 60 formatted rule documents across six categories (plus duplicates and skipped fragments recorded in the registry).
 
 ## Features
 
-- **Six-stage pipeline** (`scripts/00`–`07`) from Drive inventory to published site.
+- **Six-stage pipeline** (`scripts/00`–`08`) from Drive inventory to published site.
+- **Deterministic post-processing** (`scripts/08_postprocess.py`, run automatically after every format/save and sweepable over the archive): strips TOC page numbers, splits inline enumerations and notes onto their own blocks, splits headings merged with body text, and removes duplicate mid-document attribution footers left by chunked formatting. Flattened-table and residual-enumeration lints are reported for follow-up.
 - **Content deduplication** at three levels: exact bytes (`previous_urls`), same title in another format (`drive_duplicates.json`), and same document under a different name (`duplicate_of` in `state.json`).
 - **Verbatim formatting contract** (`config/ai_prompts.md`, `FORMATTING_BRIEF.md`): no summarising, no truncation, British spellings preserved, tables preserved and stitched across pages, only unmistakable OCR errors fixed.
 - **Dual amendment handling**: amendments are separate files linked via `amends`; the base rule gets `★` markers and `<details>` blocks with the previous text.
 - **Controlled taxonomy** (`config/taxonomy.yaml`): 6 categories and ~40 tags; the validator hard-fails on anything outside the whitelist.
 - **Deterministic QA gate** (`scripts/05_validate.py`) and **deterministic indexing** (`scripts/04_build_index.py`).
 - **Interactive ingestion UI** (`scripts/app_ingest.py`, Gradio): Scan → Preview → Edit → Approve & Save.
-- **Two static sites from one source**: MkDocs Material (`mkdocs.yml`) and Hugo + Geekdoc (`hugo.yaml`).
+- **Two static sites from one source**: Hugo + `hugo-book` (`hugo.yaml`, the live GitHub Pages site) and MkDocs Material (`mkdocs.yml`, alternate build).
 - **CI/CD**: validation on every push, Hugo deployment to GitHub Pages on `main`.
 
 ## Tech stack
@@ -65,7 +66,7 @@ The archive currently holds 50+ formatted rule documents across six categories.
 | Formatting | Any agent/LLM following `config/ai_prompts.md`, or `google-genai` (Gemini) via `scripts/03_ai_formatter.py` |
 | Validation | `PyYAML` + regex checks (`scripts/05_validate.py`) |
 | Indexing | Python → `index.md`, `categories.md`, `tags.md`, `changelog.md`, `llms.txt` |
-| Sites | MkDocs Material 9.x; Hugo 0.172 + Geekdoc theme |
+| Sites | Hugo 0.172 + `hugo-book` theme (live); MkDocs Material 9.x (alternate) |
 | UI | Gradio |
 | CI/CD | GitHub Actions → GitHub Pages |
 
@@ -97,13 +98,14 @@ sikkim-rules-pipeline/
 │   ├── 05_validate.py         # Deterministic QA gate (hard-fails on errors)
 │   ├── 06_repair_archive.py   # Quarantine malformed rule files, reset their registry entries
 │   ├── 07_hugo_stage.py       # Stage docs/ into hugo/content/ with rewritten links
+│   ├── 08_postprocess.py      # Deterministic cleanup/lint of formatted Markdown (auto-run after formatting)
 │   ├── app_ingest.py          # Gradio UI: Scan -> Preview -> Edit -> Approve & Save
 │   ├── mark_document.py       # Mark a document done/duplicate/skipped in state.json
 │   └── test_pipeline.py       # Self-check: config, syntax, validator, index builder
 ├── templates/                  # rule-page.md, credits.md, mkdocs.yml, civic.css
-├── themes/hugo-geekdoc/        # Geekdoc theme (git submodule, pinned)
+├── themes/hugo-book/           # hugo-book theme (vendored in-tree, no submodule)
 ├── raw_downloads/              # Git-ignored binaries; state.json IS tracked
-├── hugo.yaml                   # Hugo/Geekdoc configuration
+├── hugo.yaml                   # Hugo/hugo-book configuration
 ├── mkdocs.yml                  # MkDocs Material configuration
 ├── FORMATTING_BRIEF.md         # The formatting contract for human/agent workers
 ├── SKILL.md                    # Operating contract of the pipeline
@@ -115,7 +117,7 @@ sikkim-rules-pipeline/
 ## Prerequisites
 
 - **Python 3.11+** (tested on 3.12).
-- **Hugo 0.172** (standard build; the Geekdoc theme is a git submodule: clone with `--recurse-submodules`).
+- **Hugo 0.172** (standard build; the `hugo-book` theme is vendored under `themes/`, so a plain clone works — no submodules).
 - Optional, only for scanned/legacy sources: **Tesseract OCR** (`pytesseract`), **Pandoc** (legacy `.doc`).
 - One of the two site stacks if you want to publish: Hugo (GitHub Pages workflow) or MkDocs Material.
 
@@ -158,11 +160,13 @@ python scripts/app_ingest.py    # http://127.0.0.1:7860
    $env:GEMINI_API_KEY = "<your key>"
    python scripts/03_ai_formatter.py --backend gemini --max-chars 120000
    ```
-5. **Validate** (hard gate) and rebuild the index:
+5. **Post-process, validate** (hard gate) and rebuild the index:
    ```powershell
+   python scripts/08_postprocess.py --fix
    python scripts/05_validate.py
    python scripts/04_build_index.py
    ```
+   (`08_postprocess.py` already runs automatically on each newly formatted document; the manual sweep applies its fixes archive-wide.)
 6. **Publish**: push to `main`; the `pages.yml` workflow stages the content, builds Hugo and deploys to GitHub Pages.
 
 ## Scripts reference
@@ -178,6 +182,7 @@ python scripts/app_ingest.py    # http://127.0.0.1:7860
 | `05_validate.py` | QA gate | `docs/rules/**`, `taxonomy.yaml` | exit code 1 on any error |
 | `06_repair_archive.py` | Quarantine malformed outputs | `docs/rules/**`, `state.json` | moved files in `raw_downloads/quarantine/`, reset entries |
 | `07_hugo_stage.py` | Stage content for Hugo | `docs/**/*.md` | `hugo/content/**`, `hugo/static/llms.txt` |
+| `08_postprocess.py` | Deterministic cleanup + lint of formatted Markdown | `docs/rules/**/*.md` | rewritten files (`--fix`) or lint report |
 | `app_ingest.py` | Interactive preview UI | pasted text / uploaded file / URL | approved rule files, `state.json` |
 | `mark_document.py` | Registry helper | action + URL + path | updated `state.json` + changelog entry |
 | `test_pipeline.py` | Self-check | repo | pass/fail report |
@@ -197,13 +202,13 @@ Commit convention: `feat:`, `fix:`, `docs:`, `chore:`, imperative subject, one l
 - **Add one rule from Drive**: `01_drive_ingest.py --folder "LFA Act & Rules"` → `02_extractor.py` → format with `app_ingest.py` → `05_validate.py` → `04_build_index.py`.
 - **Audit a new amendment**: format the amendment as its own file with `amends: <BASE-CODE>`; the Amendment Matrix groups it under the parent automatically.
 - **Check for duplicates before formatting**: inspect `raw_downloads/drive_duplicates.json` and compare the first 300 characters of a candidate with `docs/rules/`.
-- **Publish the site**: push to `main`; the Pages workflow deploys the Geekdoc site.
+- **Publish the site**: push to `main`; the Pages workflow deploys the Hugo (hugo-book) site.
 
 ## Resources
 
 - Sikkim Government: <https://www.sikkim.gov.in/> · Finance (FRED): <http://www.sikkimfred.gov.in/>
 - Central reference: GFR 2017 (DoE) <https://doe.gov.in/>, CGA <https://cga.nic.in/>, DoPT <https://dopt.gov.in/>
-- MkDocs Material: <https://squidfunk.github.io/mkdocs-material/> · Hugo: <https://gohugo.io/> · Geekdoc: <https://geekdocs.de/>
+- MkDocs Material: <https://squidfunk.github.io/mkdocs-material/> · Hugo: <https://gohugo.io/> · hugo-book theme: <https://github.com/alex-shpak/hugo-book>
 - Troubleshooting notes: [troubleshoot.md](troubleshoot.md)
 
 ## GitHub stats
@@ -232,7 +237,7 @@ Maintainer: [@phuchungbhutia](https://github.com/phuchungbhutia) · Open an [iss
 
 - Government of Sikkim departments (Finance, Law, Establishment, Local Fund Audit, Roads & Bridges) whose published rules form the archive.
 - Central Government of India sources (GFR, CGA, DoPT manuals).
-- MkDocs Material, Hugo and the Geekdoc theme by thegeeklab.
+- MkDocs Material, Hugo and the hugo-book theme by alex-shpak.
 
 ## Self-assessment
 
@@ -247,7 +252,7 @@ Maintainer: [@phuchungbhutia](https://github.com/phuchungbhutia) · Open an [iss
 - [x] Features naming the implementing scripts
 - [x] Tech stack table
 - [x] Annotated project tree (generated dirs marked)
-- [x] Prerequisites (Python, Hugo + submodule, optional Tesseract/Pandoc)
+- [x] Prerequisites (Python, Hugo with vendored hugo-book theme, optional Tesseract/Pandoc)
 - [x] Quick start with real commands
 - [x] Numbered deployment workflow
 - [x] Scripts reference table

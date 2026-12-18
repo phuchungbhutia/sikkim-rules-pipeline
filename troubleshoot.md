@@ -81,12 +81,32 @@ Grouped by area. Add an entry whenever a problem costs more than 15 minutes.
 **Cause:** `core.autocrlf` on Windows.
 **Fix:** Commit a `.gitattributes` normalizing text to LF (and `.ps1` to CRLF).
 
+### 4.6 Chunk-assembled documents: duplicate footers, missing parts
+**Problem:** The Sikkim Municipalities Act file was assembled from ~17 independently formatted chunks: 15 `## References & Source Attribution` footers mid-document, sections out of order, and only ~40% of the Act present (54 of 390 section starts).
+**Cause:** Parallel workers each formatted a slice with its own footer, and the slices were concatenated without a coverage check.
+**Fix:** (1) Safety net: `08_postprocess.py` `dedupe_footers()` keeps only the final attribution footer and drops earlier ones (16 removed archive-wide). (2) Real fix: rebuild in one coherent sequential pass from the clean extracted text and verify coverage (heading count per section number). Never assemble independently formatted chunks into one rule file.
+
+### 4.7 PDF margin titles cropped at the page edge
+**Problem:** From section ~163 on, the Act's margin section titles are physically cropped in the PDF (left column cut off): fragments like `tice of stoppage of water-` / `pply.`, `ovision for fire hydrants.`, and `ansitory provision.` precede the section-number line.
+**Cause:** The Gazette PDF page crop truncates the left margin column; only suffixes of the titles survive in the text layer.
+**Fix:** Reconstruct deterministically: Contents titles where available (sections 1–162); otherwise complete the fragment (suffix/fragment token matching against known title vocabulary, suffix-validation against titles from earlier drafts, then a reviewed manual-completion table). Verify ambiguous cases (e.g. `arge.` = *charge.* vs *charges.*) against rendered PDF pages and body context. Some titles are absent entirely in the source (section 216) — mark them explicitly instead of inventing text.
+
 ## Registry & state
 
 ### 6.1 Concurrent writers lose `state.json` updates
 **Problem:** Updating the registry while a formatter run was writing it risked lost entries.
 **Cause:** Read-modify-write with no locking.
 **Fix:** Serialize registry updates: never mark documents while a formatting run is active; do the marks after it finishes (or in a separate script the run does not use).
+
+### 6.2 Hash-identical mirrors at other portals
+**Problem:** The SFC portal PDF (`sfc.sikkim.gov.in/otherdoc/...pdf`) looked like a new download, but was byte-identical to the Drive copy of the Municipalities Act.
+**Cause:** Government portals re-host the same Gazette PDFs that circulate on Drive.
+**Fix:** Compare SHA-256 before extracting/formatting anything from a new URL. Equal hash ⇒ register as `duplicate_of` the canonical entry (with its own `local_path`/`extracted_path` kept for provenance); never reformat the same bytes twice.
+
+### 6.3 Pseudo-edits that never executed
+**Problem:** Several `08_postprocess.py` edits were drafted as text but never actually applied — the script silently lacked the new `dedupe_footers` logic while reports claimed otherwise.
+**Cause:** Tool-call-shaped text in a message is not a tool call; nothing ran.
+**Fix:** After every edit, verify it landed (`grep`/`Select-String` for the new symbol) before running the sweep. Treat unverified edits as not done.
 
 ---
 

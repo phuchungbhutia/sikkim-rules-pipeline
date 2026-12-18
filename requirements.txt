@@ -8,3 +8,5 @@ markdownify>=0.13.0
 google-genai>=0.3.0
 mkdocs-material>=9.5.0
 gradio>=4.44.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
