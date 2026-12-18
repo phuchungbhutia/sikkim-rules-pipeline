@@ -1395,12 +1395,13 @@
       "link_text": "OAD-Manual-05fd07b2e69b242-03032691.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1DhuokdSX3cngTBbC6f2E555EbhH3T8mv",
       "drive_folder": "CAG",
       "drive_slug": "oad manual 05fd07b2e69b242 03032691",
       "extracted_path": "raw_downloads\\extracted\\google_drive__OAD-Manual-05fd07b2e69b242-03032691.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/oad-manual-2018-outside-audit-department-oad-manual.md"
     },
     "https://drive.google.com/file/d/1jKq-hV7fos04ol_-L2OYj0daiSCvlHzQ/view": {
       "source_id": "google_drive",
@@ -2682,6 +2683,14 @@
       "url": "https://drive.google.com/file/d/1mqSpdllyXqC3PXprqx3O0tXj4uvSLRUy/view",
       "file": "phuchung sir manual.docx",
       "note": "Formatted to Markdown: lfa-manual-2019-manual-of-instructions-for-audit-of-local-bodies-sikkim.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1DhuokdSX3cngTBbC6f2E555EbhH3T8mv/view",
+      "file": "OAD-Manual-05fd07b2e69b242-03032691.pdf",
+      "note": "Formatted to Markdown: oad-manual-2018-outside-audit-department-oad-manual.md"
     }
   ]
 }
