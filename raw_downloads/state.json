@@ -1357,12 +1357,13 @@
       "link_text": "Guidelines-on-Data-Analytics-book-05de4f7fd52e565-67820093.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1XxRH7rHtI8oqW397ZsATMtXIMHXnR1oj",
       "drive_folder": "CAG",
       "drive_slug": "guidelines on data analytics book 05de4f7fd52e565 67820093",
       "extracted_path": "raw_downloads\\extracted\\google_drive__Guidelines-on-Data-Analytics-book-05de4f7fd52e565-67820093.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/central-govt-reference/cag-dag-2017-guidelines-on-data-analytics.md"
     },
     "https://drive.google.com/file/d/1yVmhI4sGptOw77_MUVuaG_rv4szJjbOp/view": {
       "source_id": "google_drive",
@@ -2808,6 +2809,14 @@
       "url": "https://drive.google.com/file/d/1pF73GcF5s51itX9F9QtDiCXTNzFdQcNv/view",
       "file": "NMAM-ER.pdf",
       "note": "Formatted to Markdown: nmam-er-2007-national-municipal-accounting-training-manual-for-elected-representatives-and-top-management.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1XxRH7rHtI8oqW397ZsATMtXIMHXnR1oj/view",
+      "file": "Guidelines-on-Data-Analytics-book-05de4f7fd52e565-67820093.pdf",
+      "note": "Formatted to Markdown: cag-dag-2017-guidelines-on-data-analytics.md"
     }
   ]
 }
