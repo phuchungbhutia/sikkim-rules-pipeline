@@ -16,7 +16,7 @@ amends: null
 source_url: "https://drive.google.com/file/d/1Rr5zB1DU9h0fcrLIc_NdnBSO3JyweM1u/view"
 ocr_applied: false
 last_verified: "2026-12-17"
-review_notes: "Complete: cover, preface, table of contents, Chapters I-VIII (Sections 1-38), Appendices I-II, every register and form, and all annexures (delegation notification, explosive guidelines, Act 10 of 2008, Enlistment Rules 2009, General Rules and Conditions of Contract, sample NIT, tender/contract forms, pre-qualification Forms A-F, self-procurement form, road machinery hire agreement, extension-of-time form and arbitration forms). Structural normalisations: 83 repeats of the running header 'Sikkim Public Works Manual 2009' and 13 stray backtick page marks removed; Wingdings bullet glyphs rendered as '-'; leading indentation flattened; enumeration markers joined to the text they introduce; printed chapter/section titles and rule numbers set as headings (601 rules, 49 contract clauses). Numbering is kept exactly as printed, including its quirks (duplicated 23.5, '34.2' inside Section 32, '26.26' inside Section 37, '17 1', '25. 4', missing numbers such as 8.15-8.17, 28.8, 37.24, 37.32 and duplicated numbers in the Enlistment Rules); duplicate anchors are suffixed. The table of contents page ranges were re-united with their entries. Registers and forms were fragmented by the extraction's multi-column layout: titles and printed references are normalised as headings and 28 register/form headers rebuilt as Markdown tables; where column boundaries were ambiguous the column text is reproduced line by line in reading order rather than guessed. Other rebuilt tables: tender-document charges, quality-control responsibility, furniture scale, self-procurement powers, revalidation and up-gradation fees and the Section 35.7 powers. Unmistakable extraction errors corrected: 'I$' -> 'IS' (2 places). Ordinary typographical errors of the printed text (e.g. PUBILICITY, ACQUSITION, ENLISTTMENT) are left as printed."
+review_notes: "Complete: cover, preface, table of contents, Chapters I-VIII (Sections 1-38), Appendices I-II, every register and form, and all annexures (delegation notification, explosive guidelines, Act 10 of 2008, Enlistment Rules 2009, General Rules and Conditions of Contract, sample NIT, tender/contract forms, pre-qualification Forms A-F, self-procurement form, road machinery hire agreement, extension-of-time form and arbitration forms). Structural normalisations: 83 repeats of the running header 'Sikkim Public Works Manual 2009' and 13 stray backtick page marks removed; Wingdings bullet glyphs rendered as '-'; leading indentation flattened; enumeration markers joined to the text they introduce; printed chapter/section titles and rule numbers set as headings (601 rules, 49 contract clauses). Numbering is kept exactly as printed, including its quirks (duplicated 23.5, '34.2' inside Section 32, '26.26' inside Section 37, '17 1', '25. 4', missing numbers such as 8.15-8.17, 28.8, 37.24, 37.32 and duplicated numbers in the Enlistment Rules); duplicate anchors are suffixed. The table of contents page ranges were re-united with their entries. Registers and forms were fragmented by the extraction's multi-column layout: titles and printed references are normalised as headings and 28 register/form headers rebuilt as Markdown tables; where column boundaries were ambiguous the column text is reproduced line by line in reading order rather than guessed. Other rebuilt tables: tender-document charges, quality-control responsibility, furniture scale, self-procurement powers, revalidation and up-gradation fees, the Section 35.7 powers and the delegation of technical powers (A-H). Unmistakable extraction errors corrected: 'I$' -> 'IS' (2 places). Ordinary typographical errors of the printed text (e.g. PUBILICITY, ACQUSITION, ENLISTTMENT) are left as printed."
 ---
 
 # Sikkim Public Works Manual, 2009
@@ -6377,226 +6377,93 @@ Technical Sanction, Inviting Tenders, Acceptance of tenders and finalization of
 Agreement for the implementation of the Developmental Schemes in the State.
 1. In the said notification, for existing entries, the following shall be substituted,
 namely: -
-A
-Eligibility of Contractors.
-Sl.No.
-Grade of
-Contractor
-Tendering
-Limits
-Jurisdiction of Tender
-Class IV
-Up to Rs.  20.00
-lakhs
-All registered contractor of appropriate grade
-within the territorial jurisdiction of the Gram
-Panchayat where the work to be executed at
-Gram Panchayat through Gram Sabha.
-Class III
-Above
-Rs.
-20.00 lakhs up
-to      Rs. 50.00
-lakhs
-All registered contractor of appropriate grade
-within the territorial jurisdiction of the
-Assembly constituency where the work to be
-executed at the Office of Block Development
-Officer / Assistant Engineer.
-Class II B
-Above
-Rs.
-50.00 lakhs up
-to
-Rs.
-1.00
-crore
-All registered contractor of appropriate grade
-within the territorial jurisdiction of the
-Assembly constituency where the work to be
-executed at the Office of Sub-Divisional
-Magistrate / Divisional Engineer.
-Class II A
-Above Rs. 1.00
-crore up to Rs.
-2.00 crores
-All registered contractor of appropriate grade
-within the territorial jurisdiction of the District
-where the work to be executed at Office of
-District Collector / Superintending Engineer.
-Class I B
-Above Rs. 2.00
-crores up to Rs.
-5.00 crores.
-All registered contractor of appropriate grade
-within the territorial jurisdiction of the District
-where the work to be executed at the Office of
-District Collector / Superintending Engineer.
-Class I A
-Above Rs. 5.00
-crores up to Rs.
-10.00 crores.
-All registered contractor of appropriate grade
-within the territorial jurisdiction of the District
-where the work to be executed at Office of
-District Collector / Superintending Engineer.
 
-Class IA
-Rs. 10.00 crores
-and above.
-All registered contractor of appropriate grade
-within the State / Country. Prequalification
-criteria to be adopted.
-B
-Call of Tender
-For Civil works value up to Rs. 20.00
-lakhs.
-Gram Panchayat through Gram
-Sabha.
-Civil works Value above Rs. 20.00
-lakhs up to Rs. 50.00 lakhs.
-Block
-Development
-Officer
-/
-Assistant Engineer.
-Civil works value above 50.00 lakhs
-up to       Rs. 1.00 crore
-Sub-Divisional
-Magistrate
-/
-Divisional Engineer.
-Civil works value above Rs. 1.00
-crore up to   Rs. 10.00 crores.
-District Collector / Superintending
-Engineer.
-( E. Tendering)
-Civil works value above Rs. 10.00
-crores.
-Chief Engineer / Additional Chief
-Engineer
-( E. Tendering)
-C
-Opening of Tenders:
-For Civil works value up to
-Rs. 20.00 lakhs.
-Majority of Gram Panchayat with the help of
-Rural Development Assistant.
-Civil works value above Rs.
-20.00 lakhs up to Rs. 50.00
-lakhs.
-Block Development Officer / Assistant
-Engineer and one member nominated by the
-BDO.
-Civil works value above Rs.
-50.00 lakhs up to Rs. 1.00
-crore
-Committee comprising of Divisional Engineer
-concerned, Sub-Divisional Magistrate and
-Assistant Engineer concerned.
-Civil works value above Rs.
-1.00 crore up to Rs. 10.00
-crores.
-Committee comprising of District Collector or
-his representative, Chief Pay and Accounts
-Officer or his representative, Superintending
-Engineer and Divisional Engineer concerned.
-Civil works value above Rs.
-10.00 crores
-Committee comprising of Chief Engineer /
-Additional Chief Engineer, Superintending
-Engineer and representative of the Finance,
-Revenue and Expenditure Department.
-D
-Acceptance of Tender:
-Up to at par on works value where no additional financial implication is involved.
-Up to Rs. 50 lakhs
-Block Development Officer.
-Up to Rs. 1.00 crore
-Sub Divisional Magistrate / Divisional Engineer.
-Up to Rs. 2.00 crores
-District Collector / Superintending Engineer.
-Up to Rs. 5.00 crores
-Additional Chief Engineer.
-Up to Rs. 10.00 crores
-Chief Engineer.
-Above Rs. 10.00 crores
-PCE-cum-Secretary / Head of Department.
+### A. Eligibility of Contractors.
+
+| Sl.No. | Grade of Contractor | Tendering Limits | Jurisdiction of Tender |
+| :--- | :--- | :--- | :--- |
+|  | Class IV | Up to Rs. 20.00 lakhs | All registered contractor of appropriate grade within the territorial jurisdiction of the Gram Panchayat where the work to be executed at Gram Panchayat through Gram Sabha. |
+|  | Class III | Above Rs. 20.00 lakhs up to Rs. 50.00 lakhs | All registered contractor of appropriate grade within the territorial jurisdiction of the Assembly constituency where the work to be executed at the Office of Block Development Officer / Assistant Engineer. |
+|  | Class II B | Above Rs. 50.00 lakhs up to Rs. 1.00 crore | All registered contractor of appropriate grade within the territorial jurisdiction of the Assembly constituency where the work to be executed at the Office of Sub-Divisional Magistrate / Divisional Engineer. |
+|  | Class II A | Above Rs. 1.00 crore up to Rs. 2.00 crores | All registered contractor of appropriate grade within the territorial jurisdiction of the District where the work to be executed at Office of District Collector / Superintending Engineer. |
+|  | Class I B | Above Rs. 2.00 crores up to Rs. 5.00 crores. | All registered contractor of appropriate grade within the territorial jurisdiction of the District where the work is to be executed at the Office of District Collector / Superintending Engineer. |
+|  | Class I A | Above Rs. 5.00 crores up to Rs. 10.00 crores. | All registered contractor of appropriate grade within the territorial jurisdiction of the District where the work is to be executed at Office of District Collector / Superintending Engineer. |
+|  | Class IA | Rs. 10.00 crores and above. | All registered contractor of appropriate grade within the State / Country. Prequalification criteria to be adopted. |
+
+### B. Call of Tender
+
+| Civil works value | Authority |
+| :--- | :--- |
+| For Civil works value up to Rs. 20.00 lakhs. | Gram Panchayat through Gram Sabha. |
+| Civil works Value above Rs. 20.00 lakhs up to Rs. 50.00 lakhs. | Block Development Officer / Assistant Engineer. |
+| Civil works value above 50.00 lakhs up to Rs. 1.00 crore | Sub-Divisional Magistrate / Divisional Engineer. |
+| Civil works value above Rs. 1.00 crore up to Rs. 10.00 crores. | District Collector / Superintending Engineer. ( E. Tendering) |
+| Civil works value above Rs. 10.00 crores. | Chief Engineer / Additional Chief Engineer ( E. Tendering) |
+
+### C. Opening of Tenders:
+
+| Civil works value | Committee |
+| :--- | :--- |
+| For Civil works value up to Rs. 20.00 lakhs. | Majority of Gram Panchayat with the help of Rural Development Assistant. |
+| Civil works value above Rs. 20.00 lakhs up to Rs. 50.00 lakhs. | Block Development Officer / Assistant Engineer and one member nominated by the BDO. |
+| Civil works value above Rs. 50.00 lakhs up to Rs. 1.00 crore | Committee comprising of Divisional Engineer concerned, Sub-Divisional Magistrate and Assistant Engineer concerned. |
+| Civil works value above Rs. 1.00 crore up to Rs. 10.00 crores. | Committee comprising of District Collector or his representative, Chief Pay and Accounts Officer or his representative, Superintending Engineer and Divisional Engineer concerned. |
+| Civil works value above Rs. 10.00 crores | Committee comprising of Chief Engineer / Additional Chief Engineer, Superintending Engineer and representative of the Finance, Revenue and Expenditure Department. |
+
+### D. Acceptance of Tender:
+
+| Accepted value | Authority |
+| :--- | :--- |
+| Up to at par on works value where no additional financial implication is involved. |  |
+| Up to Rs. 50 lakhs | Block Development Officer. |
+| Up to Rs. 1.00 crore | Sub Divisional Magistrate / Divisional Engineer. |
+| Up to Rs. 2.00 crores | District Collector / Superintending Engineer. |
+| Up to Rs. 5.00 crores | Additional Chief Engineer. |
+| Up to Rs. 10.00 crores | Chief Engineer. |
+| Above Rs. 10.00 crores | PCE-cum-Secretary / Head of Department. |
+
 2. Where additional financial implication is involved:
 Sanction of the competent authority with the concurrence of DPER and
 NECAD and Finance Revenue and Expenditure Department is necessary.
 
-E
-Technical Sanction
-Estimated cost up to Rs. 1.00
-Crore.
-Divisional Engineer concerned.
-Estimated cost up to Rs. 10.00
-crores
-Superintending Engineer.
-Estimated cost above Rs. 10.00
-crores
-Additional
-Chief
-Engineer,
-Chief
-Engineer, Head of Department.
-For any reason / deviation beyond the permissible limit prescribed in PWD
-Code and Manual with the cost, the above designated officers are required to obtain the
-approval of Secretary / Head of Department.
-F
-Work Order:
-Civil works value up to Rs. 50.00
-lakhs.
-Block Development Officer.
-Civil works value up to Rs. 1.00
-crore
-Sub-Divisional Magistrate / Divisional
-Engineer.
-Civil works value up to Rs. 10.00
-crores
-District Collector / Superintending
-Engineer.
-Civil works value above Rs. 10.00
-crores.
-Additional Chief Engineer / Chief
-Engineer.
-G
-Conclusion of Agreement.
-Civil works value up to Rs. 50.00
-lakhs.
-Block
-Development
-Officer
-/
-Assistant Engineer
-Civil works value to Rs. 1.00 crore
-Sub Divisional Magistrate / Divisional
-Engineer.
-Civil works value to Rs. 10.00 crores District Collector / Superintending
-Engineer.
-Civil works value above Rs. 10.00
-crores
-Additional Chief Engineer / Chief
-Engineer.
-H
-Passing of Bills.
-Civil works value up to Rs. 1.00
-crore
-Divisional Engineer.
-Civil works value up to Rs. 2.00
-crore
-Superintending Engineer
-Civil work value up to Rs. 5.00 crore
-Additional Chief Engineer
-Civil works value up to Rs. 10.00
-crores
-Chief Engineer
-Civil work value above Rs. 10.00
-crores
-PCE-cum-Secretary/Head
-of
-Department
+### E. Technical Sanction
+
+| Estimated cost | Authority |
+| :--- | :--- |
+| Estimated cost up to Rs. 1.00 Crore. | Divisional Engineer concerned. |
+| Estimated cost up to Rs. 10.00 crores | Superintending Engineer. |
+| Estimated cost above Rs. 10.00 crores | Additional Chief Engineer, Chief Engineer, Head of Department. |
+
+For any reason / deviation beyond the permissible limit prescribed in PWD Code and Manual with the cost, the above designated officers are required to obtain the approval of Secretary / Head of Department.
+
+### F. Work Order:
+
+| Civil works value | Authority |
+| :--- | :--- |
+| Civil works value up to Rs. 50.00 lakhs. | Block Development Officer. |
+| Civil works value up to Rs. 1.00 crore | Sub-Divisional Magistrate / Divisional Engineer. |
+| Civil works value up to Rs. 10.00 crores | District Collector / Superintending Engineer. |
+| Civil works value above Rs. 10.00 crores. | Additional Chief Engineer / Chief Engineer. |
+
+### G. Conclusion of Agreement.
+
+| Civil works value | Authority |
+| :--- | :--- |
+| Civil works value up to Rs. 50.00 lakhs. | Block Development Officer / Assistant Engineer |
+| Civil works value to Rs. 1.00 crore | Sub Divisional Magistrate / Divisional Engineer. |
+| Civil works value to Rs. 10.00 crores | District Collector / Superintending Engineer. |
+| Civil works value above Rs. 10.00 crores | Additional Chief Engineer / Chief Engineer. |
+
+### H. Passing of Bills.
+
+| Civil works value | Authority |
+| :--- | :--- |
+| Civil works value up to Rs. 1.00 crore | Divisional Engineer. |
+| Civil works value up to Rs. 2.00 crore | Superintending Engineer |
+| Civil work value up to Rs. 5.00 crore | Additional Chief Engineer |
+| Civil works value up to Rs. 10.00 crores | Chief Engineer |
+| Civil work value above Rs. 10.00 crores | PCE-cum-Secretary/Head of Department |
+
 3. The exercise of these powers is subject to availability of Budget provision.
 By order and in the name of the Governor of Sikkim.
 SD/-
@@ -9636,28 +9503,10 @@ DATED:
 For and on behalf of the Governor of Sikkim, _____________ Engineer, __________
 Department, invites sealed tenders from the eligible contractors of appropriate class, of
 the State for the work (s) listed under: -
-Sl.
-No
-Name
-of
-work
-Value
-put
-to
-tender
-(Rs)
-Completion
-Time,
-(in
-months)
-Amount of
-Bank receipt for cost
-of tender documents
-(Rs)
-Amount of
-Earnest Money @ 2.50%
-For issue of tender form
-(Rs)
+
+| Sl. No | Name of work | Value put to tender (Rs) | Completion Time, (in months) | Amount of Bank receipt for cost of tender documents (Rs) | Amount of Earnest Money @ 2.50% For issue of tender form (Rs) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+
 TIME SCHEDULE
 i) Date for submission of application with Bank Receipt ___ upto 1500
 hrs. for issue of Tender Documents (excluding the Tender Form)

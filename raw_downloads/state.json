@@ -1194,12 +1194,13 @@
       "link_text": "spwd manual 2009.pdf",
       "last_seen": "2026-12-17",
       "previous_urls": [],
-      "status": "pending_ai",
+      "status": "done",
       "drive_id": "1Rr5zB1DU9h0fcrLIc_NdnBSO3JyweM1u",
       "drive_folder": "Works",
       "drive_slug": "spwd manual 2009",
       "extracted_path": "raw_downloads\\extracted\\google_drive__spwd manual 2009.txt",
-      "ocr_applied": false
+      "ocr_applied": false,
+      "md_path": "docs/rules/works-procurement/spwd-manual-2009-sikkim-public-works-manual-2009.md"
     },
     "https://docs.google.com/document/d/1rIyftsNPLIz9uj5a3eTSuXqvxAvE2czR2v0nP3xe56I/edit": {
       "source_id": "google_drive",
@@ -2655,6 +2656,14 @@
       "url": "https://drive.google.com/file/d/0B-yqvfHwEiD7Z3V6OFF1VC1qYXM/view",
       "file": "Final-WorksManual.pdf",
       "note": "Formatted to Markdown: cpwd-wm-2007-cpwd-works-manual.md"
+    },
+    {
+      "date": "2026-12-18",
+      "action": "done",
+      "source_id": "google_drive",
+      "url": "https://drive.google.com/file/d/1Rr5zB1DU9h0fcrLIc_NdnBSO3JyweM1u/view",
+      "file": "spwd manual 2009.pdf",
+      "note": "Formatted to Markdown: spwd-manual-2009-sikkim-public-works-manual-2009.md"
     }
   ]
 }
