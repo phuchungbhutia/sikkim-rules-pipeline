@@ -3,6 +3,37 @@
 /* Wide archive tables scroll inside their own box instead of the page. */
 .markdown table { display: block; max-width: 100%; overflow-x: auto; }
 
+/* Justified prose (headings, tables and UI stay left-aligned). */
+.markdown p,
+.markdown li,
+.markdown blockquote {
+  text-align: justify;
+  hyphens: auto;
+}
+/* Tables and headings stay left-aligned. */
+.markdown th,
+.markdown td,
+.markdown th p,
+.markdown td p,
+.markdown h1, .markdown h2, .markdown h3, .markdown h4 {
+  text-align: left;
+}
+
+/* Small repository link below the sidebar title. */
+.book-repo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: -0.3rem 0 0.7rem;
+  padding: 0 0.4rem;
+  font-size: 0.7rem;
+  line-height: 1.25;
+  opacity: 0.7;
+  text-decoration: none;
+}
+.book-repo-link:hover { opacity: 1; color: var(--color-link); }
+.book-repo-link svg { flex: none; margin-top: 0.1rem; }
+
 .book-theme-toggle { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0.4rem 0 0.6rem; }
 
 .book-menu-block { margin: 0.9rem 0 0.4rem; }
