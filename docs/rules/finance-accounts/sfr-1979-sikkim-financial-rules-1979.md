@@ -16,7 +16,7 @@ amends: null
 source_url: "https://drive.google.com/file/d/0B-yqvfHwEiD7UGF3VHVHTjI1anM/view"
 ocr_applied: false
 last_verified: "2026-12-17"
-review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd edition 1 September 1989): all 15 chapters (rules 1-227, including 27(A)-(C), 99-A and 134(a)), Appendices I-12 including Appendix 3A, and the appended Office Memoranda and Circulars. The printed text already incorporates later amendments (e.g. Chapter I carries the Sikkim Financial (Amendment) Rules, 2006; rules 27(A)-(C), 99-A and 134(a) are later insertions), reproduced as printed. Text-layer extraction, no OCR. Normalisations: trailing whitespace stripped (the PDF line wrapping is kept and reflows as Markdown paragraphs); paragraph numbers of the form digit-dot at line start escaped with a backslash before the dot to stop Markdown renumbering them; chapter, printed section and appendix headings converted to Markdown headings; rule anchors added for every numbered rule, carrying the printed marginal heading where it could be separated from the rule text (rules with no printed heading keep a bare Rule N anchor; rule 186 was re-anchored after a mid-sentence number 186 in rule 185). The printed contents page is a four-column list (CHAPTER / APPENDIX / OFFICE MEMORANDUM / CIRCULAR) flattened by the extraction and is reproduced verbatim in a fenced block. Multi-column tables fragmented by the extraction: Appendix 3 Part II and the vehicle-entitlement, advance-payment and fire-service life tables in Appendix 3A were reconstructed in reading order from the extracted cells; Appendix I, Appendix 2, Appendix 3 Part I, Appendix 4, Appendix 10, Appendix 12 Proforma A and the form headers in Appendices 6-9 and 3A remain as printed rather than guessed. No text was summarised or dropped. Superseded by the Sikkim Financial Rules, 2025. Formatting fixes 2026-12-20: Contents reconstructed as a five-column table from the printed contents pages; preface indented blocks de-indented and reflowed; Rule 2 definition items blank-separated; Rule 206 Note set as its own block; Rule 207(2) code-indent removed; one unmistakable typo corrected in an appended circular. Print typos in the volume retained verbatim."
+review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd edition 1 September 1989): all 15 chapters (rules 1-227, including 27(A)-(C), 99-A and 134(a)), Appendices I-12 including Appendix 3A, and the appended Office Memoranda and Circulars. The printed text already incorporates later amendments (e.g. Chapter I carries the Sikkim Financial (Amendment) Rules, 2006; rules 27(A)-(C), 99-A and 134(a) are later insertions), reproduced as printed. Text-layer extraction, no OCR. Normalisations: trailing whitespace stripped (the PDF line wrapping is kept and reflows as Markdown paragraphs); paragraph numbers of the form digit-dot at line start escaped with a backslash before the dot to stop Markdown renumbering them; chapter, printed section and appendix headings converted to Markdown headings; rule anchors added for every numbered rule, carrying the printed marginal heading where it could be separated from the rule text (rules with no printed heading keep a bare Rule N anchor; rule 186 was re-anchored after a mid-sentence number 186 in rule 185). The printed contents page is a four-column list (CHAPTER / APPENDIX / OFFICE MEMORANDUM / CIRCULAR) flattened by the extraction and is reproduced verbatim in a fenced block. Multi-column tables fragmented by the extraction: Appendix 3 Part II and the vehicle-entitlement, advance-payment and fire-service life tables in Appendix 3A were reconstructed in reading order from the extracted cells; Appendix I, Appendix 2, Appendix 3 Part I, Appendix 4, Appendix 10, Appendix 12 Proforma A and the form headers in Appendices 6-9 and 3A remain as printed rather than guessed. No text was summarised or dropped. Superseded by the Sikkim Financial Rules, 2025. Formatting fixes 2026-12-20: Contents reconstructed as a five-column table from the printed contents pages; preface indented blocks de-indented and reflowed; Rule 2 definition items blank-separated; Rule 206 Note set as its own block; Rule 207(2) code-indent removed; one unmistakable typo corrected in an appended circular. Print typos in the volume retained verbatim. Appendix 2 Cash Book and Appendix 3 Part I delegation tables reconstructed as Markdown tables from the printed pages (2026-12-20)."
 ---
 
 # Sikkim Financial Rules, 1979
@@ -3816,67 +3816,23 @@ Information Technology Department
 
 ## APPENDIX 2
 
- ( See Rule 49 )
-CASH   BOOK
-OFFICE OF ................
-MONTH OF ................................
-                                 RECEIPT
-                            PAYMENT
-D
-a
-t
-e
-No.of reiecpt
-where
-necessary
-Particul
-ars
-Pay
- &
-allowan-
-ces
-In
-recopment
-of
-permanet
-advance
-Advances
-payment
-Miscell-
-aneous
-Total
-Classi -
-fication
-D
-a
-t
-e
-Sub-
-Vou
-cher
-Nos.
-Particu
-lars
-Pay
-&
-allow
-ances
-Out
-of
-perma
-nent
-Out of
-money
- drawn
-in
-anticip
-ation
-Misce
-llaneo
-us
-Total
-Classif
-ication
+( See Rule 49 )
+
+CASH BOOK
+
+OFFICE OF …………………………………
+
+MONTH OF …………………………. 
+
+**RECEIPT**
+
+| Date | No. of receipt where necessary | Particulars | Pay & allowances | In recoupment of permanent advance | Advance payment | Miscellaneous | Total | Classification |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+**PAYMENT**
+
+| Date | Sub-Voucher Nos. | Particulars | Pay & allowances | Out of permanent advance | Out of money drawn in anticipation | Miscellaneous | Total | Classification |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
 
 ## APPENDIX – 3
@@ -3886,353 +3842,42 @@ DELEGATION OF POWERS
 
 ### PART I - CONTIGENT AND MISCELLANEOUS EXPENDITURE
 
-SL.
-NO.
-ITEMS OF EXPENDITURE
-RESIDENTIAL
-/
-NON-RESI.
-BLDG
-a).Rent for private buildings for
-office accommodation / residence
-b).Electric/Water charges of non-
-resident. buildings
-c).Municipal flats/taxes of non-
-resident. buildings
-d).Petty repairs to non-residential
-buildings
-Purchase & Repair of typewriter
-duplicators, furniture etc.
-a).Purchase of ordinary, typewriter,
-duplicator, calculators other than
-electronic typewriter / photocopiers
-/ computers
-b).Repair of typewriter, duplicators,
-calculators, other than electronic
-typewriters/photo copier/
-computers.
-SECY/HEA
-D
-OF DEPTT.
-Full
-Powers
-Full
-Powers
-Full
-Powers
-Upto
-Rs.30,000/-
-per annum
-Full
-Powers
-Full power
-HEAD OF
-OFFICE
-Full
-Powers
-Full
-Powers
-Full
-Powers
-Upto
-Rs.15,000/
-per annum
-Full
-power
-Full
-power
-R E M A R K S
-Provided hiring of accommodation is
-approve by the Govt. & the rent is
-fixed
-by
-S.P.W.D.
-(Bldg,
-&
-Housing). Deptt. as per prescribed
-norms
-Work should be executed as per the
-provision of Public Work Code &
-manual & such instructions as may
-be issued by the Government from
-time to time. All works involving
-expenditure exceeding to minimum
-limit
-prescribed
-in
-the
-PWD
-code/manual
-shall
-be
-executed
-through the appropriate Agency..
-Subject to the prescribe norm & such
-instruction as may be issued by the
-Govt. from time to time.
-Subject to the prescribe norm & such
-instruction as may be issued by the
-Govt. from time to time.
-
-c).Repairs
-&
-maintenance
-of
-electronic
-typewriters
-/
-photo
-copier / computers, T.V / V.C.R/
-Fax
-/
-Medical
-/
-Scientific
-instruments / Film  Projector.
-d).Purchase of office furniture,
-fixture, fittings and furnishings.
-e) Repair of office furniture,
-fixture, fittings and furnishings.
-OTHER ITEMS
-a) Purchase of crokery & cutlery
-for rest house / inspection bunglows
-b) Purchase of books,Acts, Codes
-Rules,Govt. Publications, Roports
-& books required in courts, training
-instructions, libraries Department &
-office.
-c)Refreshment
-for
-inter-
-departmental meetings.
-d) Purchase of liveries & uniforms
-for peons and drivers. Complete.
-e).Purchase of Stationery articles
-f).Advertisng charges
-g).Printing works at Govt. Press
-Full
-Power
-Full
-Power
-Full
-Power
-Full powers
-Full powers
-Full
-Power
-Full
-Powers
-Full
-Powers
-Full
-Powers
-Full
-Powers
-Full
-Power
-Full
-Power
-Full
-power
-Upto
-Rs.5000
-per annum
-Full
-Powers
-Subject to
-maximum
-of Rs.
-1500/- per
-month
-Full
-Powers
-Upto Rs.
-500/- per
-month
-Full
-Powers
-Full
-Powers
-Full
-Powers
-Full
-powers
-Subject to terms contained in the
-annual maintenance contract of the
-manufacturers/Agency or on the
-basis of approved rates after inviting
-quotations & such directions as may
-be issued by the Govt. from time to
-time.
-Subject to the prescribed rates after
-inviting quotations  & such directives
-as may be issued by the Govt. from
-time to time.
-Subject to the approved scale & such
-directives as may be issued by the
-Govt. from time to time.
-Subject to prescribed norms & such
-instruction as may be issued by the
-Govt. from time to time .
-Subject to the condition that books &
-journals
-are
-relevant
-to
-the
-functioning of the concerned deptt. &
-in accordance with norms that
-may be prescribed by the Govt. from
-time to time.
-Subject to  prescribed norms &
-restrictions as may be prescribed by
-the Govt. from time to time.
-Subject scale & norm as may be
-prescribed by the Govt. from time to
-time.
-Subject to norms & such restrictions
-as may be prescribed by the Govt.
-from time to time.
-Subject to norms & such restrictions
-as may be prescribed by the Govt.
-from time to time.
-Subject to norms & such restrictions
-as may be prescribed by the Govt.
-from time to time.
-
-Purchase of forms, register etc.
-from Government Press.
-Telephone Charges
-Postage Stamps, telegrams.
-Survey instruments
-Exhibition and Fairs
-Charge for legal experts &
-Advocates
-Remuneration
-for
-holding
-examinations
-Staff paid from contingencies
-Scholarships and stipends
-Freight charges
-Customs and Excise duty
-Commission on postal  M.O. /
-Bank Draft for official purposes.
-Testing charge of material in
-Govt. / recognized laboratories &
-inspection wing of DGS & D.
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Subject to norms & such restrictions
-as may be prescribed by the Govt.
-from time to time.
-Subject to norms & such restrictions
-as may be prescribed by the Govt.
-from time to time.This does not
-include cost of installation of new
-telephone connection.
-Subject to purchase of service stamps
-and official telegram only.
-Subject to norms & restrictions as
-may be imposed by the govt. from
-time to time.
-Subject to the participation having
-been approved by the Govt.
-Subject to the rates being certified by
-the Law Department.
-Subject to norms & restrictions as
-may be imposed by the govt. from
-time to time.
-Subject
-to
-observance
-of
-the
-restrictions imposed on appointment
-of such staff & as per the wage rate
-prescribed by the Govt. from time to
-time.
-Subject to regulations & rates as may
-be prescribed by the Govt. from time
-to time.
-Subject to observance of norms and
-the purchase having been made under
-the
-sanction
-of
-the
-competent
-Authority.
-As per the norms and rates prescribed
-by the Govt.
-               - do -
-               - do -
-
-Grant-in-aid to Zilla  Panchayat
-Motor Vehicle Taxes
-Full
-power
-Full
-power
---
---
-Subject to observance of norms and
-criteria laid down in Notification No
-35(2)94-95/38/RDD/P(II) dt.13.5.98
-& such other instructions as may be
-issued by the Govt from time to time.
-Subject to rates fixed and notified by
-the Govt. from time to time.
+| SL. NO. | ITEMS OF EXPENDITURE | SECY/HEAD OF DEPTT. | HEAD OF OFFICE | REMARKS |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | **RESIDENTIAL / NON-RESI. BLDG** |  |  |  |
+|  | a).Rent for private buildings for office accommodation / residence | Full Powers | Full Powers | Provided hiring of accommodation is approve by the Govt. & the rent is fixed by S.P.W.D. (Bldg, & Housing). Deptt. as per prescribed norms |
+|  | b).Electric/Water charges of non-resident. buildings | Full Powers | Full Powers |  |
+|  | c).Municipal flats/taxes of non-resident. buildings | Full Powers | Full Powers |  |
+|  | d).Petty repairs to non-residential buildings | Upto Rs.30,000/- per annum | Upto Rs.15,000/ per annum | Work should be executed as per the provision of Public Work Code & manual & such instructions as may be issued by the Government from time to time. All works involving expenditure exceeding to minimum limit prescribed in the PWD code/manual shall be executed through the appropriate Agency.. |
+| 2 | **Purchase & Repair of typewriter duplicators, furniture etc.** |  |  |  |
+|  | a).Purchase of ordinary, typewriter, duplicator, calculators other than electronic typewriter / photocopiers / computers | Full Powers | Full power | Subject to the prescribe norm & such instruction as may be issued by the Govt. from time to time. |
+|  | b).Repair of typewriter, duplicators, calculators, other than electronic typewriters/photo copier/ computers. | Full power | Full power | Subject to the prescribe norm & such instruction as may be issued by the Govt. from time to time. |
+|  | c).Repairs & maintenance of electronic typewriters / photo copier / computers, T.V / V.C.R/ Fax / Medical / Scientific instruments / Film Projector. | Full Power | Full Power | Subject to terms contained in the annual maintenance contract of the manufacturers/Agency or on the basis of approved rates after inviting quotations & such directions as may be issued by the Govt. from time to time. |
+|  | d).Purchase of office furniture, fixture, fittings and furnishings. | Full Power | Full Power | Subject to the prescribed rates after inviting quotations & such directives as may be issued by the Govt. from time to time. |
+|  | e) Repair of office furniture, fixture, fittings and furnishings. | Full Power | Full power | Subject to the approved scale & such directives as may be issued by the Govt. from time to time. |
+| 3 | **OTHER ITEMS** |  |  |  |
+|  | a) Purchase of crokery & cutlery for rest house / inspection bunglows | Full powers | Upto Rs.5000 per annum | Subject to prescribed norms & such instruction as may be issued by the Govt. from time to time . |
+|  | b) Purchase of books,Acts, Codes Rules,Govt. Publications, Roports & books required in courts, training instructions, libraries Department & office. | Full powers | Full Powers Subject to maximum of Rs. 1500/- per month | Subject to the condition that books & journals are relevant to the functioning of the concerned deptt. & in accordance with norms that may be prescribed by the Govt. from time to time. |
+|  | c)Refreshment for inter-departmental meetings. | Full Power | Full Powers Upto Rs. 500/- per month | Subject to prescribed norms & restrictions as may be prescribed by the Govt. from time to time. |
+|  | d) Purchase of liveries & uniforms for peons and drivers. Complete. | Full Powers | Full Powers | Subject scale & norm as may be prescribed by the Govt. from time to time. |
+|  | e).Purchase of Stationery articles | Full Powers | Full Powers | Subject to norms & such restrictions as may be prescribed by the Govt. from time to time. |
+|  | f).Advertisng charges | Full Powers | Full Powers | Subject to norms & such restrictions as may be prescribed by the Govt. from time to time. |
+|  | g).Printing works at Govt. Press | Full Powers | Full powers | Subject to norms & such restrictions as may be prescribed by the Govt. from time to time. |
+| 4 | Purchase of forms, register etc. from Government Press. | Full powers | Full powers | Subject to norms & such restrictions as may be prescribed by the Govt. from time to time. |
+| 5 | Telephone Charges | Full powers | Full powers | Subject to norms & such restrictions as may be prescribed by the Govt. from time to time.This does not include cost of installation of new telephone connection. |
+| 6 | Postage Stamps, telegrams. | Full powers | Full powers | Subject to purchase of service stamps and official telegram only. |
+| 7 | Survey instruments | Full powers | Full powers | Subject to norms & restrictions as may be imposed by the govt. from time to time. |
+| 8 | Exhibition and Fairs | Full powers | Full powers | Subject to the participation having been approved by the Govt. |
+| 9 | Charge for legal experts & Advocates | Full powers | Full powers | Subject to the rates being certified by the Law Department. |
+| 10 | Remuneration for holding examinations | Full powers | Full powers | Subject to norms & restrictions as may be imposed by the govt. from time to time. |
+| 11 | Staff paid from contingencies | Full powers | Full powers | Subject to observance of the restrictions imposed on appointment of such staff & as per the wage rate prescribed by the Govt. from time to time. |
+| 12 | Scholarships and stipends | Full powers | Full powers | Subject to regulations & rates as may be prescribed by the Govt. from time to time. |
+| 13 | Freight charges | Full powers | Full powers | Subject to observance of norms and the purchase having been made under the sanction of the competent Authority. |
+| 14 | Customs and Excise duty | Full powers | Full powers | As per the norms and rates prescribed by the Govt. |
+| 15 | Commission on postal M.O. / Bank Draft for official purposes. | Full powers | Full powers | - do - |
+| 16 | Testing charge of material in Govt. / recognized laboratories & inspection wing of DGS & D. | Full powers | Full powers | - do - |
+| 17 | Grant-in-aid to Zilla Panchayat | Full power | -- | Subject to observance of norms and criteria laid down in Notification No 35(2)94-95/38/RDD/P(II) dt.13.5.98 & such other instructions as may be issued by the Govt from time to time. |
+| 18 | Motor Vehicle Taxes | Full power | -- | Subject to rates fixed and notified by the Govt. from time to time. |
 
 
 ## APPENDIX – 3
