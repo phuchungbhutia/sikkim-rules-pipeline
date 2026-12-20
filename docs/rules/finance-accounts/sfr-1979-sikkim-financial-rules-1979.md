@@ -16,7 +16,7 @@ amends: null
 source_url: "https://drive.google.com/file/d/0B-yqvfHwEiD7UGF3VHVHTjI1anM/view"
 ocr_applied: false
 last_verified: "2026-12-17"
-review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd edition 1 September 1989): all 15 chapters (rules 1-227, including 27(A)-(C), 99-A and 134(a)), Appendices I-12 including Appendix 3A, and the appended Office Memoranda and Circulars. The printed text already incorporates later amendments (e.g. Chapter I carries the Sikkim Financial (Amendment) Rules, 2006; rules 27(A)-(C), 99-A and 134(a) are later insertions), reproduced as printed. Text-layer extraction, no OCR. Normalisations: trailing whitespace stripped (the PDF line wrapping is kept and reflows as Markdown paragraphs); paragraph numbers of the form digit-dot at line start escaped with a backslash before the dot to stop Markdown renumbering them; chapter, printed section and appendix headings converted to Markdown headings; rule anchors added for every numbered rule, carrying the printed marginal heading where it could be separated from the rule text (rules with no printed heading keep a bare Rule N anchor; rule 186 was re-anchored after a mid-sentence number 186 in rule 185). The printed contents page is a four-column list (CHAPTER / APPENDIX / OFFICE MEMORANDUM / CIRCULAR) flattened by the extraction and is reproduced verbatim in a fenced block. Multi-column tables fragmented by the extraction: Appendix 3 Part II and the vehicle-entitlement, advance-payment and fire-service life tables in Appendix 3A were reconstructed in reading order from the extracted cells; Appendix I, Appendix 2, Appendix 3 Part I, Appendix 4, Appendix 10, Appendix 12 Proforma A and the form headers in Appendices 6-9 and 3A remain as printed rather than guessed. No text was summarised or dropped. Superseded by the Sikkim Financial Rules, 2025."
+review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd edition 1 September 1989): all 15 chapters (rules 1-227, including 27(A)-(C), 99-A and 134(a)), Appendices I-12 including Appendix 3A, and the appended Office Memoranda and Circulars. The printed text already incorporates later amendments (e.g. Chapter I carries the Sikkim Financial (Amendment) Rules, 2006; rules 27(A)-(C), 99-A and 134(a) are later insertions), reproduced as printed. Text-layer extraction, no OCR. Normalisations: trailing whitespace stripped (the PDF line wrapping is kept and reflows as Markdown paragraphs); paragraph numbers of the form digit-dot at line start escaped with a backslash before the dot to stop Markdown renumbering them; chapter, printed section and appendix headings converted to Markdown headings; rule anchors added for every numbered rule, carrying the printed marginal heading where it could be separated from the rule text (rules with no printed heading keep a bare Rule N anchor; rule 186 was re-anchored after a mid-sentence number 186 in rule 185). The printed contents page is a four-column list (CHAPTER / APPENDIX / OFFICE MEMORANDUM / CIRCULAR) flattened by the extraction and is reproduced verbatim in a fenced block. Multi-column tables fragmented by the extraction: Appendix 3 Part II and the vehicle-entitlement, advance-payment and fire-service life tables in Appendix 3A were reconstructed in reading order from the extracted cells; Appendix I, Appendix 2, Appendix 3 Part I, Appendix 4, Appendix 10, Appendix 12 Proforma A and the form headers in Appendices 6-9 and 3A remain as printed rather than guessed. No text was summarised or dropped. Superseded by the Sikkim Financial Rules, 2025. Formatting fixes 2026-12-20: Contents reconstructed as a five-column table from the printed contents pages; preface indented blocks de-indented and reflowed; Rule 2 definition items blank-separated; Rule 206 Note set as its own block; Rule 207(2) code-indent removed; one unmistakable typo corrected in an appended circular. Print typos in the volume retained verbatim."
 ---
 
 # Sikkim Financial Rules, 1979
@@ -34,229 +34,65 @@ review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd editi
 
 ## Contents (as printed in the volume)
 
-```text
-SIKKIM FINANCIAL RULES
-PREFACE
-CHAPTER
-APPENDIX
-OFFICE
-MEMORANDUM
-CIRCULAR
-· Preface
-· 1 - Introductory And
-Definition
-· 1-list of Head of
-Department
-· No.51/Fin/Acct
-Dated:28/04/97
-Sanction of furnishing
-of government
-vehicles -regarding
-· No 7/Fin-Dated-
-19.3.1979 Purchase of
-newspapers,
-Periodicals, Magazines
-· Preface To The
-Second Edition
-· 2-General System Of
-Financial Management
-And Control
-· 2 - Cash Book
-· No.52/Fin/Acct
-Dated:28/04/97
-Sanction of advance in
-connection with tours-
-regarding.
-· No. 2/Fin-Dated:
-21.4.84. Supply of
-Printing and Stationery
-articles – Procedure
-regarding
-· 3-Withdrawal Of
-Money From
-Government Account
-· 3 - Delegation of
-Powers Part I-
-Contigent & Misc
-Expenditure
-· No.53/Fin/Acct
-Dated:28/04/97
-Crediting Of
-Government Revenue,
-Dues Etc. Into Bank
-Procedure Regarding.
-· No.4011/IT & ST-
-Dated-1.5.85
-· 4-Revenue And
-Receipts
-· 3A-Maintenance &
-Repairs of Govt.
-Vehicles
-· Appendix 3A Form I
-Report of Condemned
-Veh. for Disposal )
-· No. 2383/IT & ST-
-Dated:14.8.85)
-· 5-Powers Of Sanction
-· 4 - Delegation of
-Powers Specific
-Delegation to Certain
-Heads of Dept & sub-
-Authorities
-· Office Memorandum
-No.11/Fin
-Dated:18/11/2004
-· No.8(176)IT &
-ST/85/3302-Dated: 23-
-1-1987.
-· 6-Budget Grants And
-Appropriations
-· 5-Proposal for new
-scheme
-· Appendix-3A-Form-II
-( See Para 9(f) of
-Appendix 3 A)
-· NO.35/FIN/ACCTS/93-
-Date-Dec-7-1993
-Accounts Classification
-on bills
-· 7-Establishments
-· 6-Sikkim
-Contingencyfund
-Rules
-· Appendix-3A-
-Schedule-I (See Para 1
-in Appendix 3A)
-· No-3/Fin-Dated:
-3.5.1995
-· 8-Contingent
-Expenditure
-· 7-Load Form for
-Housing Scheme
-· Form I (see Rule 133
-(2)(i) Register of Fixed
-Assets
-· No. 38/Fin-Dated-16-
-12-96 Simplification of
-adjustment on account
-of pay and T.A.
-advance on transfer -
-
-Avoidance of Inter
-Govt. settlement
-· 9-Miscellaneous
-Expenditure
-· 8-Form for Motor
-Conveyances
-· Form II (see Rule 133
-(2)(ii) Stock Register
-of Consumables such
-as stationery,
-Chemicals, Spare
-Parts Etc.
-· No.1773/Bldgs-
-Dated-13-03-1997
-· 10-Stores (General
-Rules)
-· 9-Agreement-Cum-
-Mortagege form for
-motor conveyance
-· Form III (see Rule
-133 (2)(iii) Register of
-Library Books
-· No.11/Fin/ACCTS.
-Dated.20/09/2005
-· 11-Works
-· 10-Destruction of
-Office records
-· Form IV (see Rule
-133 (2)(iv) Register of
-Assets of
-Historical/Artistic
-Value
-· 12-Loans To Local
-Bodies And Private
-Individuals
-· Annexure
-· Form V (see Rule
-133 (2)(v) Sales
-Account
-· 13-Loans &
-Advances To Govt
-Servants
-· 11-Certain Article of
-Indian Constitution
-(article 148 to 322)
-· Performa
-· 14-Security Deposits
-· 12-Instruction For
-Rounding Off
-Transaction In Govt
-Account
-·
-· 15-Miscellaneous
-```
+| Preface | Chapter | Appendix | Office Memorandum | Circular |
+| :--- | :--- | :--- | :--- | :--- |
+| Preface | 1 - Introductory And Definition | 1-list of Head of Department | No.51/Fin/Acct Dated:28/04/97 Sanction of furnishing of government vehicles -regarding | No 7/Fin-Dated-19.3.1979 Purchase of newspapers, Periodicals, Magazines |
+| Preface To The Second Edition | 2-General System Of Financial Management And Control | 2 - Cash Book | No.52/Fin/Acct Dated:28/04/97 Sanction of advance in connection with tours-regarding. | No. 2/Fin-Dated: 21.4.84. Supply of Printing and Stationery articles – Procedure regarding |
+|  | 3-Withdrawal Of Money From Government Account | 3 - Delegation of Powers Part I- Contigent & Misc Expenditure | No.53/Fin/Acct Dated:28/04/97 Crediting Of Government Revenue, Dues Etc. Into Bank Procedure Regarding. | No.4011/IT & ST- Dated-1.5.85 |
+|  | 4-Revenue And Receipts | 3A-Maintenance & Repairs of Govt. Vehicles | Appendix 3A Form I Report of Condemned Veh. for Disposal ) | No. 2383/IT & ST- Dated:14.8.85) |
+|  | 5-Powers Of Sanction | 4 - Delegation of Powers Specific Delegation to Certain Heads of Dept & sub-Authorities | Office Memorandum No.11/Fin Dated:18/11/2004 | No.8(176)IT & ST/85/3302-Dated: 23-1-1987. |
+|  | 6-Budget Grants And Appropriations | 5-Proposal for new scheme | Appendix-3A-Form-II ( See Para 9(f) of Appendix 3 A) | NO.35/FIN/ACCTS/93- Date-Dec-7-1993 Accounts Classification on bills |
+|  | 7-Establishments | 6-Sikkim Contingencyfund Rules | Appendix-3A-Schedule-I (See Para 1 in Appendix 3A) | No-3/Fin-Dated: 3.5.1995 |
+|  | 8-Contingent Expenditure | 7-Load Form for Housing Scheme | Form I (see Rule 133 (2)(i) Register of Fixed Assets | No. 38/Fin-Dated-16-12-96 Simplification of adjustment on account of pay and T.A. advance on transfer - Avoidance of Inter Govt. settlement |
+|  | 9-Miscellaneous Expenditure | 8-Form for Motor Conveyances | Form II (see Rule 133 (2)(ii) Stock Register of Consumables such as stationery, Chemicals, Spare Parts Etc. | No.1773/Bldgs- Dated-13-03-1997 |
+|  | 10-Stores (General Rules) | 9-Agreement-Cum-Mortagege form for motor conveyance | Form III (see Rule 133 (2)(iii) Register of Library Books | No.11/Fin/ACCTS. Dated.20/09/2005 |
+|  | 11-Works | 10-Destruction of Office records | Form IV (see Rule 133 (2)(iv) Register of Assets of Historical/Artistic Value |  |
+|  | 12-Loans To Local Bodies And Private Individuals | Annexure | Form V (see Rule 133 (2)(v) Sales Account |  |
+|  | 13-Loans & Advances To Govt Servants | 11-Certain Article of Indian Constitution (article 148 to 322) | Performa |  |
+|  | 14-Security Deposits | 12-Instruction For Rounding Off Transaction In Govt Account |  |  |
+|  | 15-Miscellaneous |  |  |  |
 
 ## PREFACE
 
-        This new compilation of the Sikkim Financial Rules contains mainly the rules
-relating to general system of  financial management and control, responsibilities of
-various authorities regarding withdrawal of money from  public account, powers of
-sanctioning expenditure,  preparation of budget, purchase and handling of stores,  loans
-and advances to Government servants, etc.
-        2.  The rules contained in this volume apply to all departments.  Officers of the
-Sikkim Public Works Department, Irrigation Department, Power Department and the
-Forest Department should follow these rules supplemented by special instructions, if any,
-contained in their departmental Codes or Manuals.
-        3.  The rules and instructions contained in this volume supersede the corresponding
-rules wherever exist.
-        4.  Finance Department will be responsible to keep this  volume up-to date by issue
-of correction ships as and when  necessary.  The Accountant General and the heads of
-departments are requested to bring to notice of the  Finance department any error or
-omission in this volume  noticed by them and suggestion for corrections or  additions that
-may be considered necessary.
-  M.P. Pradhan
-        Gangtok
-     Secretary
-        The 1st September,1979.
+This new compilation of the Sikkim Financial Rules contains mainly the rules relating to general system of financial management and control, responsibilities of various authorities regarding withdrawal of money from public account, powers of sanctioning expenditure, preparation of budget, purchase and handling of stores, loans and advances to Government servants, etc.
+
+2. The rules contained in this volume apply to all departments. Officers of the Sikkim Public Works Department, Irrigation Department, Power Department and the Forest Department should follow these rules supplemented by special instructions, if any, contained in their departmental Codes or Manuals.
+
+3. The rules and instructions contained in this volume supersede the corresponding rules wherever exist.
+
+4. Finance Department will be responsible to keep this volume up-to date by issue of correction ships as and when necessary. The Accountant General and the heads of departments are requested to bring to notice of the Finance department any error or omission in this volume noticed by them and suggestion for corrections or additions that may be considered necessary.
+
+M.P. Pradhan  
+Gangtok  
+Secretary  
+The 1st September,1979.  
 Finance Department.
 
 ## PREFACE TO THE SECOND EDITION
 
-        The first edition of Sikkim Financial Rules was published in  September 1979.  The
-limited number of copies printed at  that time exhausted long back.  The growing
-demands from the  members of Accounts Services and others necessiated  publication of
-this edition.
-        2.  While doing so, opportunity has been taken to supplement  a number of rules on
-the basis of experience gained during  the last ten years to make the rules more clear and
-meaningful.  Two new chapters one on security deposits and the other on destruction of
-office records connected with accounts - have been incorporated.  Extracts of certain
-Articles of the Constitution of India which are referred to  in these rules or otherwise
-relevant have also been  incorporated as an Appendix for ready reference.
-        3.  Due to manifold increase in public expenditure during  the last ten years
-consequent on the launching of various  development schemes involving large outlay, the
-financial  powers delegated to various authorities as incorporated in  the first edition, and
-amended from time to time, were found  to be inadequate.  Adequate powers have now
-been provided in this edition. The heads of departments will also redelegate  powers, with
-the concurrance of Finance, to their subordinate  officers at various levels to facilitate
-speedy execution of  development schemes.
-        4.  Finance Department will keep this volume up-to date by  issue of corrected slips
-as and when necessary.  Any  ommission or error in the rules may be brought to the
-notice  of Finance Department for correction.
-    G.P.  PRADHAN
-        Gangtok
-      SECRETARY
-        The 1st September, 1989
-FINANCE DEPARTMENT
+The first edition of Sikkim Financial Rules was published in September 1979. The limited number of copies printed at that time exhausted long back. The growing demands from the members of Accounts Services and others necessiated publication of this edition.
 
+2. While doing so, opportunity has been taken to supplement a number of rules on the basis of experience gained during the last ten years to make the rules more clear and meaningful. Two new chapters one on security deposits and the other on destruction of office records connected with accounts - have been incorporated. Extracts of certain Articles of the Constitution of India which are referred to in these rules or otherwise relevant have also been incorporated as an Appendix for ready reference.
+
+3. Due to manifold increase in public expenditure during the last ten years consequent on the launching of various development schemes involving large outlay, the financial powers delegated to various authorities as incorporated in the first edition, and amended from time to time, were found to be inadequate. Adequate powers have now been provided in this edition. The heads of departments will also redelegate powers, with the concurrance of Finance, to their subordinate officers at various levels to facilitate speedy execution of development schemes.
+
+4. Finance Department will keep this volume up-to date by issue of corrected slips as and when necessary. Any ommission or error in the rules may be brought to the notice of Finance Department for correction.
+
+G.P.  PRADHAN  
+Gangtok  
+SECRETARY  
+The 1st September, 1989  
+FINANCE DEPARTMENT
 
 ## CHAPTER I: INTRODUCTORY AND DEFINITIONS
 
 
 ### Rule 1: Short title and commencement {#rule-1}
 
-    (1) These rules may be called the Sikkim Financial (Amendment) Rules, 2006.
-    (2) They shall come into force at once.
+(1) These rules may be called the Sikkim Financial (Amendment) Rules, 2006.
+
+> **Archive note:** As printed in this compiled volume, Rule 1 carries the short title of the Sikkim Financial (Amendment) Rules, 2006. Reproduced verbatim; see the review notes in the frontmatter.
+(2) They shall come into force at once.
 
 ### Rule 2: Definitions {#rule-2}
 
@@ -274,8 +110,8 @@ an order to the Public Works or irrigation or  Power Department to execute certa
 specified works at a stated sum to meet the administrative needs of the department
 requiring the work.
 
-(iii) Advance payment :means(a) a payment made on a running account to a
-contractor for work done by him but not measured.(b) Payment of other advance by
+(iii) Advance payment : means (a) a payment made on a running account to a
+contractor for work done by him but not measured. (b) Payment of other advance by
 the department as specified in the subordinate rules.
 
 (iv) Appropriation means the assignments, to meet specified expenditure, of funds
@@ -312,32 +148,43 @@ Constitution;
 (xii)  Controlling  Officer  means  a  head  of  department   or   other departmental
 officer  who  is  entrusted  with  the  responsibility  of controlling the  incurring  of
 expenditure  and/or  the  collection  of revenue;
+
 (xiii) Department means a department of  the  Government  of  Sikkim  as notified
 from time to time;
+
 (xiv) Disbursing  Officer  means  a  head  of office and also any other gazetted
 officer declared as such by the  Finance  Department  to  draw bills and  make
 payments  on  behalf of the State Government.  The term shall include a head of
 department  where  he  himself  discharges  such functions;
+
 (xv) Final payment means the last payment on a running account made to a
 contractor  in  full  settlement of the account relating to his contract when the contract
 has been completed or determined;
+
 (xvi) Finance Department means the Finance Department of the  Government of
 Sikkim;
+
 (xvii)  Financial  year means the year beginning on the 1st of April and ending on
 the 31st of March following;
+
 (xviii) Government means the Government of Sikkim;
+
 (xix) Governor means the Governor of Sikkim;
+
 (xx) Heads of Departments are Government servants declared to be such by
 Government.  A list of officers declared to be heads of departments  for purposes of
 these rules is contained in Appendix I;
+
 (xxi) Head of Office means (i) a gazetted officer declared as such under rule  57 and
 (ii) any other authority declared as such under any general or special orders of the
 competent authority;
 
 (xxii) Non recurring expenditure  means expenditure sanctioned as a  lump sum
 charge, whether the money be paid as a lump sum or by instalments;
+
 (xxiii) Pay and Accounts Office means the Pay and Accounts Office set up by the
 Government of Sikkim;
+
 (xxiv) Primary units of appropriation are detailed heads or objects of expenditure
 under which a grant or appropriation for charged expenditure is distributed and
 accounted for broadly under Revenue and Capital Major Heads. Each such detailed
@@ -367,20 +214,25 @@ Scholarships  and  stipends
 (vii)  Motor Vehicles
 
 (viii) Maintenance;
+
 (xxv) Public Account means Public Account of the State  referred  to  in Article
 266(2) of the Constitution;
+
 (xxvi)  Public  Works  means  civil  works  including  electricity   and irrigation,
 embankment and drainage works;
+
 (xxvii)  Reappropriation  means  the  transfer of funds from one primary unit of
 appropriation to another such unit;
+
 (xxviii)  Recurring  expenditure means the expenditure which is incurred at
 periodical intervals;
+
 (xxix) Subordinate authority means a department of the State Government or any
 other authority subordinate to the Government.
 
 ### Rule 3: Removal of doubts {#rule-3}
 
-where a doubt arises as to the interpretation of any of
+Where a doubt arises as to the interpretation of any of
 the provisions of these rules, the matter shall be referred to the Finance Department
 for decision.
 
@@ -395,7 +247,7 @@ for decision.
 
 (I) All moneys received by or on behalf of Government shall  be
 brought into Government account without delay.
-     (2) Under Article 284 of the  Constitution,  all  moneys  received  by  or
+(2) Under Article 284 of the  Constitution,  all  moneys  received  by  or
 deposited with any officer, employed in connection with the affairs of   the  State  in
 his  capacity  as  such, other than revenues or public  moneys raised or received by
 the Government, shall be paid into Public  Account of the State.  All moneys
@@ -1088,7 +940,7 @@ order to avoid the risk of  the  arrears  being claimed  over  again.    The dra
 officer shall also record a  certificate on the arrear bill under his dated signature to the
 effect  that -
 (i)      no part of the amount claimed has been drawn previously; and
-     (ii)      a note of the arrear claim has been made in the  office  copy  of
+(ii)      a note of the arrear claim has been made in the  office  copy  of
           the  bills for the period to which the claim pertains.
 
 
@@ -1445,9 +1297,9 @@ technical  sanction to the Accountant General.
 
 (1) All  rules,  sanctions or orders shall come into force from the  date of issue
 unless any other date from which they  shall  come  into  force is specified therein.
-       (2) No  expenditure  shall be incurred against a sanction unless funds  are made
+(2) No  expenditure  shall be incurred against a sanction unless funds  are made
 available  to  meet  the  expenditure  by valid appropriation  or reappropriation.
-       (3) Orders  sanctioning  the  creation of a temporary post should   specify the
+(3) Orders  sanctioning  the  creation of a temporary post should   specify the
 duration of the post and the date from which it is   created, whether it be the date of
 entertainment or otherwise.
 
@@ -1459,7 +1311,7 @@ entertainment or otherwise.
 (1) Retrospective effect shall not be given by competent authorities to sanctions
 relating to revision of pay or grant of concessions to Government servants, except in
 very special circumstances, without previous consent of the Finance Department.
-       (2) No posts shall be created from a retrospective date without the prior consent
+(2) No posts shall be created from a retrospective date without the prior consent
 of  the  Finance  Department  and  the appointing   authorities  should  avoid  making
 appointments against posts in anticipation of their creation.
 
@@ -2630,7 +2482,7 @@ loses,  deficiencies  or  depreciation  in value of stores.
 ### ANNEXURE
 
  ( See rule 127 )
-        The Public Accounts Committee 1977-78 in their first report on the accounts of
+The Public Accounts Committee 1977-78 in their first report on the accounts of
 Electricity (Power) Department has observed:   The Committee feels that to avoid
 malpractices, contracts for  purchase/supply should be with registered and reputed
 firms only.   The Committee recommends that in future all purchases over rupees one
@@ -2830,14 +2682,19 @@ to  contractors  during  the  execution  of  a  work shall invariably be recover
 their bills for the value of work done or supplies made  before  final  payment  is
 made, which must in no case be permitted without detailed  measurement.
 
-        However it may become necessary to make some advance payment to original
+However it may become necessary to make some advance payment to original
 manufacturers of equipments, firms holding maintenance contracts with the
 Government for servicing of office equipment or part payment to be made to suppliers
 depending on the terms & conditions incorporated in a supply order. In such cases,
 advance payment may be permitted not exceeding the following limits:-
+
 (i) Thirty percent of the total value of the supply order to original manufacturer of
-equipments. (ii) Fifty percent of the total value of the supply order to a State or
-Central Government Agency or a Public Sector Undertaking. (iii) Fifty percent of the
+equipments.
+
+(ii) Fifty percent of the total value of the supply order to a State or
+Central Government Agency or a Public Sector Undertaking.
+
+(iii) Fifty percent of the
 total value of the Annual Maintenance Contract for maintenance of Office Equipment.
 
 
@@ -3522,8 +3379,10 @@ the head of department at least 15 days before the festival.
 (1) The advance shall be admissible to all  regular
 Government servants.  The advance shall not be admissible to a  Government
 servant  under  suspension  or  on  leave  preparatory  to  retirement.
+
 Note - The advance may  also  be  granted  to  work-charged  employees
 drawing salary on regular scale of pay.
+
 (2)  Where  the  Government  servant  is  of  a  temporary status, he shall
 furnish a surety  from a  permanent  Government  servant  of  equal  or  higher  status
 than him undertaking to repay in full to Government in  the event of the failure of the
@@ -3534,7 +3393,7 @@ former to repay the advance.
 (1) An advance under this section shall not be granted to a Government  servant
 more than once in a calendar year.
 
-          (2) Where a Government servant is transferred  from  one  establishment  to
+(2) Where a Government servant is transferred  from  one  establishment  to
 another  and  applies to the latter for the grant of an advance on the  eve of an
 important festival, he shall furnish in  his  application  a  certificate to the effect that
 he had not drawn any such advance prior  to his transfer within the same calendar
@@ -3679,7 +3538,7 @@ incorporated in the agreement.
 
 The security to be taken from a Government servant  or a
 contractor shall be in one of the following recognised forms :
-     Forms   of security
+Forms   of security
 Conditions
 (i)     Cash
 (1) Government will not pay any interest
@@ -3960,7 +3819,7 @@ Information Technology Department
  ( See Rule 49 )
 CASH   BOOK
 OFFICE OF ................
-      MONTH OF ................................
+MONTH OF ................................
                                  RECEIPT
                             PAYMENT
 D
@@ -4530,7 +4389,7 @@ SERVICES & FAMILY
 WELFARRE DEPARTMENT.
    a) Purchase of medicines, drugs,
 serum and vaccines.
-     (b)
+(b)
 Emergency
 purchase
 of
@@ -4556,7 +4415,7 @@ exercise
  per
 SPWD
  Code.
-     Full
+Full
 Powers
 Full
  Power
@@ -4702,7 +4561,7 @@ hospital    quarters.
    h).Repairs to Hospital
 equipments and accessories
    i)100% Centrally   Sponsored
-     Family
+Family
 Planning
 /
 AIDS
@@ -4834,7 +4693,7 @@ for functional vehicles only.
  c).Registration fee of vehicles.
  d).Insurance premium of  vehicles.
  e).Payment of hire charges
-    to private truck owners.
+to private truck owners.
 POLICE     DEPARTMENT
  a)Diet charges for accused    persons.
  b).Hiring of Private vehicles for
@@ -5441,17 +5300,17 @@ Expenditure
                                                             Non-recurring     Recurring     Budget provision
 (1)
                     (2)
-        (3)
+(3)
 (4)
 
 (i)   During the first year
                     ......
-       .......
+.......
 .....
 
 (ii)  During the subsequent year                 .......                 ......
 ....
-       (year wise)
+(year wise)
 
 (iii) Total expenditure on the  scheme        ......                  ......
 ..…
@@ -5612,14 +5471,14 @@ Sl.    Date of        Number      Number     Number     Amount   Supplementary  
 No.  transaction  and name    and date     and date     advanced Appropriation       of
 after       of officer-
                             of grant      of applic    of order
-    Act providing      advance  each        in-charge
+Act providing      advance  each        in-charge
                  or  appr-     ation for     making                      for  the               resumed  transac-
                  opriation     advance     the
-    additional
+additional
 tion
                                                  advance                      expenditure
 (1)     (2)                (3)            (4)              (5)              (6)            (7)
-    (8)          (9)           (10)             (11)
+(8)          (9)           (10)             (11)
 Note  1:- The balance should be struck after each transaction.
 Note  2:- The amount of the advances should be entered  in  black  ink when made and in red ink  when
 resumed.
@@ -5670,7 +5529,7 @@ APPLICATION  FORM  FOR  LOAN  UNDER  THE  HOUSING  SCHEME
          Particulars
 1\. Name (Block letters)
 .........................
-        of Loanee.
+of Loanee.
 2\. Designation
 ..................................
 3\. Department
@@ -5678,8 +5537,8 @@ APPLICATION  FORM  FOR  LOAN  UNDER  THE  HOUSING  SCHEME
 4\. Place of Posting
 .............................
 5\. Whether Temporary/Permanent/Officiating/Adhoc/
-        Passport
-      Co-terminus
+Passport
+Co-terminus
 ..................................
 6\. Date of First appointment               ....................
            Photo.
@@ -5699,44 +5558,44 @@ d) Is it clearly demarcated and developed?.........
 e) Approximate area in (sq. ft.)....................
 f) Cost/actual amount paid........................
 g) If not purchased, when
-    proposed to be aquired ?...........................
+proposed to be aquired ?...........................
 h) Unexpired portion of Lease if not freehold   ..………….
          Note  : Copy  of Parcha / Lease / Sale Deed to be attached  with  this  application.
 
 B :  CONSTRUCTION
-     ————————————————————————————————
-      Floor-wise area
+————————————————————————————————
+Floor-wise area
   Estimated      Amount of advance     No. of
-      to be constructed                  Cost.          required for land
+to be constructed                  Cost.          required for land
 instalments
-      (in Sq. Ft.)
+(in Sq. Ft.)
             Construction/ Both.     for repayment.
-     ————————————————————————————————
+————————————————————————————————
              1                                       2
-     ————————————————————————————————
-        Ground Floor
-        1st Floor
-        2nd Floor
-        ————————————————————————————————
-        13.  If  advance is required for enlarging  the  existing  house, please state.
+————————————————————————————————
+Ground Floor
+1st Floor
+2nd Floor
+————————————————————————————————
+13.  If  advance is required for enlarging  the  existing  house, please state.
 a)   Plot No.                 ................................
 b)   Location                 ................................
 c)   Plinth Area (in sq. ft.)  ................................
 d)   Plinth Area proposed for
-      enlargement (in sq. ft.)  ................................
+enlargement (in sq. ft.)  ................................
 e)   Cost of construction/
-     acquisition of existing house...........................
+acquisition of existing house...........................
 f)   Cost of proposed enlargement    ..........................
 g)   Total plinth area (c+d)    ...............................
 h)   Total cost (e+f)           ...............................
 i)   Amount of advance required................................
 j)   Number of instalments for .............................
-      repayment.
-        NOTE :  If the enlargement is proposed on  any  floor  other  than  ground  floor,  a
+repayment.
+NOTE :  If the enlargement is proposed on  any  floor  other  than  ground  floor,  a
 certificate from  an approved Engineer (UD&HD/RDD/PWD) to the  effect  that  the
 foundation  of  the existing structure can safely take the load of the proposed
 enlargement,  should be enclosed).
-        14.  If advance is required for purchasing a ready built house/flat, please state.
+14.  If advance is required for purchasing a ready built house/flat, please state.
 a) Location with address
  .........................
 b) Plinth Area
@@ -5746,7 +5605,7 @@ c) When constructed
 d) Price settled
   ......................
 e) The agency from whom to be
-     purchased
+purchased
   ....................
 f) Amount
 a) already paid ...................
@@ -5770,7 +5629,7 @@ c)  Present fair market value
               house or enlargement to the
               existing house
  ........................
-     16.  a) Is your title to the land/
+16.  a) Is your title to the land/
          house undisputed and free
          for encumbrances?  .
 ...........................
@@ -5788,7 +5647,7 @@ c)  Present fair market value
          road, water supply, drainage,
          sewerage, street lighting etc?.
  ...................
-    17.   In case you are due to retire from
+17.   In case you are due to retire from
          service within ten years of the
          date of this application and are
          eligible for the grant of gratuity
@@ -5802,7 +5661,7 @@ c)  Present fair market value
          retirement from whole or any specified
          part of the gratuity that may be sanctioned to you ?.....................
 
-     18.  (For AIS employees in State Cadre/Deputation).
+18.  (For AIS employees in State Cadre/Deputation).
          If Rule 5 (b) is applicable to your case?  If so, state.
          a) The name, designation, scale of pay,
          department /office etc.  of the permanent
@@ -5816,21 +5675,21 @@ c)  Present fair market value
 a) Parcha copy or Sale/ Lease Deed copy ?
 .....................
 b) The relevant construction Plan (Blue Print Plan)
-     approved by the UD&HD/RD for Urban/Rural area
-    respectively
+approved by the UD&HD/RD for Urban/Rural area
+respectively
 .....................
 c) Detailed construction estimates  based on PWD Schedule, signed
-     by a qualified Junior Engineer/Engineer?
+by a qualified Junior Engineer/Engineer?
 .....................
 DECLERATION
-        1.   I  solemnly  declare  that the information furnished by me in  reply to the various
+1.   I  solemnly  declare  that the information furnished by me in  reply to the various
 items indicated above and certificate given  below is true to the best of my knowledge
 and  belief.    In  the event  of availing of loan by misrepresentation, I undertake to refund
 the loan amount in full alongwith the interest.
-        2.  I have read the rules regulating  the  grant  of  advance  to  central/   State
+2.  I have read the rules regulating  the  grant  of  advance  to  central/   State
 Government  servants  for  purchase  of  land/  purchase/ Construction of building etc.
 and agree  to  abide  by  the terms and conditions stipulated therein.
-        3.  I certify that:
+3.  I certify that:
 (1) I have not taken any House Building Advance from the State Government
 under this rule.
 *(2) My wife/husband........................who  is  employed as  .....................  in the
@@ -5838,9 +5697,9 @@ Department of ................  has not taken any H.B.A.  loan from State Govern
 under this rule, nor shall she/he apply for the same in future if granted to me.
              (*3)  My wife/husband is not a Government servant.
          ( * Strike out whichever is not applicable )
-        Station:.................
+Station:.................
 Signature of Applicant........
-        Dated:...................
+Dated:...................
 Designation..................
                         Department/Office in which employed................
 
@@ -5876,7 +5735,7 @@ unencumbered titled to the property.
          11.  Repaying capacity:
 a) Proposed rate of recovery  ..................
 b) Amount recoverable at the
-     proposed rate of recovery  ..................
+proposed rate of recovery  ..................
 c)  Amount adjustable from DCRG ................
 d) Total (b+c)
 .................
@@ -5890,8 +5749,8 @@ d) Total (b+c)
 15\.  Rate of recovery :
          a) Principal Rs.....................in...................... instalments of Rs.........................each.
          b) Interest Rs..........................in …………...instalments of Rs.........................each.
-    16.  An advance of Rs.........................................is recommended for  sanction.
-        Signature of  D.D.O.
+16.  An advance of Rs.........................................is recommended for  sanction.
+Signature of  D.D.O.
                                   Signature of Head of Department/
                                                                                      Head  of      Office.
 
@@ -5942,7 +5801,7 @@ OF MOTOR CONVEYANCES
                             from the date of drawal of the advance;
 
 (iv) I shall insure it from the date of taking delivery of it.
-        Date ...................
+Date ...................
 Applicant’s Signature.
 
 
@@ -5951,30 +5810,30 @@ Applicant’s Signature.
  (See Rule 202)
 AGREEMENT-CUM-MORTGAGE BOND FOR ADVANCE FOR
 PURCHASE OF MOTOR CONEYANCE
-        Full name (in block letters)
-        Fathers name
-        Residence
-        Category/description of the motor conveyance proposed to be  mortgaged
-        Amount of advance - Rs
+Full name (in block letters)
+Fathers name
+Residence
+Category/description of the motor conveyance proposed to be  mortgaged
+Amount of advance - Rs
 (Rupees………………)
-        Rate of interest-
+Rate of interest-
 per cent per annum.
-        Repayment Schedule :
-        (1) monthly instalment of
+Repayment Schedule :
+(1) monthly instalment of
 Rs.
-        (2) Last instalment :
+(2) Last instalment :
 Rs.
 ——————
  ——————
-        Followed by payment of accrued interest as per rule 197 :
-        Particulars of sureties :
-        First
+Followed by payment of accrued interest as per rule 197 :
+Particulars of sureties :
+First
 Second
-        Name
-        (in block letters)
-        Designation
-       Address
-        I agree to repay the loan granted by the Government of Sikkim in the manner
+Name
+(in block letters)
+Designation
+Address
+I agree to repay the loan granted by the Government of Sikkim in the manner
 indicated above.  If at any time any instalment falls into arrear for more than two months,
 or if I cease to be in service or die before repayment of the entire loan, the Government of
 Sikkim may take possession of and recover the loan together with accrued interest by sale
@@ -5982,25 +5841,25 @@ of the vehicle  which is mortgaged to the Governor.
 Date :
 Signature of applicant.
 
-        Should the borrower die or become insolvent or at any time  ceases to be in service
+Should the borrower die or become insolvent or at any time  ceases to be in service
 of the Government, we hold ourselves  responsible jointly and severally, for the
 repayment of the whole  or so much of the said principle sum as shall then remain unpaid
 and the interest due on the said sum in one instalment.
-        ————————————————————————————————
-        (Signature of first surety)
+————————————————————————————————
+(Signature of first surety)
 (Signature of second surety)
-        Date
 Date
-        Executed in the presence of Secretary, Finance Department Government of Sikkim.
+Date
+Executed in the presence of Secretary, Finance Department Government of Sikkim.
 Secretary, Finance Department
-        Full particulars of the motor conveyance :
-        1) Description
-       2) Registration number
-       3) Name of Insurance Company
-       4) Number of Insurance Policy
+Full particulars of the motor conveyance :
+1) Description
+2) Registration number
+3) Name of Insurance Company
+4) Number of Insurance Policy
 Signature of loance.
-        ————————————————————————————————
-        Countersigned.  The insurance policy taken on the motor conveyance contains the
+————————————————————————————————
+Countersigned.  The insurance policy taken on the motor conveyance contains the
 clause as per Note 3 below rule 203 of the Sikkim Financial Rules.
  Date :
 Secretary,Finance Department.
@@ -6009,24 +5868,24 @@ Secretary,Finance Department.
 ## APPENDIX 10
 
 (See Rule 217)
-      Destruction of office records connected with accounts
-        The destruction of records (including correspondence) shall  be governed by the
+Destruction of office records connected with accounts
+The destruction of records (including correspondence) shall  be governed by the
 following rules and such other subsidary rules consistent therewith as may be prescribed
 by Government in this  behalf with the concurreance of the Accountant General.
 1\.   The following shall on no account be destroyed :-
-     i)  Records connected with expenditure which is  within  the period of limitaition fixed
+i)  Records connected with expenditure which is  within  the period of limitaition fixed
 by law.
-     ii) Records connected with expenditure on projects,  schemes or  works  not
+ii) Records connected with expenditure on projects,  schemes or  works  not
 completed, although  beyond  the  period  of limitaion.
-     iii)  Records connected with claims to service and  personal matters affecting persons
+iii)  Records connected with claims to service and  personal matters affecting persons
 in the service except as indicated in the annexure to this appendix.
-     iv)  Orders  and  sanction of a  permanent  character  until revised.
-        v) If record is required in connection with disposal of another record the fermer will
+iv)  Orders  and  sanction of a  permanent  character  until revised.
+v) If record is required in connection with disposal of another record the fermer will
 not be webbed out until after all the issues in the later have been decided oven though the
 retention period marked on the farmer may have expired in the  meantime.  In fact, the
 retention periods initially marked on suchrecords should be reviewed from time to time
 and where necessary  revised suitably.
-        2.  Full detail shall be maintained permanentaly in each office,  of the records
+2.  Full detail shall be maintained permanentaly in each office,  of the records
 destroyed from time to time.
 
 
@@ -6553,7 +6412,7 @@ Consolidated  Fund of the State.
 INSTRUCTION FOR ROUNDING OFF TRANSACTION IN GOVERNMENT
 ACCOUNT
  (See Rule 32 (xiv)
-        The following transactions of Government involving fractions of a rupee shall be
+The following transactions of Government involving fractions of a rupee shall be
 brought to account by rounding off to the nearest rupee  (fraction of 50 paise and above
 to be rounded off to the next higher rupee and fraction of less than 50 paise be ignored:-
 (1) Personal claims of Government servants and pensioners:-
@@ -6851,7 +6710,7 @@ per annum per Truck/Bus/Heavy vehicles may be incurred from the 11th year
 onwards. The yearly ceiling amount shall be calculated on cumulative basis so
 that in the event of saving within the ceiling in any previous year the same can be
 carried over the next year for maintenance of a vehicle.
-      Exceptions:-
+Exceptions:-
 (a)The Heads of Departments/Heads of Offices can exercise their discretion to get
 the vehicle repairs in private garages and sanction the expenditure if the cost of
 repairs does not exceed Rs5,000/-in each case duly following the prescribed
@@ -7019,13 +6878,13 @@ purchase.
 after coverage of kilometers as specified below:-
 
 1\.
-     Maruti (Car/Van)  - 20,000 Km..
+Maruti (Car/Van)  - 20,000 Km..
 2\.
-     Ambassador         - 18,000 Km.
+Ambassador         - 18,000 Km.
 3\.
-     Premier Padmini   - 20,000 Km.
+Premier Padmini   - 20,000 Km.
 4\.
-     Jeep/Gypsy/Bolero- 15,000 Km.
+Jeep/Gypsy/Bolero- 15,000 Km.
 (d) The expenditure will not be included in the cumulative ceiling of expenditure under
 Schedule I to this Appendix but noted in the appropriate column of History Sheet and
 relevant record of the vehicle.
@@ -7167,7 +7026,7 @@ requested to comply.
 Sd/-
 (T.T. Dorji),IAS,
 PRINCIPAL SECRETARY
-       FINANCE, REVENUE & EXPDT. DEPTT.
+FINANCE, REVENUE & EXPDT. DEPTT.
 
 GOVERNMENT OF SIKKIM
 FINANCE DEPARTMENT
@@ -7207,7 +7066,7 @@ such  Draft / Cheques shall  be  made  in  the reverse of the challan by the
 Depositor.
 
             (5)  Money payable in form of Draft / Cheques into Bank by  the department,
-      the  procedure  under 3 & 4  above  shall  be  adhered to strictly.
+the  procedure  under 3 & 4  above  shall  be  adhered to strictly.
 (6) Procedure by Bank:
  (a) On reciept of Challan from the Department/Private  person  or  party they
 shall ensure that all the three forms  are  filled  up  properly  and  signed  by
@@ -7407,22 +7266,22 @@ by  the  Financial  Advisor  in  the  Department before sanction by the Head of
 Department.
 2\.  The  Financial  Advisor  will  take  into  account   the  following items of
 expenditure, to determine the quantum of advance.
-        a)  Daily  allowances ae per Rule 29, Column(c)  of  the  TA Rules for the number
+a)  Daily  allowances ae per Rule 29, Column(c)  of  the  TA Rules for the number
 of days on tour.
-       b)  Air Fare/Railway Fare/Roadway Fare as entitled as per the TA Rules.
-       c)  Room Rent for stay in Sikkim House/New Sikkim  House  at  Delhi  and STCS
+b)  Air Fare/Railway Fare/Roadway Fare as entitled as per the TA Rules.
+c)  Room Rent for stay in Sikkim House/New Sikkim  House  at  Delhi  and STCS
 Guest House, Calcutta for the number  of  days of stay on tour.
-       d)  Mileage allowance as per Rule 30 of the TA Rules for 200  KM within one
+d)  Mileage allowance as per Rule 30 of the TA Rules for 200  KM within one
 Municipal Area.
-       3.  Normaly only 75 % of the estimated expenditure is to  be  granted as advance.
-       4.  All advances will be fully settled in the final TA  Bill  for the journey actually
+3.  Normaly only 75 % of the estimated expenditure is to  be  granted as advance.
+4.  All advances will be fully settled in the final TA  Bill  for the journey actually
 performed.
-       5.  The  AO(Hq)/DDO(Hq)  shall  be  fully  responsible   for  settlement of such
+5.  The  AO(Hq)/DDO(Hq)  shall  be  fully  responsible   for  settlement of such
 advances as per Rule 216 of SFR.
-       6. Second advance shall not be sanctioned until the previous  advance taken is settled
+6. Second advance shall not be sanctioned until the previous  advance taken is settled
 in full.
 
-      All  Heads  of Department /Office,the Pay and Account  Office  in  particular  shall
+All  Heads  of Department /Office,the Pay and Account  Office  in  particular  shall
 insure  that  all  the  above  directives  are  properly adhered to by the Department, failing
 which, the Pay and  Account Office shall not pass the bill.
   Sd/-
@@ -7432,7 +7291,7 @@ Secretary-Finance.
 
  GOVERNMENT OF SIKKIM
  FINANCE DEPARTMENT
-    No.51/Fin/Acctt.
+No.51/Fin/Acctt.
 Dated:28/04/97
 OFFICE MEMORANDUM
 SUBJECT: SANCTION OF FURNISHING OF GOVERNMENT VEHICLES -
@@ -7440,7 +7299,7 @@ REGARDING
          In  supersession of our O.M. No.14/Fin. dated  06/05/95  the  following  guidelines
 shall be strictly followed in  respect  of  servicing  and  furnishing of Government
 vehicles  purchased  by  various Government Departments.
-    1.  The  servicing  of each  Government   vehicles  inclusive  of  lubricants will be
+1.  The  servicing  of each  Government   vehicles  inclusive  of  lubricants will be
 restricted to :
 a) Ambassadors
 Rs.2,500/-
@@ -7449,9 +7308,9 @@ Rs.2,000/-
 c) Jeep/Pick-up
 Rs.2,500/-
 NOTE :  Servicing shall be restricted to :
-    i.)  a) Once in three months for touring vehicles.
+i.)  a) Once in three months for touring vehicles.
 b) Once in 4 months for local duty vehicles.
-    ii)  The  above provision shall not be applicable till  the  free  services given by the
+ii)  The  above provision shall not be applicable till  the  free  services given by the
 manufacture is exhausted.
    iii) The cost of furnishing of vehicles shall be restricted to :
            a) Rubber / Jute Footmats  - 4 Nos.per vehicle at a cost not exceeding Rs. 200/-
@@ -7730,7 +7589,7 @@ dated 29.9.83,  8/Fin dated  21.7.84 and 2/Fin dated 21.4.94.
 It is, however, noticed that the procedure laid down is often violated  in purchases
 being made by the Government Departments.
 In compliance with the above rules read with Finance Department Circulars, it is
-reiterated that all purchases should me made through State Trading Corporation of Sikkim.
+reiterated that all purchases should be made through State Trading Corporation of Sikkim.
 Sd/-
 ( Tashi Tobden )
 Secretary – Finance.
@@ -7797,7 +7656,7 @@ check for coding the proper  classification at the time of preparation of bills 
 same time the Chief Pay & Accounts Officer  is .also advised to ensure strict compliance
 of the above instructions before passing any bills.
 Sd/- Tashi Tobden, IAS
-       Secretary  Finance.
+Secretary  Finance.
 
 FINANCE DEPARTMENT
 GANGTOK.
