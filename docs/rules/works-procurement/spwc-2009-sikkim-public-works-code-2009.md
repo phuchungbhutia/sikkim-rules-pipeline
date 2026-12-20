@@ -58,26 +58,26 @@ Roads and Bridges Department
 
 SIKKIM PUBLIC WORKS CODE 2009
 
-| Chapter | Subject | Page No. |
-| :--- | :--- | :--- |
-| I | Extent of application |  |
-| II | Definition | 1 – 7 |
-| III | General outlines and system of accounts | 7 - 12 |
-| IV | Relation with Audit | 12 - 17 |
-| V | Appropriation and control of expenditure | 17 - 22 |
-| VI | Withdrawal of money from Government account | 22 - 32 |
-| VII | Stores | 32 - 46 |
-| VIII | Transfer entries | 46 - 48 |
-| IX | Receipt of Money | 48 - 52 |
-| X | Works accounts | 52 - 68 |
-| XI | Stock suspense accounts |  |
-| XII | Workshop account |  |
-| XIII | Deposits | 69 - 77 |
-| XIV | Transactions with other Division / Department | 77 - 78 |
-| XV | Contingent charges | 78 - 78 |
-| XVI | Accounts to be maintained by Sub-Division | 79 - 82 |
-| XVII | Accounts of Circle / District Office | 82 - 88 |
-| XVIII | Miscellaneous | 88 - 94 |
+| Chapter | Subject |
+| :--- | :--- |
+| I | Extent of application |
+| II | Definition |
+| III | General outlines and system of accounts |
+| IV | Relation with Audit |
+| V | Appropriation and control of expenditure |
+| VI | Withdrawal of money from Government account |
+| VII | Stores |
+| VIII | Transfer entries |
+| IX | Receipt of Money |
+| X | Works accounts |
+| XI | Stock suspense accounts |
+| XII | Workshop account |
+| XIII | Deposits |
+| XIV | Transactions with other Division / Department |
+| XV | Contingent charges |
+| XVI | Accounts to be maintained by Sub-Division |
+| XVII | Accounts of Circle / District Office |
+| XVIII | Miscellaneous |
 
 ### Registers & Forms (as listed in the Table of Contents)
 
@@ -105,7 +105,7 @@ SIKKIM PUBLIC WORKS CODE 2009
 - Register of unpaid wages (FORM 20)
 - Muster  Roll (FORM 21)
 - Measurement Book (FORM 23)
-- Work Bill Form (FORM 24) — pages 103 - 104
+- Work Bill Form (FORM 24) — pages
 - Hand receipt Form (FORM 28)
 - Contractors Ledger (FORM 43)
 - Deviation Statement (FORM 44)

@@ -41,12 +41,12 @@ Government rules are scattered across Drive folders, gazette scans and departmen
 - **Validate** deterministically (frontmatter, taxonomy whitelist, `<details>` balance, orphaned amendments, US-spelling warnings).
 - **Index** the result into a master index, amendment matrix, category/tag indexes, changelog and `llms.txt`, and **publish** it as a static site.
 
-The archive currently holds 63 formatted rule documents across six categories (plus duplicates and skipped fragments recorded in the registry).
+The archive currently holds 73 formatted rule documents across six categories (plus duplicates and skipped fragments recorded in the registry).
 
 ## Features
 
 - **Six-stage pipeline** (`scripts/00`–`08`) from Drive inventory to published site.
-- **Deterministic post-processing** (`scripts/08_postprocess.py`, run automatically after every format/save and sweepable over the archive): strips TOC page numbers, splits inline enumerations and notes onto their own blocks, splits headings merged with body text, and removes duplicate mid-document attribution footers left by chunked formatting. Flattened-table and residual-enumeration lints are reported for follow-up.
+- **Deterministic post-processing** (`scripts/08_postprocess.py`, run automatically after every format/save and sweepable over the archive): strips TOC page numbers (dot-leader tails, trailing dash numbers, and whole page columns in Contents tables — Contents regions only, so rule/para ranges and dates in headings are preserved), splits inline enumerations and notes onto their own blocks, splits headings merged with body text, and removes duplicate mid-document attribution footers left by chunked formatting. Flattened-table and residual-enumeration lints are reported for follow-up.
 - **Content deduplication** at three levels: exact bytes (`previous_urls`), same title in another format (`drive_duplicates.json`), and same document under a different name (`duplicate_of` in `state.json`).
 - **Verbatim formatting contract** (`config/ai_prompts.md`, `FORMATTING_BRIEF.md`): no summarising, no truncation, British spellings preserved, tables preserved and stitched across pages, only unmistakable OCR errors fixed.
 - **Dual amendment handling**: amendments are separate files linked via `amends`; the base rule gets `★` markers and `<details>` blocks with the previous text.

@@ -303,12 +303,11 @@ Annexure II : Sample letter for commencement of work
 SECTION 20 : SECURITY DEPOSIT AND PERFORMANCE GUARANTEE
 20.1 Performance Guarantee
 20.2 Security deposit  
-..................................................................................................................  
 20.3 Forms of Security Deposit
 20.4 Repayment/Retransfer of Security Deposit
 20.5 FDR’s as Security Deposit
 Annexure: Form of Performance Guarantee/Bank Guarantee Bond
-SECTION 21 : REFUND OF SECURITY DEPOSIT AND PERFORMANCE GUARANTEE 108-109  
+SECTION 21 : REFUND OF SECURITY DEPOSIT AND PERFORMANCE GUARANTEE
 21.1 Conditions for refund of security deposit and performance guarantee
 21.2 Refund of security deposit in cases of delay in final bill
 21.3 Effecting of recoveries
@@ -331,7 +330,7 @@ SECTION 23 : EXTRA, SUBSTITUTED AND DEVIATED ITEMS OF WORK
 23.2 Extra/Substituted Items
 23.3 Determination of rates for deviated/extra/substituted items
 23.4 Measurements for inadmissible items
-23.5 Rates for extra items allowing overheads on stipulated material supplied to contractor.116  
+23.5 Rates for extra items allowing overheads on stipulated material supplied to contractor.
 SECTION 24 : SITE ORDER BOOKS AND INSPECTION REGISTERS
 24.1 Maintenance of Site Order Books
 24.2 Maintenance of Inspection Register
@@ -392,7 +391,7 @@ SECTION 31 : ADVANCE PAYMENTS
 31.3 Advance payment to private firms/autonomous bodies for chemical analysis and  
 testing of materials
 31.4 Secured advances
-31.5 Grant of mobilization advance to the contractors for executing capital intensive works 144  
+31.5 Grant of mobilization advance to the contractors for executing capital intensive works
 31.6 Grant of advance for plant and machinery and for shuttering material
 SECTION 32 : GENERAL GUIDANCE FOR OPERATION OF CONTRACT CLAUSES
 32.1 Clause 2 of CPWD Forms No. 7 & 8 and clause 16 of the CPWD Form No. 12
@@ -653,7 +652,7 @@ Appendix 1 Financial Powers Delegated to CPWD Officers
 Appendix 2 Proformae
 Appendix 3 Letter of Acceptance of Deposit Works
 Appendix 4 Proforma For Particulars To Be Furnished By Administrative Departments  
-When Initiating Building Projects Which Are To Be Executed By The CPWD .. 299  
+When Initiating Building Projects Which Are To Be Executed By The CPWD ..
 Appendix 5 Revised Scale of Plinth Area
 Appendix 6 History Sheet of Estimate
 Appendix 7 Details of Measurements
@@ -714,7 +713,7 @@ Appendix 41  Revenue Receipts
 Appendix 42  Estimates of Foreign Grants Concerning The……… ……….Ministry/ ..................  
 Department of
 Appendix 43  Estimates of Interest Receipts & Loan Repayments
-Appendix 44  Statement of Accepted Estimates of Plan Expenditure of Ministry/Department of 406  
+Appendix 44  Statement of Accepted Estimates of Plan Expenditure of Ministry/Department of
 Appendix 45  Register of Observation Memos received from the Chief  
 Technical Examiner
 Appendix 46  Register showing overpayment assessed/pointed out by C.T.E.  

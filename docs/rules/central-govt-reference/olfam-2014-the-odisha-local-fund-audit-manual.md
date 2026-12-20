@@ -65,21 +65,21 @@ Finance Department
 
 ## CONTENTS {#contents}
 
-| Chapter No. | Chapters | Page |
-| :--- | :--- | :--- |
-| 1 | Introductory | 1-2 |
-| 2 | Origin and Evolution | 3-8 |
-| 3 | Odisha Local Fund Audit Act, Rules & Notifications | 9-20 |
-| 4 | General Principles, Objectives, Mandate, Methodology, Standards and Ethics | 21-38 |
-| 5 | Plan and Programme | 39-44 |
-| 6 | Concepts of Financial and Thematic Audit | 45-57 |
-| 7 | Powers and Functions of Auditors | 58-70 |
-| 8 | Automation of Local Fund Audit (ALFA) | 71-80 |
-| 9 | Audit Procedures | 81-112 |
-| 10 | Annual Report | |
-| 11 | Surcharge Action & Appeal | 114-116 |
-| 12 | Inspection and Monitoring | 117-120 |
-| 13 | Miscellaneous | 121-126 |
+| Chapter No. | Chapters |
+| :--- | :--- |
+| 1 | Introductory |
+| 2 | Origin and Evolution |
+| 3 | Odisha Local Fund Audit Act, Rules & Notifications |
+| 4 | General Principles, Objectives, Mandate, Methodology, Standards and Ethics |
+| 5 | Plan and Programme |
+| 6 | Concepts of Financial and Thematic Audit |
+| 7 | Powers and Functions of Auditors |
+| 8 | Automation of Local Fund Audit (ALFA) |
+| 9 | Audit Procedures |
+| 10 | Annual Report |
+| 11 | Surcharge Action & Appeal |
+| 12 | Inspection and Monitoring |
+| 13 | Miscellaneous |
 
 ---
 

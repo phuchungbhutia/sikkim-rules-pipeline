@@ -29,28 +29,28 @@ review_notes: "Verbatim parsing of Part 1 of 4 of the Comptroller and Auditor Ge
 
 ## Contents
 
-| Chapter | Chapter Heading | Page No. |
-| :--- | :--- | :--- |
-| Preface | | iii |
-| Chapter I | Financial Audit - An Overview | |
-| Chapter II | Operational Guidelines for Financial Audit of PRIs | |
-| Annexure - A | System of Accounts in Government and PRIs | |
-| Annexure - B | Audit Working Papers (AWP) formats | |
-| AWP-1 | Audit Plan | |
-| AWP-1A | Background information and macro issues relevant to audit plan. To be filled up using information circulated annually by DLFA/LFA/equivalent | |
-| AWP-1B | Planning by auditor before visiting the auditee for conduct of audit | |
-| AWP-1C | Supplement to Audit Plan after initial procedures in the Auditee Organisation | |
-| AWP-2 | Analytical Procedures | |
-| AWP-3 | Substantive checking of Receipt and Payment Account | |
-| AWP-4 | Substantive checking of Receipt Vouchers | |
-| AWP-5 | Substantive checking of Payment Vouchers | |
-| AWP-6 | Substantive checking of Treasury and Bank Reconciliation Statement | |
-| AWP-7 | Substantive checking of Register of Immovable property | |
-| AWP-8 | Substantive checking of Register of Movable property | |
-| AWP-9 | Substantive checking of Inventory Register | |
-| AWP-10 | Substantive checking of Demand Collection and Balance Register | |
-| AWP-11 | Compliance with Auditing Standards / Guidelines for Financial Audit of PRIs | |
-| Annexure-C | Format of Audit Certificate with appended report | |
+| Chapter | Chapter Heading |
+| :--- | :--- |
+| Preface |  |
+| Chapter I | Financial Audit - An Overview |
+| Chapter II | Operational Guidelines for Financial Audit of PRIs |
+| Annexure - A | System of Accounts in Government and PRIs |
+| Annexure - B | Audit Working Papers (AWP) formats |
+| AWP-1 | Audit Plan |
+| AWP-1A | Background information and macro issues relevant to audit plan. To be filled up using information circulated annually by DLFA/LFA/equivalent |
+| AWP-1B | Planning by auditor before visiting the auditee for conduct of audit |
+| AWP-1C | Supplement to Audit Plan after initial procedures in the Auditee Organisation |
+| AWP-2 | Analytical Procedures |
+| AWP-3 | Substantive checking of Receipt and Payment Account |
+| AWP-4 | Substantive checking of Receipt Vouchers |
+| AWP-5 | Substantive checking of Payment Vouchers |
+| AWP-6 | Substantive checking of Treasury and Bank Reconciliation Statement |
+| AWP-7 | Substantive checking of Register of Immovable property |
+| AWP-8 | Substantive checking of Register of Movable property |
+| AWP-9 | Substantive checking of Inventory Register |
+| AWP-10 | Substantive checking of Demand Collection and Balance Register |
+| AWP-11 | Compliance with Auditing Standards / Guidelines for Financial Audit of PRIs |
+| Annexure-C | Format of Audit Certificate with appended report |
 
 ## Preface
 

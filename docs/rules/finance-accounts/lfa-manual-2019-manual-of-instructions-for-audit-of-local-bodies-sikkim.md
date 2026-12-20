@@ -3745,7 +3745,7 @@ ZP – 20 AP – 185 GP – 2202 Total - 2407 2496
 
 ULBs:
 
-MC – 1 MB – 31 TC – 57 Total - 89 188
+MC – 1 MB – 31 TC – 57 Total - 89
 
 ---
 
@@ -3861,15 +3861,15 @@ The tables below are reproduced from the tabular matter at the end of the source
 
 **Audit entities profile and units planned for audit, 2018-19 (see Para 12.1)**
 
-| Sl No. | Name of the departments | Details of unit | Category of Units | Total No. of Units | Units due for audit | No. of Units planned for audit during the year 2018-19 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Panchayat Raj Department (PRD) | Zila Parishad | A | 4 | 4 | 6 |
-| 1 | Panchayat Raj Department (PRD) | Panchayat Samiti | B |  |  |  |
-| 1 | Panchayat Raj Department (PRD) | Gram Panchayat | C | 178 | 178 | 61 |
-| 2 | Urban Development & Housing Department (UD &HD) | Nagar Nigam | A | 1 | 1 | 1 |
-| 2 | Urban Development & Housing Department (UD &HD) | Nagar Parishad | B | 3 | 3 | 3 |
-| 2 | Urban Development & Housing Department (UD &HD) | Nagar Panchayat | C | 3 | 3 | 3 |
-| Total | Total | Total |  | 189 | 189 | 189 |
+| Sl No. | Name of the departments | Details of unit | Category of Units | Total No. of Units | Units due for audit |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Panchayat Raj Department (PRD) | Zila Parishad | A | 4 | 4 |
+| 1 | Panchayat Raj Department (PRD) | Panchayat Samiti | B |  |  |
+| 1 | Panchayat Raj Department (PRD) | Gram Panchayat | C | 178 | 178 |
+| 2 | Urban Development & Housing Department (UD &HD) | Nagar Nigam | A | 1 | 1 |
+| 2 | Urban Development & Housing Department (UD &HD) | Nagar Parishad | B | 3 | 3 |
+| 2 | Urban Development & Housing Department (UD &HD) | Nagar Panchayat | C | 3 | 3 |
+| Total | Total | Total |  | 189 | 189 |
 
 **Composition of audit parties by risk category (see Para 12.1)**
 
@@ -3901,10 +3901,10 @@ The tables below are reproduced from the tabular matter at the end of the source
 
 **Allocation of audit working days for total audit (see Para 12.1)**
 
-| Sl No. | Name of departments | A | Mandays | B | Mandays | C | Mandays | Total No. of units | Mandays days |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Panchayati Raj Department |  | 210 |  | 480 |  | 1062 | 62 | 1752 |
-| 2 | Development & Housing Department |  | 105 |  | 240 |  | - | 7 | 345 |
+| Sl No. | Name of departments | A | Mandays | B | Mandays | C | Mandays | Total No. of units |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Panchayati Raj Department |  | 210 |  | 480 |  | 1062 | 62 |
+| 2 | Development & Housing Department |  | 105 |  | 240 |  | - | 7 |
 
 ---
 

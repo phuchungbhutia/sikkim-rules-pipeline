@@ -41,56 +41,56 @@ Issued by
 
 ## Table of Contents
 
-| Paragraph No. | Contents | Page No. |
-| :--- | :--- | :--- |
-| **Chapter — I** | **General** | |
-| 1.1 | Introduction | |
-| 1.2 | Duties and functions of LBA Section | |
-| 1.3 | Duties of Group Officer in charge of LBA Section | |
-| 1.4 | Duties of AO/Sr.AO of Head Quarters | |
-| 1.5 | Duties of Inspecting Officer | |
-| 1.6 | Duties of Local Audit Party Member | |
-| **Chapter — II** | **Details of work to be done by LBA** | |
-| 2.1 | Annual Audit Programme | |
-| 2.2 | Frequency and duration of Local Audit | |
-| 2.3 | Review of time allotment | |
-| 2.4 | Control Register of Audits | |
-| 2.5 | Preparation of Quarterly Inspection Programme | |
-| 2.6 | Intimation of Dates of Audit | |
-| 2.7 | Records to be sent to the Field Party | |
-| 2.8 | Composition of Field Audit Parties | |
-| 2.9 | Extension of time for Local Audit | |
-| 2.10 | Postponement and suspension of Local Audit | |
-| 2.11 | Weekly Diaries and review of work done by Sr. Auditors / Auditors | |
-| 2.12 | Review of work done by Sr. Ar. / Ar. | |
-| 2.13 | Period covered by local audit | |
-| 2.14 | Travelling allowance for staff attached to LBA field parties | |
-| 2.15 | Submission of Travelling Allowance bills | |
-| 2.16 | Posting and transfer of staff | |
-| 2.17 | Working hour, holidays and attendance register | |
-| 2.18 | Maintenance of files by field parties | |
-| 2.19 | Movement of the field parties | |
-| 2.20 | Applicability of the office proceeding | |
-| 2.21 | Timely submission of application for leave | |
-| 2.22 | Corrections to the Manual of LBA | |
-| 2.23 | Circulars / office orders | |
-| 2.24 | Weeding out of old records | |
-| 2.25 | Preservation and destruction of old records | |
-| 2.26 | Destruction of Records | |
-| 2.27 | Calendar of Returns | |
-| 2.28 | Submission of draft Inspection Report to LBA (HQ) | |
-| **Chapter — III** | **Processing of Inspection Reports at LBA Section** | |
-| 3.1 | Receipt of Inspection Reports | |
-| 3.2 | Control Register for watching the receipt and issue of Inspection Reports | |
-| 3.3 | Issue of Inspection Reports to auditee | |
-| 3.4 | Watching receipt of replies to Inspection Reports | |
-| 3.5 | Record of Outstanding Inspection Report / Paras | |
-| 3.6 | Objection Book | |
-| 3.7 | Settlement of objection by LBA | |
-| 3.8 | Audit Committee Meeting | |
-| **Chapter — IV** | **Instruction for preparation of material for Annual Technical Inspection Report** | |
-| 4.1 | Importance of Annual Technical Inspection Report | |
-| 4.2 | Selection of topics of Performance Audit | |
+| Paragraph No. | Contents |
+| :--- | :--- |
+| **Chapter — I** | **General** |
+| 1.1 | Introduction |
+| 1.2 | Duties and functions of LBA Section |
+| 1.3 | Duties of Group Officer in charge of LBA Section |
+| 1.4 | Duties of AO/Sr.AO of Head Quarters |
+| 1.5 | Duties of Inspecting Officer |
+| 1.6 | Duties of Local Audit Party Member |
+| **Chapter — II** | **Details of work to be done by LBA** |
+| 2.1 | Annual Audit Programme |
+| 2.2 | Frequency and duration of Local Audit |
+| 2.3 | Review of time allotment |
+| 2.4 | Control Register of Audits |
+| 2.5 | Preparation of Quarterly Inspection Programme |
+| 2.6 | Intimation of Dates of Audit |
+| 2.7 | Records to be sent to the Field Party |
+| 2.8 | Composition of Field Audit Parties |
+| 2.9 | Extension of time for Local Audit |
+| 2.10 | Postponement and suspension of Local Audit |
+| 2.11 | Weekly Diaries and review of work done by Sr. Auditors / Auditors |
+| 2.12 | Review of work done by Sr. Ar. / Ar. |
+| 2.13 | Period covered by local audit |
+| 2.14 | Travelling allowance for staff attached to LBA field parties |
+| 2.15 | Submission of Travelling Allowance bills |
+| 2.16 | Posting and transfer of staff |
+| 2.17 | Working hour, holidays and attendance register |
+| 2.18 | Maintenance of files by field parties |
+| 2.19 | Movement of the field parties |
+| 2.20 | Applicability of the office proceeding |
+| 2.21 | Timely submission of application for leave |
+| 2.22 | Corrections to the Manual of LBA |
+| 2.23 | Circulars / office orders |
+| 2.24 | Weeding out of old records |
+| 2.25 | Preservation and destruction of old records |
+| 2.26 | Destruction of Records |
+| 2.27 | Calendar of Returns |
+| 2.28 | Submission of draft Inspection Report to LBA (HQ) |
+| **Chapter — III** | **Processing of Inspection Reports at LBA Section** |
+| 3.1 | Receipt of Inspection Reports |
+| 3.2 | Control Register for watching the receipt and issue of Inspection Reports |
+| 3.3 | Issue of Inspection Reports to auditee |
+| 3.4 | Watching receipt of replies to Inspection Reports |
+| 3.5 | Record of Outstanding Inspection Report / Paras |
+| 3.6 | Objection Book |
+| 3.7 | Settlement of objection by LBA |
+| 3.8 | Audit Committee Meeting |
+| **Chapter — IV** | **Instruction for preparation of material for Annual Technical Inspection Report** |
+| 4.1 | Importance of Annual Technical Inspection Report |
+| 4.2 | Selection of topics of Performance Audit |
 
 ---
 

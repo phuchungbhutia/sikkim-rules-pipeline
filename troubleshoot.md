@@ -91,6 +91,11 @@ Grouped by area. Add an entry whenever a problem costs more than 15 minutes.
 **Cause:** The Gazette PDF page crop truncates the left margin column; only suffixes of the titles survive in the text layer.
 **Fix:** Reconstruct deterministically: Contents titles where available (sections 1–162); otherwise complete the fragment (suffix/fragment token matching against known title vocabulary, suffix-validation against titles from earlier drafts, then a reviewed manual-completion table). Verify ambiguous cases (e.g. `arge.` = *charge.* vs *charges.*) against rendered PDF pages and body context. Some titles are absent entirely in the source (section 216) — mark them explicitly instead of inventing text.
 
+### 4.8 TOC page numbers vs rule/para ranges
+**Problem:** Contents pages carried paging (`- Preface – 3`, page columns in TOC tables, CPWD lines ending `...works 144`), but naive trailing-number stripping would also eat legitimate endings (`Dated:28/04/97`, `Form II (see Rule 133`, SMFR's **Rules** column `1 - 4`, CSMOP's **Para No.** column `2-3`).
+**Cause:** TOC entries, dates, clause references and rule ranges all end in numbers.
+**Fix:** `strip_toc_pages()` in `08_postprocess.py` applies Contents-region-only rules: drop a table's last column only when its header is page-like or ≥80% of rows end in bare page numbers; strip dash-separated trailing numbers; strip plain trailing numbers only when ≥50 and not preceded by Rule/Para/Section/Clause/No./date fragments; drop dot-only leader lines. Contents-internal PART/CHAPTER headings do not end the region. Sweep removed 306 page numbers; rule/para ranges and dates verified intact afterwards.
+
 ## Registry & state
 
 ### 6.1 Concurrent writers lose `state.json` updates

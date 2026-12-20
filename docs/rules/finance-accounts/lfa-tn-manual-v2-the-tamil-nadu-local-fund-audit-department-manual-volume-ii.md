@@ -59,12 +59,12 @@ Finance Department.
 
 ## Table of Contents
 
-| Chapter | Title | Page |
-| :--- | :--- | :--- |
-| I | Panoramic view of Audit Department | 1 - 63 |
-| II | Audit on the accounts of Municipalities | 64 - 307 |
-| III | Audit on the accounts of Town Panchayats | 308 – 383 |
-| IV | Audit on the accounts of Panchayat Union Council | 384 – 498 |
+| Chapter | Title |
+| :--- | :--- |
+| I | Panoramic view of Audit Department |
+| II | Audit on the accounts of Municipalities |
+| III | Audit on the accounts of Town Panchayats |
+| IV | Audit on the accounts of Panchayat Union Council |
 
 ### Chapter I Contents
 
@@ -3587,7 +3587,7 @@ Note. (2) – The check Register should be scrutinized by the Executive Authorit
 - In the article 342 –A, of Municipal Manual it is stated to bring into assessment all the new buildings or improvement and additions carried out in the existing buildings, without omission,
 - As and when the copy of the building license is issued the fact should be reported to Revenue section by Town planning section. The building license number and date should be noted in the Check Register maintained in the Revenue section. On the expiry of the period of license, the Revenue section should take suitable action to bring it into assessment. After assessment has been made the serial number of the Assessment should be reported to the town planning section for making necessary entries in the Register maintained in that section. The Town planning section should make arrangements to send copies of reports of detection to the Revenue section and such reports should be entered in a special Register maintained in the Revenue section.
 - The co-ordination of the staff in the Town planning and Revenue Section and scrutiny of these register by the Commissioners once in a month will ensure the assessment of property tax to all buildings in the urban local bodies without omissions.
-- It is noticed that large number of properties in the Urban Local Bodies are not brought under the assessment of property tax due to lack of co-ordination between the Town Planning and Revenue Section. The list of assessments of Revenue section register needs to be updated annually after thorough physical verification by reconciling the details of newly constructed buildings from the Town planning section. The attention of Executive Authorities are drawn to the Article-343-A in Municipal Manual Volume-1
+- It is noticed that large number of properties in the Urban Local Bodies are not brought under the assessment of property tax due to lack of co-ordination between the Town Planning and Revenue Section. The list of assessments of Revenue section register needs to be updated annually after thorough physical verification by reconciling the details of newly constructed buildings from the Town planning section. The attention of Executive Authorities are drawn to the Article-343-A in Municipal Manual Volume
 
 (Commissioner of Municipal administration Lr.Roc NO56198/05/R1/dt:02.03.2006.)
 
@@ -4380,7 +4380,7 @@ The forms should be accounted for in the stock account of money value forms.
 
 **How to calculate volume of raw and ripe compost for a known population per annum**
 
-Population of Town 'A' is -14,400
+Population of Town 'A' is -14,
 Quantity of waste at 1/5 Kg. per head/day 2880 kg
 Volume of compost (raw) per day at 320 kg. per cubic meter 9 cubic meter
 Deduct 1/3 for shrinkage 3 cubic meter

@@ -126,9 +126,110 @@ def dedupe_footers(text: str) -> tuple[str, int]:
     return "\n".join(ln for k, ln in enumerate(lines) if k not in drop), len(idxs) - 1
 
 
+TOC_HEADING_RE = re.compile(r"^#{1,6}\s+.*contents", re.I)
+HEADING_RE = re.compile(r"^(#{1,6})\s+")
+PAGE_CELL_RE = re.compile(r"\d{1,3}(?:\s*[-–]\s*\d{1,3})?")
+PAGE_HEADER_RE = re.compile(r"page|pg\.?|p\.?\s*no", re.I)
+DASH_PAGE_TAIL_RE = re.compile(r"\s*[–—-]\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?\s*$")
+
+
+def _table_cells(line: str) -> list[str]:
+    return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def _is_separator_row(cells: list[str]) -> bool:
+    return bool(cells) and all(re.fullmatch(r":?-+:?", c or "-") for c in cells)
+
+
+def strip_toc_pages(lines: list[str]) -> tuple[list[str], int]:
+    """Remove page numbers inside Contents/TOC regions only.
+
+    Tables: drop the last column when its header is page-like, or when >=80% of
+    data rows end in a bare page number/range. Plain TOC lines: strip a trailing
+    dash-separated page number (e.g. '- Preface – 3'). Dot-leader tails are
+    handled separately by strip_toc_page(). Years (4-digit) never match.
+    """
+    out: list[str] = []
+    removed = 0
+    in_toc = False
+    toc_lvl = 0
+    i, n = 0, len(lines)
+    while i < n:
+        line = lines[i]
+        s = line.strip()
+        hm = HEADING_RE.match(s)
+        if hm:
+            lvl = len(hm.group(1))
+            if TOC_HEADING_RE.match(s):
+                in_toc, toc_lvl = True, lvl
+            elif in_toc and lvl <= toc_lvl and not re.search(
+                r"\b(part|chapter|section|contents|annexure|appendix|schedule|list)\b", s, re.I
+            ):
+                # Contents regions often contain internal PART/CHAPTER headings;
+                # only a non-contents heading at the same/higher level ends the region.
+                in_toc = False
+            out.append(line)
+            i += 1
+            continue
+        if in_toc and s.startswith("|"):
+            block = []
+            while i < n and lines[i].strip().startswith("|"):
+                block.append(lines[i])
+                i += 1
+            rows = [_table_cells(b) for b in block]
+            data = [r for r in rows if not _is_separator_row(r)]
+            drop_last = False
+            if data:
+                if data[0] and PAGE_HEADER_RE.search(data[0][-1]):
+                    drop_last = True
+                else:
+                    body_rows = data[1:] if len(data) > 1 else data
+                    if body_rows:
+                        numeric = sum(1 for r in body_rows if r and PAGE_CELL_RE.fullmatch(r[-1] or ""))
+                        if numeric >= max(1, int(len(body_rows) * 0.8)):
+                            drop_last = True
+            if drop_last:
+                for r in rows:
+                    kept = r[:-1] if len(r) > 1 else r
+                    out.append("| " + " | ".join(kept) + " |")
+                removed += len(data)
+            else:
+                out.extend(block)
+            continue
+        if in_toc and s:
+            if re.fullmatch(r"[.\s]{10,}", s):
+                removed += 1
+                i += 1
+                continue
+            new = DASH_PAGE_TAIL_RE.sub("", line).rstrip()
+            if new != line.rstrip():
+                removed += 1
+                line = new
+            else:
+                # Plain trailing page number (>= 50, 2-3 digits) with no dash,
+                # e.g. CPWD contents lines ending "...works 144". Guarded so
+                # title text ending in Rule/Para/Clause/Form/No. numbers stays.
+                m = re.search(r"(?<![\d(/])(\d{2,3})\s*$", line)
+                if m and int(m.group(1)) >= 50:
+                    before = line[: m.start(1)].rstrip()
+                    last_word = re.findall(r"[A-Za-z]+", before)
+                    if not re.search(r"\d[./]\d*$", before) and (
+                        not last_word or last_word[-1].lower() not in (
+                            "rule", "rules", "para", "section", "clause", "no", "chapter", "form", "forms",
+                        )
+                    ):
+                        removed += 1
+                        line = before
+        out.append(line)
+        i += 1
+    return out, removed
+
+
 def process_body(body: str) -> tuple[str, dict]:
-    stats = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "footer_dupes": 0, "table_candidates": 0, "inline_roman_left": 0}
+    stats = {"toc": 0, "toc_pages": 0, "notes": 0, "enum": 0, "heading_body": 0, "footer_dupes": 0, "table_candidates": 0, "inline_roman_left": 0}
     lines = body.splitlines()
+    lines, toc_pages = strip_toc_pages(lines)
+    stats["toc_pages"] = toc_pages
     cleaned = []
     for line in lines:
         line, stripped = strip_toc_page(line)
@@ -236,12 +337,12 @@ def main() -> int:
     group.add_argument("--lint", action="store_true", help="Report only (default)")
     args = ap.parse_args()
 
-    totals = {"toc": 0, "notes": 0, "enum": 0, "heading_body": 0, "footer_dupes": 0, "table_candidates": 0, "inline_roman_left": 0, "changed": 0}
+    totals = {"toc": 0, "toc_pages": 0, "notes": 0, "enum": 0, "heading_body": 0, "footer_dupes": 0, "table_candidates": 0, "inline_roman_left": 0, "changed": 0}
     for f in collect(args.paths):
         st = process_file(f, fix=args.fix)
         for k in totals:
             totals[k] += int(bool(st.get(k))) if k == "changed" else st.get(k, 0)
-        flags = ", ".join(f"{k}={st[k]}" for k in ("toc", "notes", "enum", "heading_body", "footer_dupes", "table_candidates", "inline_roman_left") if st.get(k))
+        flags = ", ".join(f"{k}={st[k]}" for k in ("toc", "toc_pages", "notes", "enum", "heading_body", "footer_dupes", "table_candidates", "inline_roman_left") if st.get(k))
         if flags or st["changed"]:
             print(f"{f}: {flags}{'  (rewritten)' if args.fix and st['changed'] else ''}")
     print("\nTotals:", ", ".join(f"{k}={v}" for k, v in totals.items()))

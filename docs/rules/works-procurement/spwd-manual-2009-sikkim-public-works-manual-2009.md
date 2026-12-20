@@ -51,52 +51,52 @@ Roads and Bridges Department
 
 ## Table of Contents
 
-| Section | Subject | Page No. |
-| :--- | :--- | :--- |
-| **Chapter I** | Organisation & Functions |  |
-|  | Organization | 1-2 |
-|  | Functions and Duties of Officer | 2-10 |
-| **Chapter II** | Works |  |
-|  | Classification of operations | 11-12 |
-|  | Preparation of Estimates | 12-16 |
-|  | Execution of works | 16-17 |
-| **Chapter III** | Works Accounts |  |
-|  | Measurement Books | 17-25 |
-|  | Preparation, Examination, Verification and Passing of Bills for payment | 25-26 |
-|  | Documentation of Accounts | 26-31 |
-| **Chapter IV** | Contracts |  |
-|  | Contracts and Forms | 32-35 |
-|  | Preparation of Tender Documents | 35-37 |
-|  | Publicity of Tenders | 35-39 |
-|  | Sale of Tender Documents | 39-41 |
-|  | Receipt, Opening and Acceptance of Tenders including tenders offered by Registered Co-operative Societies | 41-47 |
-|  | Earnest money | 47-48 |
-|  | Security Deposits | 48-49 |
-|  | Agreement/contracts | 49-52 |
-|  | Extra, Substituted and Deviated items | 52-54 |
-|  | Site order Books and Inspection Registers | 54-55 |
-|  | Issue of materials to contractors | 56-61 |
-|  | Materials arranged by Contractors | 61-62 |
-|  | Issue of Roads Machinery and Tools and Plants | 63-64 |
-|  | Extension of time and Compensation for Delay | 64-67 |
-|  | Payment to Contractors | 67-70 |
-|  | Advance payments including Mobilization Advances | 70-72 |
-| **Chapter V** | Stores |  |
-|  | Acquisition of Stores | 72-74 |
-|  | Purchase of Stores | 74-75 |
-|  | Payments for the Supplies |  |
-|  | Losses or damages of /to stores | 75-76 |
-|  | Receipt of Stores | 76-77 |
-|  | Safe Custody of Stores |  |
-|  | Issue of Stores | 77-79 |
-|  | Disposal of Surplus Stores |  |
-|  | Losses on Stores and their write-off |  |
-|  | Stock taking | 80-81 |
-| **Chapter VI** | Works relating to other Departments/Agencies | 81-83 |
-| **Chapter VII** | Quality Control and Technical Audit | 83-88 |
-|  | Arbitration & Litigation | 89-98 |
-|  | Rules for Enlistment of Contractors in Sikkim Public Works Department |  |
-|  | Public Buildings | 98-102 |
+| Section | Subject |
+| :--- | :--- |
+| **Chapter I** | Organisation & Functions |
+|  | Organization |
+|  | Functions and Duties of Officer |
+| **Chapter II** | Works |
+|  | Classification of operations |
+|  | Preparation of Estimates |
+|  | Execution of works |
+| **Chapter III** | Works Accounts |
+|  | Measurement Books |
+|  | Preparation, Examination, Verification and Passing of Bills for payment |
+|  | Documentation of Accounts |
+| **Chapter IV** | Contracts |
+|  | Contracts and Forms |
+|  | Preparation of Tender Documents |
+|  | Publicity of Tenders |
+|  | Sale of Tender Documents |
+|  | Receipt, Opening and Acceptance of Tenders including tenders offered by Registered Co-operative Societies |
+|  | Earnest money |
+|  | Security Deposits |
+|  | Agreement/contracts |
+|  | Extra, Substituted and Deviated items |
+|  | Site order Books and Inspection Registers |
+|  | Issue of materials to contractors |
+|  | Materials arranged by Contractors |
+|  | Issue of Roads Machinery and Tools and Plants |
+|  | Extension of time and Compensation for Delay |
+|  | Payment to Contractors |
+|  | Advance payments including Mobilization Advances |
+| **Chapter V** | Stores |
+|  | Acquisition of Stores |
+|  | Purchase of Stores |
+|  | Payments for the Supplies |
+|  | Losses or damages of /to stores |
+|  | Receipt of Stores |
+|  | Safe Custody of Stores |
+|  | Issue of Stores |
+|  | Disposal of Surplus Stores |
+|  | Losses on Stores and their write-off |
+|  | Stock taking |
+| **Chapter VI** | Works relating to other Departments/Agencies |
+| **Chapter VII** | Quality Control and Technical Audit |
+|  | Arbitration & Litigation |
+|  | Rules for Enlistment of Contractors in Sikkim Public Works Department |
+|  | Public Buildings |
 
 ### Registers and Forms
 
@@ -137,23 +137,23 @@ Roads and Bridges Department
 
 ### Annexures
 
-| Contents | Page No. |
-| :--- | :--- |
-| Delegation of various Technical Powers | 116-118 |
-| Guidelines for Explosive Materials | 119-120 |
-| The Sikkim District Based Entrepreneur and Professionals, Incentive, Development & Promotional Acts 2008 | 121-122 |
-| Rules for Enlistment of Contractors | 123-143 |
-| General Rules & Conditions of Contract | 144-177 |
-| Sample NIT | 178-181 |
-| Tender Form |  |
-| Contract Agreement | 183-184 |
-| Letter of Transmittal and other forms on Pre-qualification of Tender | 185-188 |
-| Form for Self Procurements and Approval | 189-190 |
-| Agreement form for Issue of Road Machinery & Tools on hire | 191-192 |
-| Form for application of Extension of Time | 193-194 |
-| Forms required under Arbitration Rules | 195-196 |
-| Notice for appointment of Arbitrator |  |
-| Appointment of Arbitrator |  |
+| Contents |
+| :--- |
+| Delegation of various Technical Powers |
+| Guidelines for Explosive Materials |
+| The Sikkim District Based Entrepreneur and Professionals, Incentive, Development & Promotional Acts 2008 |
+| Rules for Enlistment of Contractors |
+| General Rules & Conditions of Contract |
+| Sample NIT |
+| Tender Form |
+| Contract Agreement |
+| Letter of Transmittal and other forms on Pre-qualification of Tender |
+| Form for Self Procurements and Approval |
+| Agreement form for Issue of Road Machinery & Tools on hire |
+| Form for application of Extension of Time |
+| Forms required under Arbitration Rules |
+| Notice for appointment of Arbitrator |
+| Appointment of Arbitrator |
 
 ---
 
@@ -1416,7 +1416,7 @@ Before starting the earth work, the following steps should be taken:-
 
 (i) Original ground levels should be recorded in the level book in the presence  of the contractor.
 
-(ii) A suitable baseline should be fixed with permanent masonry pillars @ 100
+(ii) A suitable baseline should be fixed with permanent masonry pillars @
 meters to provide a permanent reference line.
 
 (iii) Circuit should be closed by taking final levels of the starting point or any other

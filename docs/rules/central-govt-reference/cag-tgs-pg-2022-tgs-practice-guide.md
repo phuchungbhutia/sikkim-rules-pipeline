@@ -42,76 +42,76 @@ review_notes: "Formatted in full from the pipeline's extracted text of the C&AG 
 
 ## Contents {#contents}
 
-- Preface – 3
-- Abbreviations – 4
-- Version History – 4
-- Introduction – 5
- - 1.1 Historical background – 5
- - 1.2 Regulatory framework – 6
- - 1.3 TGS Mission Statement – 8
- - 1.4 Objectives – 9
- - 1.5 Scope – 9
-- Organisation – 10
- - 2.1 Roles & responsibilities – 10
- - 2.1.1 Local Bodies Section at Headquarters – 10
- - 2.1.2 State Audit Functional wings (SAFW) at Headquarters – 11
- - 2.1.3 State PAG/AG – 11
- - 2.1.4 DAG & TGS Cell in the O/o PAG/AG of State Audit Offices – 12
- - 2.1.5 State PAI – 12
-- TGS Landscape – 13
- - 3.1 TGS Calendar – 15
- - 3.2 Core TGS Function – 16
- - 3.2.1 PAI Assessment – 16
- - 3.2.2 TGS Agenda setting – 19
- - 3.2.3 TGS Planning – 21
- - 3.2.4 Execution of Annual TGS Plan – 22
- - 3.2.5 Reporting – 40
- - 3.3 Review of TGS Execution (State Level) – 41
- - 3.4 Documents Profile – 43
-- C&AG HQ initiatives – 44
- - 4.1 Annual Planning – 44
- - 4.2 Oversight and support to State AG offices – 44
- - 4.3 Suggested Pan-India initiatives at C&AG HQ (LB Section) – 46
-- TGS Monitoring & Evaluation Framework – 47
-- MIS – 50
-- Annexes – 51
- - Annex 1: Formats – 51
- - Documents – 51
- - Reports – 79
- - Annex 2: ATIR Format & Instructions – 85
- - Guidelines on ATIR preparation – 85
- - ATIR Format – 86
+- Preface
+- Abbreviations
+- Version History
+- Introduction
+ - 1.1 Historical background
+ - 1.2 Regulatory framework
+ - 1.3 TGS Mission Statement
+ - 1.4 Objectives
+ - 1.5 Scope
+- Organisation
+ - 2.1 Roles & responsibilities
+ - 2.1.1 Local Bodies Section at Headquarters
+ - 2.1.2 State Audit Functional wings (SAFW) at Headquarters
+ - 2.1.3 State PAG/AG
+ - 2.1.4 DAG & TGS Cell in the O/o PAG/AG of State Audit Offices
+ - 2.1.5 State PAI
+- TGS Landscape
+ - 3.1 TGS Calendar
+ - 3.2 Core TGS Function
+ - 3.2.1 PAI Assessment
+ - 3.2.2 TGS Agenda setting
+ - 3.2.3 TGS Planning
+ - 3.2.4 Execution of Annual TGS Plan
+ - 3.2.5 Reporting
+ - 3.3 Review of TGS Execution (State Level)
+ - 3.4 Documents Profile
+- C&AG HQ initiatives
+ - 4.1 Annual Planning
+ - 4.2 Oversight and support to State AG offices
+ - 4.3 Suggested Pan-India initiatives at C&AG HQ (LB Section)
+- TGS Monitoring & Evaluation Framework
+- MIS
+- Annexes
+ - Annex 1: Formats
+ - Documents
+ - Reports
+ - Annex 2: ATIR Format & Instructions
+ - Guidelines on ATIR preparation
+ - ATIR Format
 
 **Figures**
 
-- Figure 1: TGS Landscape – 13
-- Figure 2: TGS Calendar – 15
-- Figure 3: M&E Activities & Reports at different levels – 47
+- Figure 1: TGS Landscape
+- Figure 2: TGS Calendar
+- Figure 3: M&E Activities & Reports at different levels
 
 **Tables**
 
-- Table 1: TGS Scope linked to Objectives – 9
-- Table 2: TGS Documents Profile – 43
-- Table 3: Monitoring & Evaluation– KPIs – 49
-- Table 4: TGS Reports Profile – 50
+- Table 1: TGS Scope linked to Objectives
+- Table 2: TGS Documents Profile
+- Table 3: Monitoring & Evaluation– KPIs
+- Table 4: TGS Reports Profile
 
 **Formats**
 
-- TGS Form 1: PAI Assessment Framework – 51
-- TGS Form 2: TGS Proposition Matrix – 62
-- TGS Form 3: TGS Agenda – 65
-- TGS Form 4: TGS Plan (State) – 67
-- TGS Form 5: Annual TGS Plan (HQ level) – 69
-- TGS Form 6: PAI Returns – 70
-- TGS Form 7: Annual Consultative Workshop Report – 77
-- TGS Form 8: Annual TGS Survey – 78
+- TGS Form 1: PAI Assessment Framework
+- TGS Form 2: TGS Proposition Matrix
+- TGS Form 3: TGS Agenda
+- TGS Form 4: TGS Plan (State)
+- TGS Form 5: Annual TGS Plan (HQ level)
+- TGS Form 6: PAI Returns
+- TGS Form 7: Annual Consultative Workshop Report
+- TGS Form 8: Annual TGS Survey
 
 **Reports**
 
-- TGS REP 1: Quarterly TGS Progress Report – State – 79
-- TGS REP 2: Annual TGS Activity Report - State – 81
-- TGS REP 3: Annual TGS Activity Report - Region – 83
-- TGS REP 4: Annual TGS Activity Report - HQ – 84
+- TGS REP 1: Quarterly TGS Progress Report – State
+- TGS REP 2: Annual TGS Activity Report - State
+- TGS REP 3: Annual TGS Activity Report - Region
+- TGS REP 4: Annual TGS Activity Report - HQ
 
 ---
 
