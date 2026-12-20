@@ -690,8 +690,12 @@ Appendix 34   Rules for Enlistment of Contractors in CPWD, 2005
 Annexure-I:  
 Application for Enlistment as Contractor
 Annexure-II:   Documents attached for Enlistment
-Annexure-III:  (1) In case of enlistment- Works Completed, in Progress & Secured During the Last  
-Five Years or (2) In case of revalidation- List of Works Complete, in Progress &  
+Annexure-III:
+
+(1) In case of enlistment- Works Completed, in Progress & Secured During the Last  
+Five Years or
+
+(2) In case of revalidation- List of Works Complete, in Progress &  
 Secured During Last Enlistment/Revalidation Period
 Annexure-IV:  Client’s Certificate Reg. Performance of Contractor
 Annexure-V:   Form of Banker’s Certificate From a Scheduled Bank
@@ -3685,44 +3689,72 @@ Any tender form which is issued either for sale or for office use should be issu
 
 Annexure I  
 (Reference para 17.2.1)  
-List of specialised items/jobs for civil works  
+List of specialised items/jobs for civil works
+
 (1)  
-Carriage of Materials  
+Carriage of Materials
+
 (2)  
-Water proofing treatment work  
+Water proofing treatment work
+
 (3)  
-Steel work in steel bridge work, space frames for long span structures, steel towers  
+Steel work in steel bridge work, space frames for long span structures, steel towers
+
 (4)  
-Laying of granite stone flooring  
+Laying of granite stone flooring
+
 (5)  
-Special foundations including all types of piles.  
+Special foundations including all types of piles.
+
 (6)  
-Fibrous plaster ceiling.  
+Fibrous plaster ceiling.
+
 (7)  
-Acoustic treatment and other decorative items such as glass ceiling.  
+Acoustic treatment and other decorative items such as glass ceiling.
+
 (8)  
-Sinking of tube well.  
+Sinking of tube well.
+
 (9)  
-Erection of food storage-both silos and flat type.  
-(10) Aluminum doors and windows, aluminum partition.  
-(11) RCC overhead tank with independent staging.  
-(12) Underground tank.  
-(13) Guniting, Ready mix concrete.  
-(14) Repair and rehabilitation works.  
-(15) Soil investigation and survey work.  
-(16) Façade cleaning system and Façade cleaning.  
-(17) Custom made wooden furniture (factory made).  
-(18) Aluminum composite panel.  
-(19) Swimming pool.  
+Erection of food storage-both silos and flat type.
+
+(10) Aluminum doors and windows, aluminum partition.
+
+(11) RCC overhead tank with independent staging.
+
+(12) Underground tank.
+
+(13) Guniting, Ready mix concrete.
+
+(14) Repair and rehabilitation works.
+
+(15) Soil investigation and survey work.
+
+(16) Façade cleaning system and Façade cleaning.
+
+(17) Custom made wooden furniture (factory made).
+
+(18) Aluminum composite panel.
+
+(19) Swimming pool.
+
 (20) Fabrication and erection of space frame including covering with lightweight poly carbonate sheet  
-roofing.  
-(21) Diaphragm walls.  
-(22) Glass/green house (climate control)/screen house.  
-(23) Anti-termite chemical treatment.  
-(24) Stainless steel cladding and stainless steel railing.  
-(25) Water treatment plants.  
-(26) Structural glazing work,  
-(27) Fiber glass doors.  
+roofing.
+
+(21) Diaphragm walls.
+
+(22) Glass/green house (climate control)/screen house.
+
+(23) Anti-termite chemical treatment.
+
+(24) Stainless steel cladding and stainless steel railing.
+
+(25) Water treatment plants.
+
+(26) Structural glazing work,
+
+(27) Fiber glass doors.
+
 (28) Stone works such as:
 
 (a) Ashlar stone masonry work.
@@ -6094,15 +6126,17 @@ Ordinarily, works executed by CPWD/PWD(NCTD)/ CCU of Ministry of Environment nee
 
 The Inspection teams for inspecting the non CPWD works of the contractor and furnishing their reports  
 on quality of construction, workmanship etc., to the enlistment authorities shall be as follows:-  
-(A) For Class I:  
-(1) Chief Engineer of the zone  
+(A) For Class I:
+
+(1) Chief Engineer of the zone
+
 (2) One Superintending Engineer as nominated by CE.  
 (B) For Class II:  
 (1) Superintending Engineer of the circle  
 (2) One Executive Engineer as nominated by S.E.  
 (C) For Class III, Class IV and Class V:  
 (1) Executive Engineer of the division  
-(2) One Assistant Engineer as nominated by EE.  
+(2) One Assistant Engineer as nominated by EE.
 
 The inspection team will give detailed Inspection Report of work inspected and make categorical comments and recommendations. A suggestive format for inspection and recommendation of Building work is given at Annexure.  Similar detailed formats may be evolved depending on nature of work and class and category of enlistment. Inspecting Officers will also ascertain from copy of agreement Architectural/ structural drawings and other document that the work being inspected has actually been done by the applicant contractor.
 
@@ -7700,7 +7734,11 @@ to the Ministries concerned latest by 15th October. In the case of Plan works, t
 
 (3) Provisions for posts lying vacant for a long time should not be made in full, but only for the periods these are likely to be filled up, with detailed justification and the reasons for non-filling for periods in question. Care should be taken to exclude provisions for employees on deputation or otherwise absent. Provision in the budget Estimates may, however, be made for vacant posts where the Director General (Works)/Chief Engineer certifies that the filling up of the posts is essential for maintaining the efficiency of the Organisation.
 
-(4) The demand under “Establishment” is shown in all cases under Sub-heads (1) Salary, which includes (a) Salary of Officers, (b) Salary of Staff, (2) Allowances (Other than Travelling allowances),
+(4) The demand under “Establishment” is shown in all cases under Sub-heads
+
+(1) Salary, which includes (a) Salary of Officers, (b) Salary of Staff,
+
+(2) Allowances (Other than Travelling allowances),
 
 (3) Wages, (4) Travelling Allowances.
 

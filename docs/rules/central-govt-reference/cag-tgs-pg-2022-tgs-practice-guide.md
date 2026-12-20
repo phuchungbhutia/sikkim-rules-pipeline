@@ -221,21 +221,37 @@ Complete list of Standards and applicable pronouncements can be accessed here: <
 >
 > The salient features of the collaborative arrangement between the Comptroller and Auditor General and the local fund auditor under technical guidance and support as incorporated in various Government orders of State Governments are as follows:
 >
-> (1) The local fund auditor will prepare by the end of March every year, an annual audit plan for audit of Panchayati Raj Institutions and Urban Local Bodies in the next financial year and forward it to the Accountant General (Audit) of the State;
 >
-> (2) The audit methodology and procedures for audit of Panchayati Raj Institutions and Urban Local Bodies by the local fund auditor will be as per various Acts and statutes enacted by the State Government and guidelines prescribed by the Comptroller and Auditor General.
+
+(1) The local fund auditor will prepare by the end of March every year, an annual audit plan for audit of Panchayati Raj Institutions and Urban Local Bodies in the next financial year and forward it to the Accountant General (Audit) of the State;
 >
-> (3) Copies of inspection reports in respect of selected local bodies shall be forwarded by the local fund auditor to the Accountant General (Audit) for advice on system improvements and the Accountant General (Audit) shall review the same with a view to make suggestions for improvement of existing systems being followed by the local fund audit department. The Accountant General (Audit) will also monitor the quality of the inspection reports issued by the local fund auditor by scrutinising such inspection reports.
 >
-> (4) The local fund auditor will furnish returns in such format as may be prescribed by the Comptroller and Auditor General for advice and monitoring.
+
+(2) The audit methodology and procedures for audit of Panchayati Raj Institutions and Urban Local Bodies by the local fund auditor will be as per various Acts and statutes enacted by the State Government and guidelines prescribed by the Comptroller and Auditor General.
 >
-> (5) The Accountant General (Audit) would conduct test check of some of Panchayati Raj Institutions and Urban Local Bodies in order to provide technical guidance. The report of the test check would be sent to the local fund auditor for pursuance of action to be taken by Panchayati Raj Institutions and Urban Local Bodies. The local fund auditor will pursue the compliance of such paragraphs in the inspection reports of the Accountant General (Audit) in the same manner as if these are his own reports.
 >
-> (6) Irrespective of the money value of the objections, any serious irregularities such as system deficiencies, serious violation of rules and fraud noticed by local fund auditor will be intimated to the Accountant General (Audit).
+
+(3) Copies of inspection reports in respect of selected local bodies shall be forwarded by the local fund auditor to the Accountant General (Audit) for advice on system improvements and the Accountant General (Audit) shall review the same with a view to make suggestions for improvement of existing systems being followed by the local fund audit department. The Accountant General (Audit) will also monitor the quality of the inspection reports issued by the local fund auditor by scrutinising such inspection reports.
 >
-> (7) The local fund auditor shall develop, in consultation with Accountant General (Audit), a system of internal control in his organisation.
 >
-> (8) The Accountant General (Audit) shall also undertake training and capacity building of the local fund audit staff.
+
+(4) The local fund auditor will furnish returns in such format as may be prescribed by the Comptroller and Auditor General for advice and monitoring.
+>
+>
+
+(5) The Accountant General (Audit) would conduct test check of some of Panchayati Raj Institutions and Urban Local Bodies in order to provide technical guidance. The report of the test check would be sent to the local fund auditor for pursuance of action to be taken by Panchayati Raj Institutions and Urban Local Bodies. The local fund auditor will pursue the compliance of such paragraphs in the inspection reports of the Accountant General (Audit) in the same manner as if these are his own reports.
+>
+>
+
+(6) Irrespective of the money value of the objections, any serious irregularities such as system deficiencies, serious violation of rules and fraud noticed by local fund auditor will be intimated to the Accountant General (Audit).
+>
+>
+
+(7) The local fund auditor shall develop, in consultation with Accountant General (Audit), a system of internal control in his organisation.
+>
+>
+
+(8) The Accountant General (Audit) shall also undertake training and capacity building of the local fund audit staff.
 >
 > **121. Audit not to include certification of accounts**
 >

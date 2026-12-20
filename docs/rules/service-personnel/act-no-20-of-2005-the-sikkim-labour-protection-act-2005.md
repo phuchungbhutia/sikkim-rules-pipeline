@@ -56,7 +56,9 @@ Be it enacted by the Legislature of Sikkim in the Fifty-sixth Year of the Republ
 ### Short title extent commencement and application. {#rule-1}
 
 **1.**
-(1) This Act may be called the Sikkim Labour Protection Act, 2005.    
+
+(1) This Act may be called the Sikkim Labour Protection Act, 2005.
+
 (2) It extends to the whole of Sikkim.  
 ★ **[Amended]:** 
 > **★ [Amended]:** Sub-section (3) enforced w.e.f. 1.6.2005 vide Notification No. 2/DL dt. 20.4.2006 published in Sikkim Government Extraordinary Gazette No. 118 dt. 25.4.2006.
@@ -110,14 +112,18 @@ Be it enacted by the Legislature of Sikkim in the Fifty-sixth Year of the Republ
 
 ### Registration of individual workers. {#rule-4}
 
-**4.** 
-(1) Every Principal Employer / Employer / Contractor / Owners of an establishment to which this Act applies shall, within such period as the State Government may, by Notification in the Official Gazette, fix in this behalf, make an application to the Registering Officer, in such forms and manner and on payment of such fees as may be prescribed, for the registration of all individual workers employed.  
+**4.**
+
+(1) Every Principal Employer / Employer / Contractor / Owners of an establishment to which this Act applies shall, within such period as the State Government may, by Notification in the Official Gazette, fix in this behalf, make an application to the Registering Officer, in such forms and manner and on payment of such fees as may be prescribed, for the registration of all individual workers employed.
+
 (2) Every individual workers or, bazar porters, carpenters, masons, rag picker, quilt maker, plumbers, fitters, cooks, waiters, chanawalas, electricians, drivers (other than government drivers), gothalas, domestic servant, mechanic, barbers, cobblers, hawkers, umbrella repairers, scrap paper and bottle collectors etc. who are working independently to whom this Act applies, shall within such period, as the State Government may, by notification in the Official Gazette, fix in this behalf, make an application to the Registering Officer, in such form and manner and on payment of such fees as may be prescribed, for the registration of individual workers:  
 Provided that the Registering Officer may entertain any such application for registration after the expiry of the period fixed in this behalf, if the Registering Officer is satisfied that the applicant was prevented by sufficient cause from making the application in time:  
-Provided further that possession of <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 w.e.f. 21.4.2007 for "token or receipt of such application" of labour / worker shall not confer on any individual status or claim of being an ordinary resident of the State.  
+Provided further that possession of <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 w.e.f. 21.4.2007 for "token or receipt of such application" of labour / worker shall not confer on any individual status or claim of being an ordinary resident of the State.
+
 (3) Within <details><summary>Previous text before amendment</summary>a period not exceeding six months</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 19 of 2006 w.e.f. 17.1.2007 after the receipt of an application for registration under sub-section (1) or (2), the Registering Officer shall,-  
 (a) if the application is complete in all respects, <details><summary>Previous text before amendment</summary>the authority may consider to keep a record in register or in such other form as may be considered expedient and may also issue either a token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 19 of 2006 w.e.f. 17.1.2007;  
-(b) if the application is not complete, return the application to the applicant.  
+(b) if the application is not complete, return the application to the applicant.
+
 (4) Where within a period of <details><summary>Previous text before amendment</summary>six month</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 19 of 2006 w.e.f. 17.1.2007 after the receipt of an application for registration of individual workers under sub-section (2) and (3) , the Registering Officer does not grant <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 as applied for under clause (a) of sub-section (3) and does not return the application under clause (b) of sub-section (3), the Registering Officer shall, within <details><summary>Previous text before amendment</summary>60 (sixty) days</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 19 of 2006 of the receipt of an application in this behalf, <details><summary>Previous text before amendment</summary>the authority may consider to keep a record in register or in such other form as may be considered expedient and may also issue either a token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Inserted vide Act No. 12 of 2007.  
 ★ **[Amended]:** > **★ [Amended]:** Notwithstanding anything contained in sub-section (3) and (4) an application can be made to the authority to extend the period further by another 30 (thirty) days for which necessary grounds may be indicated by the applicant and the authority also may in deserving cases extend the time by a period of 30 (thirty) days for disposal of such application. *(Inserted vide Act No. 19 of 2006)*  
 ★ **[Amended]:** > **★ [Amended]:** Provided further that the authority may at its discretion for reasons to be recorded may deal with applications beyond the period stipulated herein above in a manner as may be considered expedient. *(Inserted vide Act No. 12 of 2007)*
@@ -128,8 +134,10 @@ Provided further that possession of <details><summary>Previous text before amend
 
 ### Prohibition of against employment of workers without registration. {#rule-6}
 
-**6.** 
-(1) No Principal Employer / Employer / Contractor / Owner of an establishment to which this Act applies shall employ worker in the establishments unless a worker possesses a <details><summary>Previous text before amendment</summary>token or receipt of application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 under this Act.  
+**6.**
+
+(1) No Principal Employer / Employer / Contractor / Owner of an establishment to which this Act applies shall employ worker in the establishments unless a worker possesses a <details><summary>Previous text before amendment</summary>token or receipt of application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 under this Act.
+
 (2) No individual worker or, bazar porters, carpenters, masons, rag pickers, quilt makers, plumbers, fitters, quilt makers, cooks, waiters, chanawalas, electricians, drivers (other than government drivers), gothalas, domestic servant, mechanic, panwalas, barbers, cobblers, hawkers etc. to which this Act applies shall be allowed to work in Sikkim, unless he or she possesses a <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 issued under this Act.
 
 ### Application for Renewal. {#rule-7}
@@ -139,10 +147,14 @@ An application for renewal shall be submitted not less than fifteen (15) days be
 
 ### Appeals. {#rule-8}
 
-**8.** 
-(1) Any person aggrieved by an order of the Registering Officer refusing to grant <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 or by an order of the Registering Officer revoking <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 may prefer an appeal against the Order to the Secretary in the Department of Labour, Government of Sikkim within thirty days from the date of communication of the order of refusal or revocation, as the case may be, provided an appeal may be admitted after the expiry of the period of thirty days, if the appellant satisfies the Secretary that he was prevented by sufficient cause from preferring the appeal within the said period.  
-(2) Every appeal under this section shall be made by a petition in writing and shall be accompanied by a brief statement of the reasons for the order appealed against where such statement has been furnished by the appellant and by such fees as may be prescribed.  
-(3) No appeal filed under this section shall be disposed of until appellant is given reasonable opportunity of being heard.  
+**8.**
+
+(1) Any person aggrieved by an order of the Registering Officer refusing to grant <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 or by an order of the Registering Officer revoking <details><summary>Previous text before amendment</summary>token or receipt of such application</details> ★ **[Amended]:** > **★ [Amended]:** Substituted vide Act No. 12 of 2007 may prefer an appeal against the Order to the Secretary in the Department of Labour, Government of Sikkim within thirty days from the date of communication of the order of refusal or revocation, as the case may be, provided an appeal may be admitted after the expiry of the period of thirty days, if the appellant satisfies the Secretary that he was prevented by sufficient cause from preferring the appeal within the said period.
+
+(2) Every appeal under this section shall be made by a petition in writing and shall be accompanied by a brief statement of the reasons for the order appealed against where such statement has been furnished by the appellant and by such fees as may be prescribed.
+
+(3) No appeal filed under this section shall be disposed of until appellant is given reasonable opportunity of being heard.
+
 (4) Every order of Appellate Authority confirming, modifying, or reversing the order appealed against shall be final.
 
 ## CHAPTER III
@@ -182,28 +194,36 @@ An application for renewal shall be submitted not less than fifteen (15) days be
 
 ### Other facilities. {#rule-11}
 
-**11.** 
+**11.**
+
 (1) It shall be the duty of every Principal Employer / Employer / Contractor / or the Owner of establishment, employing workers in connection with the work of an establishment to which this Act applies, -  
 (a) to ensure suitable conditions of work to such workers having regard to the fact that they are required to work;  
 (b) to provide and maintain suitable residential accommodation to such workers during the period of their employment;  
 (c) to provide the prescribed medical facilities to the workers, free of charge;  
-(d) to provide such protective clothing and other amenities to the workers as may be prescribed.  
+(d) to provide such protective clothing and other amenities to the workers as may be prescribed.
+
 (2) In case of fatal accident or serious bodily injury to any such worker while on duty, employer is liable to give notice to the Commissioner for Workmen’s Compensation, Sikkim under Section 10 (B) of the Workmen’s Compensation Act, 1923.
 
 ### Responsibility for payment of wages. {#rule-12}
 
-**12.** 
-(1) An employer / Contractor / Owner of establishment shall be responsible for payment of wages to each workers employed by him and such wages shall be paid before the expiry of period as specified in clauses, (a) and (b) of sub-section (2) of Section 10.  
-(2) Every Principal Employer shall nominate a representative duly authorized by him to be present at the time of disbursement of wages by the Contractor and it shall be the duty of such representative to certify the amounts paid as wages in such manner as may be prescribed.  
-(3) It shall be the duty of the Contractor to ensure the disbursement of wages in the presence of the authorized representative of the Principals Employer.  
+**12.**
+
+(1) An employer / Contractor / Owner of establishment shall be responsible for payment of wages to each workers employed by him and such wages shall be paid before the expiry of period as specified in clauses, (a) and (b) of sub-section (2) of Section 10.
+
+(2) Every Principal Employer shall nominate a representative duly authorized by him to be present at the time of disbursement of wages by the Contractor and it shall be the duty of such representative to certify the amounts paid as wages in such manner as may be prescribed.
+
+(3) It shall be the duty of the Contractor to ensure the disbursement of wages in the presence of the authorized representative of the Principals Employer.
+
 (4) In case the Contractor fails to make payment of wages within the prescribed period or makes short payment, then the Principal Employer shall be liable to make payment of wages in full or the paid balance due, as the case may be, to the workers employed by the Contractor and recover the amount so paid from the Contractor either by deduction from any amount payable to the Contractor under any contract or as debt payable by the Contractor.
 
 ## CHAPTER V
 ### INSPECTION AND ENFORCEMENT
 ### Appointment of Inspectors. {#rule-13}
 
-**13.** 
-(1) The State Government may, by notification in the Official Gazette, appoint such persons as it deems fit to be Inspectors for the purposes of this Act, and define the local limits within which they shall exercise their powers under this Act.  
+**13.**
+
+(1) The State Government may, by notification in the Official Gazette, appoint such persons as it deems fit to be Inspectors for the purposes of this Act, and define the local limits within which they shall exercise their powers under this Act.
+
 (2) Subject to any rules made in this behalf, within the local limits for which he/she is appointed, an inspector may,-  
 (a) if he has reasons to believe that any worker is employed in an establishment, premises or place, to enter, at all reasonable hours, with such assistants (if any), being persons in the service of the Government or any local or other public authority as he thinks fit, such premises, establishment or place for the purpose of, –  
 (i) satisfying himself whether the provisions of this Act in relation to the registration of workers, conditions of service, payment of wages or other facilities to be provided to such workers are being complied with;  
@@ -236,9 +256,11 @@ An application for renewal shall be submitted not less than fifteen (15) days be
 ### OFFENCES, COGNIZANCE OF OFFENCES AND PENALTIES
 ### Offences. {#rule-19}
 
-**19.** 
+**19.**
+
 (1) Non compliance of any provisions of Sections 4, 6, 7, 9, 10, 11, 12, 15, 18, 24, 25 or any other provisions under this Act shall be an offence.  
-★ **[Amended]:** > **★ [Amended]:** Provided that no cognizance of offence shall be taken in this regard unless complaint in this regard has been filed: Provided further that where an application has been made for registration or where an individual worker / worker employed voluntarily undertakes to submit necessary papers / documents for the purpose of registration, cognizance of offence shall not be taken. *(Inserted vide Act No. 19 of 2006)*  
+★ **[Amended]:** > **★ [Amended]:** Provided that no cognizance of offence shall be taken in this regard unless complaint in this regard has been filed: Provided further that where an application has been made for registration or where an individual worker / worker employed voluntarily undertakes to submit necessary papers / documents for the purpose of registration, cognizance of offence shall not be taken. *(Inserted vide Act No. 19 of 2006)*
+
 (2) The Authority / Registering Officer or such other officers as may be authorized in this behalf may compound any or all the offences on realization of minimum amount of fine which shall not be less than rupees one thousand from the person... *(Text continues in Part 2)*
 
 ---

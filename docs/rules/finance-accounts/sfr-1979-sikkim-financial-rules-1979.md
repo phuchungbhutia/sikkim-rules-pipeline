@@ -16,7 +16,7 @@ amends: null
 source_url: "https://drive.google.com/file/d/0B-yqvfHwEiD7UGF3VHVHTjI1anM/view"
 ocr_applied: false
 last_verified: "2026-12-17"
-review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd edition 1 September 1989): all 15 chapters (rules 1-227, including 27(A)-(C), 99-A and 134(a)), Appendices I-12 including Appendix 3A, and the appended Office Memoranda and Circulars. The printed text already incorporates later amendments (e.g. Chapter I carries the Sikkim Financial (Amendment) Rules, 2006; rules 27(A)-(C), 99-A and 134(a) are later insertions), reproduced as printed. Text-layer extraction, no OCR. Normalisations: trailing whitespace stripped (the PDF line wrapping is kept and reflows as Markdown paragraphs); paragraph numbers of the form digit-dot at line start escaped with a backslash before the dot to stop Markdown renumbering them; chapter, printed section and appendix headings converted to Markdown headings; rule anchors added for every numbered rule, carrying the printed marginal heading where it could be separated from the rule text (rules with no printed heading keep a bare Rule N anchor; rule 186 was re-anchored after a mid-sentence number 186 in rule 185). The printed contents page is a four-column list (CHAPTER / APPENDIX / OFFICE MEMORANDUM / CIRCULAR) flattened by the extraction and is reproduced verbatim in a fenced block. Multi-column tables fragmented by the extraction: Appendix 3 Part II and the vehicle-entitlement, advance-payment and fire-service life tables in Appendix 3A were reconstructed in reading order from the extracted cells; Appendix I, Appendix 2, Appendix 3 Part I, Appendix 4, Appendix 10, Appendix 12 Proforma A and the form headers in Appendices 6-9 and 3A remain as printed rather than guessed. No text was summarised or dropped. Superseded by the Sikkim Financial Rules, 2025. Formatting fixes 2026-12-20: Contents reconstructed as a five-column table from the printed contents pages; preface indented blocks de-indented and reflowed; Rule 2 definition items blank-separated; Rule 206 Note set as its own block; Rule 207(2) code-indent removed; one unmistakable typo corrected in an appended circular. Print typos in the volume retained verbatim. Appendix 2 Cash Book and Appendix 3 Part I delegation tables reconstructed as Markdown tables from the printed pages (2026-12-20)."
+review_notes: "Complete compiled volume (1st edition 1 September 1979; 2nd edition 1 September 1989): all 15 chapters (rules 1-227, including 27(A)-(C), 99-A and 134(a)), Appendices I-12 including Appendix 3A, and the appended Office Memoranda and Circulars. The printed text already incorporates later amendments (e.g. Chapter I carries the Sikkim Financial (Amendment) Rules, 2006; rules 27(A)-(C), 99-A and 134(a) are later insertions), reproduced as printed. Text-layer extraction, no OCR. Normalisations: trailing whitespace stripped (the PDF line wrapping is kept and reflows as Markdown paragraphs); paragraph numbers of the form digit-dot at line start escaped with a backslash before the dot to stop Markdown renumbering them; chapter, printed section and appendix headings converted to Markdown headings; rule anchors added for every numbered rule, carrying the printed marginal heading where it could be separated from the rule text (rules with no printed heading keep a bare Rule N anchor; rule 186 was re-anchored after a mid-sentence number 186 in rule 185). The printed contents page is a four-column list (CHAPTER / APPENDIX / OFFICE MEMORANDUM / CIRCULAR) flattened by the extraction and is reproduced verbatim in a fenced block. Multi-column tables fragmented by the extraction: Appendix 3 Part II and the vehicle-entitlement, advance-payment and fire-service life tables in Appendix 3A were reconstructed in reading order from the extracted cells; Appendix I, Appendix 2, Appendix 3 Part I, Appendix 4, Appendix 10, Appendix 12 Proforma A and the form headers in Appendices 6-9 and 3A remain as printed rather than guessed. No text was summarised or dropped. Superseded by the Sikkim Financial Rules, 2025. Formatting fixes 2026-12-20: Contents reconstructed as a five-column table from the printed contents pages; preface indented blocks de-indented and reflowed; Rule 2 definition items blank-separated; Rule 206 Note set as its own block; Rule 207(2) code-indent removed; one unmistakable typo corrected in an appended circular. Print typos in the volume retained verbatim. Appendix 2 Cash Book and Appendix 3 Part I delegation tables reconstructed as Markdown tables from the printed pages (2026-12-20). Appendix 1, Appendix 4, Appendix 5 statement, Appendix 6 annexure register, Appendix 7 construction grid, Appendix 9 sureties, Appendix 10 retention annexure, Appendix 12 proformas and Appendix 3A form headers reconstructed as Markdown tables from the printed pages (2026-12-20); Rule 24 heading title restored from its first body line; Constitution article headings split from sub-rule (1) text."
 ---
 
 # Sikkim Financial Rules, 1979
@@ -353,13 +353,17 @@ in its mind while  making a procurement decision.  This
 responsibility is not discharged merely by the selection of  the
 cheapest  offer  but  must conform  to  the  following  yardsticks  of
 financial  propriety :
+
 (1) Whether the offers have been invited in accordance with
 governing rules and after following a fair and reasonable
 procedure in the prevailing circumstances.
+
 (2) Whether the authority is satisfied that the selected offer will
 adequately meet the requirement for which it is being procured.
+
 (3) Whether the price on offer is reasonable and consistent with the
 quality required.
+
 (4) Above all, whether the offer being accepted is the most
 appropriate one taking all relevant factors into account and in
 keeping with the standards  of financial  propriety.
@@ -494,13 +498,15 @@ All cases of  loss  due  to  suspected  sabotage  or  other  criminal
 action  endangering  the  security  of  the  state  shall be  reported to the Police
 promptly irrespective of the value of the  loss involved.
 
-### Rule 24 {#rule-24}
+### Rule 24: Responsibility for losses etc. {#rule-24}
 
-Responsibility for losses etc.  - (1) Every Government servant should  realise
+(1) Every Government servant should  realise
 fully and clearly that he will be held personally  responsible  for any loss sustained
 by Government through negligence on his part in the discharge of his duties, direct
 or supervisory.  Any fraud is also a criminal offence,  liable to be dealt with
-accordingly.  (2) If, in the course of investigation any defects or deficiencies in the
+accordingly.
+
+(2) If, in the course of investigation any defects or deficiencies in the
 rules or procedures come to light, it shall be the duty of the department concerned to
 initiate remedial measures.
 
@@ -537,16 +543,21 @@ should  be  made  a  party  to  every  contract  of the  Government and the word
 “for and on behalf of the Governor of Sikkim”  should follow the designation
 appended  below  the  signature  of  the  officer   authorised   in   this  behalf  under
 Article  299  of  the  Constitution and executing the contract.
+
 (2) The terms of contract must be precise and definite, and there  must     be
 no room for ambiguity or misconstruction therein.
+
 (3) Standard  forms  of  contract  should be adopted wherever possible, the
 terms to be subject to adequate prior scrutiny.
+
 (4)   In cases where standard forms of contract  are  not  used,  legal  and
 financial  advice  should  be  taken  in the drafting of contracts and  before they are
 finally entered into.
-             (5) The terms of a contract once entered into should not be materially
+
+(5) The terms of a contract once entered into should not be materially
 varied without the previous consent of the authority who had approved  the contract
 who may take prior legal and financial advice.
+
 (6) No contract involving an uncertain or indefinite liability or any  condition
 of  an  unusual  character  should  be  entered into without  previous approval of the
 Government.
@@ -826,9 +837,11 @@ will  not  insist  on  production  of  vouchers  in support of  purchase of ceme
 timber etc.  from authorised dealers.  The Pay  &  Accounts  Office will pass the bills
 on production of a certificate by  the nominee from the concerned officer to the effect
 that the work has  been duly completed according to specifications.
+
 (2) Every voucher must bear, or have attached to it an acknowledgment of
 the payment signed by the person by whom,  or  on  whose  behalf,  the  claim is  put
 forward.  The acknowledgment should be taken at the time of payment.
+
 (3)  In all cases in which it is not possible or  expedient  to  support  a
 payment  by  a  voucher  or  by  the payee’s receipt, a certificate of payment duly
 signed by the disbursing officer  together  with  a  note explaining the circumstances
@@ -1069,23 +1082,28 @@ prescribed forms.   He  shall  obtain  from his subordinate officers monthly ret
 detailing  the dues, the  realisation  and  the  arrears,  with  which  they  are
 concerned, review these returns promptly and issue suitable directions  to them to
 expedite the collections of the outstandings.
+
 (2) The departmental receipts accounts should be compiled monthly from the
 original  documents  received  in  proof  of  the  amount  having been  credited to
 Government account.  Their correctness should be verified from the statements
 received from the State Bank of Sikkim.
+
 (3) Any amount due to Government shall  not  be  left  unrealised  without
 sufficient reason.   If any amount appears to be irrecoverable, orders  of the
 competent  authority  should  be  obtained  for  enforcing  or  expediting the
 recovery or for their write off.
+
 (4) Subject to any general or special orders issued by Government, a head of
 a department responsible for the collection of revenue shall keep the Finance
 Department informed of  the  progress of collection of  revenue under his control
 and of  all  important  variations  in  such  collections as compared with the budget
 estimates.
+
 (5) Every authority having the power to impose and realise a fine shall
 ensure that the same is realised promptly and credited to Government. Proper
 accounts of fines levied and collected shall be maintained by the authorities
 concerned.
+
 (6) Detailed  rules  and  procedure  regarding   assessment,   collection,
 allocation, remission and abandonment of revenue shall be laid down in regulations
 of  the  department  responsible  for  the  collection of  revenue.
@@ -1261,13 +1279,17 @@ Additional  Secretary,  Joint  Secretary,  Deputy  Secretary and Under
 Secretary or nay responsible Officer, nominated by the Head of Department
 but does not include the drawing and disbursing  officer  of  the department
 concerned.
-Note    2.- (1)  In the case of plan schemes, a copy shall be endorsed to the
+Note    2.-
+
+(1)  In the case of plan schemes, a copy shall be endorsed to the
 Planning  and Development Department also.
+
 (2) All  financial  sanctions and orders involving payment from Government
 funds should be signed by the officer concerned in ink and should  not  be conveyed
 to the Accountant General/Chief Pay and Accounts Officer  over cyclostyled
 signature.  There is, however,  no  objection  to  the making  out  of  extra  copies  of
 sanctions  including signatures by  cyclostyled process.
+
 (3)  All orders conveying sanctions to expenditure of a definite amount  or
 upto   specific  limit,  should  express  the  amount  of  expenditure  sanctioned both
 
@@ -1297,8 +1319,10 @@ technical  sanction to the Accountant General.
 
 (1) All  rules,  sanctions or orders shall come into force from the  date of issue
 unless any other date from which they  shall  come  into  force is specified therein.
+
 (2) No  expenditure  shall be incurred against a sanction unless funds  are made
 available  to  meet  the  expenditure  by valid appropriation  or reappropriation.
+
 (3) Orders  sanctioning  the  creation of a temporary post should   specify the
 duration of the post and the date from which it is   created, whether it be the date of
 entertainment or otherwise.
@@ -1311,6 +1335,7 @@ entertainment or otherwise.
 (1) Retrospective effect shall not be given by competent authorities to sanctions
 relating to revision of pay or grant of concessions to Government servants, except in
 very special circumstances, without previous consent of the Finance Department.
+
 (2) No posts shall be created from a retrospective date without the prior consent
 of  the  Finance  Department  and  the appointing   authorities  should  avoid  making
 appointments against posts in anticipation of their creation.
@@ -1371,10 +1396,13 @@ for Grants.
 ### Rule 72 {#rule-72}
 
 Demands  to be gross expenditure and annual financial statement to show
-net expenditure- (1) The demands for grants to  be  presented  to  the  Legislature
+net expenditure-
+
+(1) The demands for grants to  be  presented  to  the  Legislature
 shall  be  for  the  gross  amount  of  expenditure to be  incurred and shall  show
 recoveries  to  be  taken  in  reduction  of  expenditure separately by way of
 footnotes.
+
 (2) The annual financial statement shall show the net amount of total
 expenditure under each head of account.
 Explanation - As the demands for grants are  for  gross  expenditure  and  the
@@ -1405,9 +1433,11 @@ of departments and subordinate  authorities  concerned  shall submit  to  the  F
 Department detailed estimates and such other material as may be called for by that
 department from time to time for  preparation of the Budget and the demands for
 grants.
+
 (2)     Estimates under the minor and the detailed heads in each case shall be
 framed in round hundreds of rupees and  the  totals  under  the  major  heads should
 be rounded to the nearest thousand rupees.
+
 (3)     Estimates  of  fluctuating  receipts  and  charges may be based on the
 average of the corresponding actual receipts and expenditure  for  the  three
 preceding years, suitably modified with reference to any changes  anticipated on
@@ -1415,6 +1445,7 @@ account of special circumstances in respect of the year  estimated for.  The rea
 any such modification should be clearly  noted against the item concerned, either in
 the remarks column or in a  separate  explanatory  note,  with  sufficient  data  to
 justify  the  estimate as made.
+
 (4)     No items  of  receipts  or  expenditure  should  be  included  in  the
 estimates  for  which  specific sanction or general authority does not  exist.
 Note :   Items of receipts or expenditure which, although not sanctioned at the
@@ -1423,6 +1454,7 @@ to be sanctioned for the year under estimated, should be  explained in a note to
 appended to the estimate.  Such items should  be arranged according to the
 appropriate major or minor  head  of  the main  departmental  estimates  and  the
 remarks  column  should  draw  attention to the appended note.
+
 (5)     In the case of cost of establishment, the estimates should be prepared  in
 accordance with the following instructions -
 (i)
@@ -1610,22 +1642,29 @@ avoided.
 
 ### Rule 85 {#rule-85}
 
-Reappropriation of funds-(1) Reappropriation of funds from  one  primary  unit
+Reappropriation of funds-
+
+(1) Reappropriation of funds from  one  primary  unit
 of  appropriation  to  another  such  unit  within  a  grant  or  appropriation shall be
 sanctioned by the Finance Department at any  time before  the  close  of  the
 financial  year  to  which  such grant or  appropriation relates.
-           (2) Reappropriation  of  funds  shall  be  made  only  when  it  is  known  or
+
+(2) Reappropriation  of  funds  shall  be  made  only  when  it  is  known  or
 anticipated  that  the appropriation for the unit from which funds are  to be transferred
 will not be utilised in full or that savings can  be  effected in the appropriation for the
 said amount.
-           (3) Funds shall not be reappropriated from a unit with  the  intention  of
+
+(3) Funds shall not be reappropriated from a unit with  the  intention  of
 restoring  the diverted appropriation to that unit when savings become  available
 under other units later in the year.
-           (4) No  reappropriation  shall  be made from one grant or appropriation to
+
+(4) No  reappropriation  shall  be made from one grant or appropriation to
 another grant or appropriation.
-           (5) The authority sanctioning the reappropriation shall enclose a copy  of  the
+
+(5) The authority sanctioning the reappropriation shall enclose a copy  of  the
 order to the Accountant General.
-           (6) Funds  shall not be appropriated or reappropriated to meet expenditure
+
+(6) Funds  shall not be appropriated or reappropriated to meet expenditure
 which has not been sanctioned by an authority  competent  to  sanction  it.
 
            (7) Funds  provided  for  charged expenditure shall not be appropriated or
@@ -1798,6 +1837,7 @@ Government shall at the time of the appointment declare  the date   of  birth  b
 Christian  era  with  as  far  as  possible confirmatory documentary evidence such as
 school leaving  certificate,  municipal birth  certificate  and  so  on.    If the exact
 date is not  known, an approximate date shall be given.
+
 (2) The actual date or  the  assumed date determined under rule 97 shall be
 recorded in the history  of  service,  service  book,  or  any other record that may be
 kept in  respect of the Government servant’s service under the  Government  and
@@ -1810,6 +1850,7 @@ previous orders  of  the  head  of  the  department  concerned.
 Government servant is unable to state his exact date of birth but  can  state  the year,
 or year and month of birth, the 1st July or the 16th  of the month respectively, shall
 be treated as the date of his birth.
+
 (2) If  he  is  only  able to state his approximate age, his date of birth shall be
 assumed to be the  corresponding  date  after  deducting  the  number of years
 representing his age from his date of appointment.
@@ -1917,18 +1958,22 @@ appropriation for it,  can be watched through this register.
 by  the  Government  to heads of departments/offices to enable them to  make
 payments of a contingent nature before they can place  themselves  in funds by
 drawing money through presentation of bills.
+
 (2) As  these  advances  involve  permanent retention of money outside the
 Bank, the  amount  of  such  advances  must  not  be  larger  than  is  absolutely
 necessary.    All  applications  for the grant of permanent  advance  or  revision  of
 an  advance  already  sanctioned  shall  be  submitted  to  the head of the department
 who will obtain the approval  of the Finance Department and issue sanctions
 therefor.
+
 (3)  Permanent advances are intended to provide, on the  responsibility  of
 the  officer  entrusted  with  it,  for emergent petty advances of all  kinds though it is
 seldom that they will  be  needed  for  other  than  contingent charges.
+
 (4) The  holder of a permanent advance is responsible for the safe custody
 of the money placed in his charge and he must at all times be ready to  account for
 the total amount of the money.
+
 (5) Expenditure from the permanent advance may be recouped on the basis
 of  properly  prepared  and  duly  passed  bills  which shall be marked as  debitable
 to appropriate expenditure head.  Every person holding  such  advances  shall
@@ -2017,6 +2062,7 @@ nature and specify clearly the object for which it is  given and the conditions,
 attached to the grant.  In the  case  of  non-recurring  grants for specified objects, the
 order shall also specify the time  limit  within  which the grant or each instalment of
 it is to be spent.
+
 (2)   An order for payment of a grant-in-aid should be so worded that there is
 a specific direction for the payment of a specified sum and should be distinguishable
 from orders approving a proposal for a grant-in-aid.
@@ -2033,6 +2079,7 @@ for the same purpose, a certificate to the effect that the  unspent  balance  of
 previous grant has either been surrendered to  Government  or  has  been  taken into
 account  in  sanctioning   the  subsequent grant should be incorporated in the sanction
 letter in such  cases.
+
 (2)     Only so much of the grant shall be paid during any financial  year  as  is
 likely  to be expended during that year.  In the case of grants for  specific works or
 services such as  buildings  or  other  schemes  the  sanctioning authority shall use its
@@ -2092,6 +2139,7 @@ and
 that  any  portion  of the amount which is not ultimately required for
 expenditure upon that object shall be duly surrendered to
 Government.
+
 (2) Even  in  respect  of unconditional grant-in-aid, Government reserve the
 right to have the accounts  of  the  recipient  body  audited  by  the  Comptroller  and
 Auditor  General on their own initiative, if and when  occasion demands, to satisfy
@@ -2340,6 +2388,7 @@ good  condition.    They  should  also  arrange  for the proper maintenance of a
 of the stores and take  adequate steps for preventing  losses  through  deterioration,
 theft,  accident, fraud,  etc.  Any loss or damage to Government stores should
 forthwith be reported by them to their immediate superiors.
+
 (2) An inventory of the dead stock shall be maintained in all Government
 offices showing the number or quantity received, the number or quantity disposed of
 (by consumption, transfer, loss, sale etc.) and the balance in hand of each kind of
@@ -2438,7 +2487,8 @@ investigated and appropriate action taken with the approval of the Government.
 requirements  of  a  reasonable  period,  half-yearly  inspections  should  be
 conducted  by  a responsible officer who must submit a report  of  surplus  or
 obsolete  stores  to  the  authority  competent to issue orders of their disposal.
-            (2) All stores, which may be declared as obsolete, surplus or unserviceable
+
+(2) All stores, which may be declared as obsolete, surplus or unserviceable
 shall be disposed of under orders of the authority to whom powers may be delegated
 in this behalf. Obsolete and unserviceable material of residual value less then Rs.
 10,000/- (Rupees ten thousand) the mode of disposal will be determined by the
@@ -2455,6 +2505,7 @@ Expenditure Department and if it is still unable to dispose of the items at scra
 any other mode of dispose may be adopted in the most eco-friendly manner. A sale
 account of the goods disposed of shall be prepared in Form V duly signed by the
 Officer who supervises the sale.
+
 (3) All profits and losses due to revaluation, stock taking or other causes shall
 
 be duly recorded and adjusted where necessary.  Formal sanction of the competent
@@ -2603,6 +2654,7 @@ a properly detailed design and estimate has been sanctioned; and
 (iv)
 funds to cover the charge  during  the  year  have  been  provided  by
 competent authority.
+
 (2)  If,  in  any  case,  whether  on  grounds  of urgency or otherwise, an
 executive officer is required by superior authority  to  carry  out  a  work  or  incur a
 liability which involves an infringement of sub-rule (1) above, the orders of such
@@ -2708,6 +2760,7 @@ individuals for the purpose and subject to the conditions that  may be  prescrib
 Government  from  time  to time.  An order for  payment of a loan should clearly
 specify whether it is a sanction  for  payment or  merely  an  order  approving  a
 proposal for loan.
+
 (2)    In  cases in which conditions are attached to  the  utilisation  of  loan,
 either  in the shape of the specification of the particular objects on  which or the time
 within which the money must be spent, or  otherwise,  the  authority  competent  to
@@ -2735,8 +2788,10 @@ the  Government may consider adequate; and
 provision for  penalties in the event of delay or default in fulfilling
 the terms  of  the  loan,  one  of  the  penalties  invariably being
 recovery through  disposal of the hypothecated security.
+
 (2)     With the previous consent of the  Finance  Department  Government
 may  remit or write off any loan owing to their recovery or otherwise.
+
 (3)
 Subject  to such general or specific directions as may be given by the
 Comptroller & Auditor General in this  behalf,  detailed  accounts  of  loans to
@@ -2844,6 +2899,7 @@ The remaining period of service to be completed for retirement.
 (1) The loan shall be due for repayment   from the
 pay of  eighteenth month  after the date on which  the  first instalment of loan was
 paid and shall be fully repaid within a maximum  period of  20  years.
+
 (2) Unless  any Government employee desires to pay earlier, the loan shall  be
 repaid in  240 instalments inclusive of the amount of  interest.  The  principal  shall
 be  recovered  in   180 instalments and the  interest in the next  60  instalments.  The
@@ -2982,6 +3038,7 @@ The mortgage deed shall be registered in the District Court.
 (1)  The  Finance  Department  may,  on   the
 recommendation  of a head of department, sanction loan to a Government  servant for
 repairs of a house.
+
 (2)  Before recommending a loan,  the  head  of  department  shall  satisfy
 himself,  after  proper  verification,  that  the  Government  servant  concerned
 possesses a house of his  own  and  the  repairs  for  it  is  necessary and the amount
@@ -3023,9 +3080,11 @@ loan was granted.
 
 (1) The loan  shall  be  recovered  in  monthly
 instalments from the pay and allowances of the Government servant.
-          (2) Each  instalment of the repayment shall be fixed as to ensure recovery  of
+
+(2) Each  instalment of the repayment shall be fixed as to ensure recovery  of
 the entire amount of loan with interest at  6%  per  annum,  within  three years from
 the month of disbursement of the loan.
+
 (3)
 The  recovery shall commence with the first issue of pay, leave salary
 or  subsistence allowance as  the  case  may  be,  after  the  loan  is  disbursed.
@@ -3047,6 +3106,7 @@ land  should  be  placed  below  these  two categories.
 (1)  A  loan under this section may be  granted to a
 permanent Government servant who has  rendered  at  least  four years of continues
 service under the Government.
+
 (2) No  payment shall be made until the documents relating to the purchase
 of land for which the loan is required have been registered.
 
@@ -3075,9 +3135,11 @@ Governor in the prescribed form indicating the  area,  boundaries  and  the
 measurements  of  the land so purchased.  The land purchased shall  remain
 mortgaged to the Governor against the loan till  the  loan  has  been fully repaid with
 interest.
-            (2) The loanee shall produce a certificate from the District Collector to  the
+
+(2) The loanee shall produce a certificate from the District Collector to  the
 effect that he is the owner of the land mortgaged.
-             (3) The mortgaged deed shall be registered in the District Court.
+
+(3) The mortgaged deed shall be registered in the District Court.
 
 ### V.  LOAN FOR PURCHASE OF INDANE GAS
 
@@ -3097,9 +3159,11 @@ non-gazetted Government servant under this section  shall  not  exceed  Rs.  500
 
 (1)  The loan shall be recovered from the pay and
 allowances  of  the  government   servant   in   ten   equal   monthly  instalments.
-           (2) The recovery shall commence with the first issue of pay, leave salary  or
+
+(2) The recovery shall commence with the first issue of pay, leave salary  or
 subsistence allowance,  as  the  case  may  be,  after  the  loan  is  disbursed.
-            (3) The loan shall not carry any interest.
+
+(3) The loan shall not carry any interest.
 
 ### IV.     ADVANCE FOR PURCHASE OF MOTOR CONVEYANCE
 
@@ -3440,6 +3504,7 @@ advance to cover his personal  travelling expenses for a period not exceeding th
 days as well  as  his expenses  on  contingent  charges  arising  out of the tour.( See
 Office Memorandum No. 52/ Fin/ Acctts,  Dt.28/04/97 for amount  of  advance
 entitlement )
+
 (2)  An  officer  who is declared to be his own controlling officer for the
 purpose of travelling allowance may sanction the grant of  an  advance  under this
 rule to himself with the concurrence of the Finance Department.
@@ -3469,6 +3534,7 @@ section shall be adjusted immediately on the completion of the tour or  by the 3
 March whichever is earlier. Advances drawn in  the  month  of March may, however,
 be adjusted on completion of the tour or by the 30th   April   whichever is earlier (
 See Office Memorandum No.52/Fin/Acctts, Dt.28/04/97)
+
 (2) The right of a Government servant to  travelling  allowance  including
 daily   allowance   shall   be   forfeited  or  deemed  to  have  been  relinquished if the
 claim for it is not  preferred  within  one  year  from the  date  on  which  the  journey
@@ -3490,6 +3556,7 @@ or  stores,  shall  be  required  to  furnish  security   for   such   amount  a
 prescribed  according  to  circumstances and local conditions in each case and to
 execute a security bond setting forth the condition under  which  the  Government
 will  hold the security and may ultimately refund or appropriate it.
+
 (2) In  cases  of  officiating  arrangement  for  not exceeding four months in
 place of a regular cashier or a store-keeper proceeding on leave,  the  Government
 may  grant  exemption  from  furnishing security deposit in  case of a permanent
@@ -3528,6 +3595,7 @@ supply  stores  or to execute a work shall,  unless exempted by orders issued wi
 prior consent of the Finance  Department, be required to furnish security for the due
 fulfillment of  the contract. A suitable provision regarding security shall be
 incorporated in the agreement.
+
 (2) No security need be obtained for purchases of stores upto Rs.20,000.
 
 
@@ -3565,6 +3633,7 @@ Conditions
                                                              security unless there is a special rule or
                                                              order for such conversion
 (ii) Post Office Cash Certificates,
+
 (1) These certificates shall be formally
  National Savings Certificates,           transferred to the Governor. The
  National Plan Savings Certificates,   departmental authorities authorised to
@@ -3572,11 +3641,13 @@ Conditions
  Certificates and 10 years Defence     with the sanction of the Post Master of Deposit
 Certificate.                                           the office of registration at their
                                                             surrender value at the time of tender.
+
 (2) Certificates which are not held in the
                                                             name of the person furnishing the
                                                             security shall not be accepted.
 
 (iii)   Post Office Savings Bank
+
 (1)  A Pass book for a deposit made
  Pass Books.                                        under the post office savings Bank Rules
                                                             may be accepted as security provided
@@ -3584,12 +3655,14 @@ Certificate.                                           the office of registratio
                                                              delivered to the Post Master a letter in
                                                              the  prescribed form as  required by
                                                              those rules.
- (2)  The pass book shall be sent to the
+
+(2)  The pass book shall be sent to the
                                                              post office as soon as  possible  after  the
                                                             15th June of each year so that the
                                                              necessary entries on account of interest
                                                              may be made in them.
 (iv)    Deposit receipts of all
+
 (1)  The   deposit   receipts shall be made
  scheduled banks.                                out in the name of  the  pledgee or, if it is
                                                             made out in the name of the pledger, the
@@ -3604,14 +3677,17 @@ Certificate.                                           the office of registratio
                                                             nearest branch of  State Bank of Sikkim
                                                             alongwith the challan and send the bank
                                                             receipt to the pledgee.
+
 (2) The depositor shall agree in writing to
                                                             undertake any risk involved in the
                                                             investment and make good the
                                                             depreciation, if any.
+
 (3) The depositor shall receive the
                                                             interest when  due,  direct  from  the bank
                                                             on  a letter from the pledgee, authorising
                                                             the bank to pay it to  him.
+
 (4) The responsibility of the pledgee in
                                                             connection with the  deposit  and the
                                                             interest on it will cease when he issues a
@@ -3721,98 +3797,50 @@ accounts shall be destroyed except in accordance with the provisions of appendix
 
 (See Rule 2 (xx)
 LIST OF HEADS OF DEPARTMENT
-Sl.
-No.
-Post
-Department
-Chief Election Officer
-Development Commissioner
-Director General of Police
-Director
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Election Department
-Development Planning, Economic Reforms & North Eastern Council
-Affairs Department
-Police Department
-Vigilance Department
-Animal Husbandry, Livestock, Fisheries & Veterinary Services
-Department
-Food Security Agriculture Development Department
-Building & Housing Department
-Co-operation Department
-Cultural Affairs & Heritage Department
-Ecclesiastical Department
-Human Resource Development  Department
-Excise (Abkari) Department
-Finance, Revenue & Expenditure  Department
-Food, Civil Supplies & Consumer Affairs Department
-Forestry & Environment Management Department
-Health Care, Human Services & Family Welfare Department
-Home Department
-Horticulture & Cash Crops Development Department
-Commerce & Industries Department
-Information & Public Relation Department
-Labour Department
-Land Revenue & Disaster Management Department
-Law Department
-Mines Minerals & Geology Department
-Irrigation & Flood Control  Department
-Department of Personnel Administrative Reforms, Training, Public
-Grievances, Career Options & Employment Skill Development & Chief
-Minister’s Self Employment Scheme
-Energy & Power Department
-Printing & Stationery Department
-Water Security & Public Health Engineering Department
-to His Excellency the Governor
-Roads & Bridges Department
-Rural management Development Department
-Science & Technology Department
-Transport Department (Motor Vehicles & Sikkim Nationalized
-Transport)
-to the Honourable Chief Minister
-Tourism Department
-Urban Development & Housing Department
-Social Justice, Empowerment & Welfare Department
-Sports & Youth Affairs  Department
-Parliamentary Affairs Department
-Information Technology Department
 
+| Sl. No. | Post | Department |
+|---|---|---|
+| 1 | Chief Election Officer | Election Department |
+| 2 | Development Commissioner | Development Planning, Economic Reforms & North Eastern Council Affairs Department |
+| 3 | Director General of Police | Police Department |
+| 4 | Director | Vigilance Department |
+| 5 | Secretary | Animal Husbandry, Livestock, Fisheries & Veterinary Services Department |
+| 5 | Secretary | Food Security Agriculture Development Department |
+| 5 | Secretary | Building & Housing Department |
+| 5 | Secretary | Co-operation Department |
+| 5 | Secretary | Cultural Affairs & Heritage Department |
+| 5 | Secretary | Ecclesiastical Department |
+| 5 | Secretary | Human Resource Development Department |
+| 5 | Secretary | Excise (Abkari) Department |
+| 5 | Secretary | Finance, Revenue & Expenditure Department |
+| 5 | Secretary | Food, Civil Supplies & Consumer Affairs Department |
+| 5 | Secretary | Forestry & Environment Management Department |
+| 5 | Secretary | Health Care, Human Services & Family Welfare Department |
+| 5 | Secretary | Home Department |
+| 5 | Secretary | Horticulture & Cash Crops Development Department |
+| 5 | Secretary | Commerce & Industries Department |
+| 5 | Secretary | Information & Public Relation Department |
+| 5 | Secretary | Labour Department |
+| 5 | Secretary | Land Revenue & Disaster Management Department |
+| 5 | Secretary | Law Department |
+| 5 | Secretary | Mines Minerals & Geology Department |
+| 5 | Secretary | Irrigation & Flood Control Department |
+| 5 | Secretary | Department of Personnel Administrative Reforms, Training, Public Grievances, Career Options & Employment Skill Development & Chief Minister’s Self Employment Scheme |
+| 5 | Secretary | Energy & Power Department |
+| 5 | Secretary | Printing & Stationery Department |
+| 5 | Secretary | Water Security & Public Health Engineering Department |
+| 5 | Secretary | to His Excellency the Governor |
+| 5 | Secretary | Roads & Bridges Department |
+| 5 | Secretary | Rural management Development Department |
+| 5 | Secretary | Science & Technology Department |
+| 5 | Secretary | Transport Department (Motor Vehicles & Sikkim Nationalized Transport) |
+| 5 | Secretary | to the Honourable Chief Minister |
+| 5 | Secretary | Tourism Department |
+| 5 | Secretary | Urban Development & Housing Department |
+| 5 | Secretary | Social Justice, Empowerment & Welfare Department |
+| 5 | Secretary | Sports & Youth Affairs Department |
+| 5 | Secretary | Parliamentary Affairs Department |
+| 5 | Secretary | Information Technology Department |
 
 ## APPENDIX 2
 
@@ -3899,1031 +3927,94 @@ NOTE : Contingent expenditure has been defined in Rule 99 of the Sikkim Financia
 DELEGATION OF POWERS
 ( SEE RULE 55 )
 SPECIFIC DELEGATION TO CERTAIN HEADS OF DEPARTMENTS & SUBORDINATE AUTHORITIES.
-SL.
-NO.
-___
-1\.
-2\.
-3\.
-ITEMS OF EXPENDITURE
-_______________________________
-HORTICULTURE & CASH CROP
-DEVELOPMENT DEPARTMENT
-   Procurement of fertilizer, seeds,
-insecticides and planting materials
-ANIMAL HUSBANDRY,
-LIVESTOCK, FISHERIES &
-VETERINARY SERVICES
-DEPARTMENT
-.
-   (a).Procurement of feeds,  seeds and
-implements.
-   (b).Oxygen Gas
-   (c).Medicines, drugs, serum and
-vaccine.
-HUMAN  RESOURCE
-DEVELOPMENT DEPARTMENT
-   a).Purchase/publication
-of
-text
-books
-TO
-WHOM
-DELE –
-GATED
-_______
-Secretary
-Secretary
-Secretary
-Secretary
- Secretary
-EXTENT
-OF
-POWER
-_______
- Full
- Powers
- Full
- Powers
- Full
- Powers
- Full
- Powers
- Full
- Powers
-R E M A R K S
-Provided purchases are made from
-Govt. approved agencies at the
-current price of the manufacturers
-under the Schemes approved by
-the
-Government
-through
-Development Planning, Economics
-& North Eastern Council Affairs
-Department and Finance, Revenue
-& Expenditure Department.
-Provided purchases are made from
-Government approved agencies at
-the
-current
-price
-of
-the
-manufacturers under the Schemes
-approved
-by
-the
-Government
-through Development Planning,
-Economics
-&
-North
-Eastern
-Council Affairs Department and
-Finance, Revenue & Expenditure
-Department.
-Provided purchases are made from
-approved
-Agencies
-/
-Manufacturers.
-Provided purchases are made from
-approved
-Agencies
-/
-Manufacturers.
-Provided purchases are made from
-approved agencies    upto the
-amount
-approved
-by
-the
-Government
-Development
-Planning, Economics & North
-Eastern
-Council
-Affairs
-Department and Finance, Revenue
-& Expenditure Department.
 
-4\.
-   b)Science equipment/chemicals for
-educational  institutions
-   c).Furniture for School/ colleges/
-Hostels.
-d).Repairs
-for
-School/
-Colleges/
-Hostels, Teachers  quarters/buildings
-within  school compound
-  e).Ancillary purchases for holding
-periodical examination in school &
-College
- f).Purchase of books for School/
-College library.
-   g)Remuneration
-for
-holding
-examination paper setting, evaluation,
-Superintending, invigilation.
-HEALTH CARE, HUMAN
-SERVICES & FAMILY
-WELFARRE DEPARTMENT.
-   a) Purchase of medicines, drugs,
-serum and vaccines.
-(b)
-Emergency
-purchase
-of
-medicines, drugs, serum and vaccines.
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-1\. CMO at
-  District
- Hospital
- Full
- Powers
-Full
- Powers
-He/She
-may
-exercise
- power as
- per
-SPWD
- Code.
-Full
-Powers
-Full
- Power
- Full
- Power
-Full
- Power
-Upto Rs.
-1,00,000/
- annum
-Provided purchases are made from
-approved agencies    upto the
-amount
-approved
-by
-the
-Government
-Development
-Planning, Economics & North
-Eastern
-Council
-Affairs
-Department and Finance, Revenue
-& Expenditure Department.
-Provided purchase are made from
-approved agencies as  per scales
-fixed for each  institution from
-time to time by the Government.
-Subject to prescribed norms and
-such instruction as may be issued
-by the Government from time to
-time.
-Subject to prescribed norms &
-such instructions as may be issued
-by the Govt. from time to time.
-Upto the amount of the relevant
-administrative
-approval
-for
-purchase / publication accorded by
-the Government.
-As per rates prescribed / approved
-by the Govt. from time to time.
-Provided purchases are made from
-approved agencies / manufacturers
-within the administrative approval
-of the Govt. as recommended by
-the Purchase Committee.
-Subject
-to
-obtaining
-non-
-availability certificate from the
-Central Medical Store and as
-approved rates/Company price.
-
-c) X-ray films Ultra sound films etc.
-   d) Oxygen gas
-   e) Bedding and linon   for hospitals.
-  f).Diet charges in       Hospitals.
-2\. Medical
-Supdt.
- STNM.
- Hospital
-1\.Secretary
-2\. .Suptd.
-S.T.N.M.
- Hospital
-Secretary
-Secretary
-1\.Secretary
-Upto Rs.
-1,50,000
-at a time
-Full
- Powers
-Full
-Power
-uoto Rs.
-1,00,000
-at
-a time.
- Full
- Powers
- Full
- Power
- Full
- Power
-Provided that:
-1).There shall be an Emergency
-Purchase Committee  with Medical
-Superintendent as Chairman, the
-officer dealing with stores as
-Member Secretary and  another
-officer of the hospital as Member
-for   determining the quality and
-the
-rate
-of
-medicine
-to
-be
-purchased locally for meeting
-emergency needs of the hospital
-only when  such medicine are not
-available in the Central Store.
-2).Prescribed purchase procedure
-is adhered to  by the Committee.
-3)This delegation of power is
-applicable only for the purchase of
-medicines required for treating the
-patients in emergency cases and
-not  for general use in the
-hospital.
-Provided purchase are made from
-approved agencies / manufacturers
-at prescribed rates.
-Provided purchase are made from
-approved agencies / manufacturers
-at prescribed rate.
-Provided purchase are made from
-approved agencies / manufacturers
-at prescribed rate.
-Subject to norms and scales fixed
-by the Government and observance
-of prescribed purchase procedure
-from agencies approved by the
-Govt.
-Subject
-to
-scales
-and
-rates
-approved
-on
-basis
-of
-open
-quotations/tenders.
-
- g).Repairs to hospital     buildings/
-hospital    quarters.
-   h).Repairs to Hospital
-equipments and accessories
-   i)100% Centrally   Sponsored
-Family
-Planning
-/
-AIDS
-Programme.
-   j) Uniforms to Doctors,     Nurses,
-Ward attendants.
-2\. Medical
-Supdt.
-S.T.N.M./
- Namchi
-  Hospital
-3\. C.M.O.
-of  District
-  Hospital
-Secretary
-1\.Secretary
-2\. Medical
-Suptd.
-S.T.N.M.
-  Hospital
- Secretary
-  Secretary
-Upto Rs.
-1,00,000
-at
-a time.
-   Upto
-Rs.
-55,000 at
-a time
- As per
-powercon
-ferred by
-SPWD.
- Code.
-Full
-power
-upto Rs.
-2\.00 lakh
-per
-annum
-Full
-power
-upto Rs.
-1\.00 lakh
-per
-annum
-Full
- Powers
-Full
- Powers
-Subject
-to
-scales
-and
-rates
-approved
-on
-basis
-of
-open
-quotations
-/
-tenders.
-The
-expenditure will be limited to the
-funds allotted to each District
-Hospital
-inn
-the
-respective
-Demand for Grants. These Officers
-will be responsible for exercising
-effective
-control
-over
-the
-expenditure.
-Subject
-to
-scales
-and
-rates
-approved
-on
-basis
-of
-open
-quotations
-/
-tenders.
-The
-expenditure will be limited to the
-funds allotted to each District
-Hospital
-inn
-the
-respective
-Demand for Grants. These Officers
-will be responsible for exercising
-effective
-control
-over
-the
-expenditure.
-Subject to prescribed  norms and
-restrictions as may be imposed by
-the Government.
-Subject to prescribed  norms and
-restrictions as may be imposed by
-the Government.
- Subject to norms prescribed by the
-Govt. of India. This does not
-include creation of posts/purchase
-of vehicles.
-Subject to such norms & scales as
-may be prescribed by the Govt.
-from time to time.
-
-5\.
-6\.
-   k).Purchase of spare parts    for
-Mechanical Workshop of     Health
-Department.
-TRANSPORT DEPARTMENT
-  a).Procurement of Petrol.
- b).Spare parts and such  other articles
-for functional vehicles only.
- c).Registration fee of vehicles.
- d).Insurance premium of  vehicles.
- e).Payment of hire charges
-to private truck owners.
-POLICE     DEPARTMENT
- a)Diet charges for accused    persons.
- b).Hiring of Private vehicles for
-carrying
-Dead
-Bodies
-for
-investigation, Law and  Order Duty.
- c)Meal
-Charges
-for
-Police
-personnel
-(SAP,
-CRPF,
-India
-Reserved Battalion, Home Guard etc.)
-deployed on Emergency Duty for
-maintenance of Law and  Order.
- d).Purchase
-of
-spare
-parts
-for
-mechanical
-workshop
-of
-Police
-Vehicles.
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Suptd. of
-Police of
-Districts
-Suptd. of
-Police of
-Districts
-Director
-General of
-Police
-Director
-General of
-Police
- Full
- Powers
- Full
- Powers
-Full
- Powers
-Full
- Powers
-Full
- Powers
-Full
- Powers
-Full
- Powers
-Full
-Powers
- Full
- Powers
-Full
- Power
-Subject to conditions as laid under
-para 10 of Appendix 3A.
-.
-Provided purchases are made from
-Government
-approved
-undertakings.
-Provided purchases are made from
-Manufacturers under Association
-of
-State
-Road
-Transport
-Undertaking
-(ASRTU)
-Rate
-Contract & subject to such other
-restrictions as may be imposed by
-the Govt. from time to time.
-As
-per
-rates
-fixed
-by
-the
-Government.
-As per rates fixed by the Insurance
-Company.
-As
-per
-rates
-fixed
-by
-the
-Government.
-As
-per
-rates/scales
-prescribed by the Govt.
-As per the rates fixed by the Govt.
-& certified by the RTO & subject
-to observances prescribed by DGP
-in
-consultation
-with
-Finance,
-Revenue
-&
-Expenditure
-Department..
-Provided
-the
-duty
-period
-is
-stretched continuously for more
-than 8 hrs.
-Subject to conditions as laid under
-para 10 of Appendix 3A.
-
- e).Reward to non-gazetted police
-personnel.
-f).Reward to Private person for
-providing valuable information.
-g).Payment of Duty allowances to
-Home Guards deployed for Law &
-Order   Duty.
-h).Purchase of arms and payment of
-advance to the  ordinance factory of
- Ministry of Home Affairs.
- i).Purchase of uniforms to non-
-gazetted police personnel.
-j).Petty repairs to Govt. (Police)
-family quarters/ buildings/Check Posts
-& Out Posts.
-k).Purchase
-of
-Wireless
-and
-Equipments.
-.
-Director
-General of
-Police
-Director
-General of
-Police
-Director
-General of
-Police
-Director
-General of
-Police
-Director
-General of
-Police
-Director
-General of
-Police
-Director
-General of
-Police
- Full
-Power
-upto Rs.
-5,000/-in
-each case
- Full
-Power
-upto Rs.
-5,000/-in
-each case
-Full
- Powers
- Full
- Powers
-Full
- Powers
-Full
-Powers
-upto Rs.
-50,000
-for
-each unit
-/quarter
-Full
-Powers
- Subject to procedure prescribed
-under O.O.No:32/HG/91-92 dated
-20/04/91
-Subject to restrictions as may be
-imposed
-by
-the
-Govt.
-&procurement being made solely
-from Govt. Ordinance Factories.
-Provided procurement being made
-directly
-from
-manufacturers/
-Authorised dealers or by open
-quotations/tenders duly abiding by
-the purchase procedure as per
-Sikkim Financial Rules 127 and
-subject to such other restrictions as
-may be imposed by the Govt.
-Work should be executed as per
-the provision of S.P.W.D.Code
-through
-Building
-&
-Housing
-Department.
-Provided procurement is made
-directly
-from
-manufacturers/
-Authorised dealers and subject to
-such other restrictions and  may be
-imposed by the Government and
-also subject to observance of
-prescribed purchase procedure.
-
-7\.
-8\.
-9\.
-10\.
-COMMERCE
-&
-INDUSTRIES
-DEPARTMENT
-Payment of incentive to small scale
-Industries.
-PRINTING
-&
-STATIONERY
-DEPARTMENT
-a)Purchase of Printing Ink
-b).Purchase of papers.
-TOURISM   DEPARTMENT
-a).Quarterly release of operational
-expenses of  lodges, restaurants.
-FORESTRY & ENVIRONMENT
-MANAGEMENT  DEPERTMENT.
-a). To accord technical  sanction to
-detailed  estimate of works.
-b).Purchase of Arms & Payment of
-advance.
-c). Purchase of wireless sets &
-equipments.
-Secretary
-Director
-Secretary
-  Secretary
-Secretary
-Principal
-Chief
-Conservator
-of Forest
-Principal
-Chief
-Conservator
-of Forest
-Principal
-Chief
-Conservator
-of Forest
-Full
-Powers
-upto Rs.
-20,000 in
-each case
-Full
-Power
-upto Rs.
-20,000 in
-each case
-Full
- Powers
- Full
- Powers
-Full
- Power
-Full
- Power
-Full
- Power
-Full
- Power
- Subject to observance of  the
-procedure
-prescribed
-by
-the
-Government
-notification
-No
-27/DI/88-89/2480  dated 23.08.88
- Subject to purchase being made
-from
-manufacturers
-or
-Government
-undertakings
-at
-prescribed Government rates.
-         -do-
-Subject to such norms fixed by the
-Government  from time to time.
-Powers
-to
-be
-exercised
-in
-accordance with the Forest Code
-and Manual.
-Provided the procurement is done
-through the Police Department.
-Provided procurement is made
-directly from the manufacturers
-/Authorized dealers & subject to
-such other restrictions as may be
-imposed by the Govt. & also
-subject to observance of prescribed
-purchase procedure.
-
-11\.
-12\.
-FINANCE,
-REVENUE
-&
-EXPENDITURE  DEPARTMENT
-a).Sanction
-of
-House
-Building
-Advance, State loan, Motor Vehicle
-Advance,
-Gas
-Loan,
-etc.
-to
-Government Employee
-b). Sanction of Interest and Principle
-payable to Government of India and
-Financial
-Institution
-(Rural
-Electrification
-Corporation,
-Power
-Finance Corporation,, Life Insurance
-Corporation
-of
-India,
-General
-Insurance
-Corporation,
-National
-Insurance Corporation ,Reserve Bank
-of
-India,
-NABARD,
-Market
-Borrowing, etc.)
-c). Sanction of GPF/GIS benefits to
-retired / diseased Govt. Employees..
-d). Sanction of Retirement benefits.
-ELECTION DEPARMTENT
-a).Preparation for and conduct of
-Election to Lok Sabha/Rajya Sabha
-and State Legislature.
-b).Purchase of Stationeries  for
-conduct of Election.
-c).Preparation of Photos ID Cards to
-voters and payment  thereof.
- d).Preparation and conduct   of
-Intensive
-/Summery/
-Special
-provision of Electoral Rolls and
-printing  thereof.
-Secretary
-Secretary
-Director,
-Pension
-Director,
-Pension
-Chief
-Election
-Officer
-Chief
-Election
-Officer
-Chief
-Election
-Officer
-Chief
-Election
-Officer
-Full
- Powers
-Full
- Powers
-Full
- Powers
-Full
- Power
-Full
- Powers
-Full
- Powers
- Full
- Powers
-Full
- Powers
-As per norms prescribed under
-Sikkim Financial Rules.
-Subject to repayment and payment
-of interest schedule of Government
-of India and Financial Institute and
-agreement as amended from time
-to time.
-Subject to rules as prescribed
-under
-GPF/GIS
-rules
-and
-certificate form GPF/GIS section
-and recommendation.
-As per norms prescribed under
-Sikkim
-Government
-Service
-(Pension) Rules.
-Subject
-to
-the
-schedule
-and
-direction of Election Commission
-of India. The expenditure is to be
-incurred as per norms & guidelines
-issued from time to time.
-Subject to prescribed purchase
-norms as amended from time to
-time by the Government.
-Provided
-the
-approval
-of
-Government
-through
-Finance,
-Revenue
-&
-Expenditure
-Department is obtained before
-undertaking such work.
-Subject to time schedule and
-directions
-issued
-by
-Election
-Commission
-of
-India
-and
-observance of prescribed norms.
-
-13\.
-14\.
-15\.
-16\.
-17\.
-18\.
-19\.
-20\.
-EXCISE (ABKARI) DEPARTMENT
-a).Reimbursement of Export Pass Fee.
-HORTICULTURE, CASH CROP
-DEVELOPMENT  DEPARTMENT
-Procurement
-of
-seeds,
-fertilizers,
-insecticides and planting materials
-ENERGY & POWER DEPARTMENT
-Purchase of spare parts for mechanical
-workshop of Power Department.
-S.P.W.D.(MECHANICAL)
-Purchase of spare parts for mechanical
-workshop of  SPWD.
-CO-OPERATION DEPARTMENT
-Payment of subsidies / Grants to
- Cooperative Societies.
-HOME DEPARTMENT
-Quarterly release of resource to
-Sikkim House, Delhi.
-Release of monthly Life Time State
-Appreciation Grant doe National
-awardees from Sikkim
-Release of monthly Pension to
-Secretary Sikkim Ratna Awardees.
-Commissio
-ner /
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Secretary
-Full
- Powers
-Full
- Powers
-Full
-Powers
-Full
-Powers
-Full
-powers
-Full
-powers
-Full
-powers
-Full
-powers
-Subject to provisions of Sikkim
-Foreign Liquor   (Import, Export
-and Transport) Rules 1993 and
-other instructions issued by the
-Government time to time with  the
-prior  concurrence of Finance,
-Revenue
-&
-Expenditure
-Department
-Provided purchase are made from
-Government approved agencies at
-the
-current
-price
-of
-the
-manufactures under the scheme
-approved by the  Government
-through Development Planning,
-Economics
-&
-North
-Eastern
-Council Affairs Department and
-Finance, Revenue & Expenditure
-Department.
-Subject to conditions  as laid under
-para 10 of  Appendix 3A.
- Subject to conditions as laid under
-para 10 of  Appendix 3A.
-Subject to observance of norms
-and criteria laid down in
-Departmental Notification No.
-1/Coop. Dated 11.5.98 and such
-other norms fixed by the
-Government from time to time.
-Subject to timely submission of
-relevant vouchers & expenditure
-statement.
-Provided the norms of the
-awardees are approved & notified
-by the Govt.
-Provided the norms of the
-awardees are approved & notified
-by the Govt.
-
+| SL. NO. | ITEMS OF EXPENDITURE | TO WHOM DELEGATED | EXTENT OF POWER | REMARKS |
+|---|---|---|---|---|
+| 1 | **HORTICULTURE & CASH CROP DEVELOPMENT DEPARTMENT** |  |  |  |
+|  | Procurement of fertilizer, seeds, insecticides and planting materials | Secretary | Full Powers | Provided purchases are made from Govt. approved agencies at the current price of the manufacturers under the Schemes approved by the Government through Development Planning, Economics & North Eastern Council Affairs Department and Finance, Revenue & Expenditure Department. |
+| 2 | **ANIMAL HUSBANDRY, LIVESTOCK, FISHERIES & VETERINARY SERVICES DEPARTMENT** |  |  |  |
+|  | (a).Procurement of feeds, seeds and implements. | Secretary | Full Powers | Provided purchases are made from Government approved agencies at the current price of the manufacturers under the Schemes approved by the Government through Development Planning, Economics & North Eastern Council Affairs Department and Finance, Revenue & Expenditure Department. |
+|  | (b).Oxygen Gas | Secretary | Full Powers | Provided purchases are made from approved Agencies / Manufacturers. |
+|  | (c).Medicines, drugs, serum and vaccine. | Secretary | Full Powers | Provided purchases are made from approved Agencies / Manufacturers. |
+| 3 | **HUMAN RESOURCE DEVELOPMENT DEPARTMENT** |  |  |  |
+|  | a).Purchase/publication of text books | Secretary | Full Powers | Provided purchases are made from approved agencies upto the amount approved by the Government Development Planning, Economics & North Eastern Council Affairs Department and Finance, Revenue & Expenditure Department. |
+|  | b)Science equipment/chemicals for educational institutions | Secretary | Full Powers | Provided purchases are made from approved agencies upto the amount approved by the Government Development Planning, Economics & North Eastern Council Affairs Department and Finance, Revenue & Expenditure Department. |
+|  | c).Furniture for School/ colleges/ Hostels. | Secretary | Full Powers | Provided purchase are made from approved agencies as per scales fixed for each institution from time to time by the Government. |
+|  | d).Repairs for School/ Colleges/ Hostels, Teachers quarters/buildings within school compound | Secretary | He/She may exercise power as per SPWD Code. | Subject to prescribed norms and such instruction as may be issued by the Government from time to time. |
+|  | e).Ancillary purchases for holding periodical examination in school & College | Secretary | Full Powers | Subject to prescribed norms & such instructions as may be issued by the Govt. from time to time. |
+|  | f).Purchase of books for School/ College library. | Secretary | Full Power | Upto the amount of the relevant administrative approval for purchase / publication accorded by the Government. |
+|  | g)Remuneration for holding examination paper setting, evaluation, Superintending, invigilation. | Secretary | Full Power | As per rates prescribed / approved by the Govt. from time to time. |
+| 4 | **HEALTH CARE, HUMAN SERVICES & FAMILY WELFARE DEPARTMENT.** |  |  |  |
+|  | a) Purchase of medicines, drugs, serum and vaccines. | Secretary | Full Power | Provided purchases are made from approved agencies / manufacturers within the administrative approval of the Govt. as recommended by the Purchase Committee. |
+|  | (b) Emergency purchase of medicines, drugs, serum and vaccines. | 1. CMO at District Hospital | Upto Rs. 1,00,000/ annum | Subject to obtaining non-availability certificate from the Central Medical Store and as approved rates/Company price. |
+|  |  | 2. Medical Suptd. STNM. Hospital | Upto Rs. 1,50,000 at a time | Provided that: 1).There shall be an Emergency Purchase Committee with Medical Superintendent as Chairman, the officer dealing with stores as Member Secretary and another officer of the hospital as Member for determining the quality and the rate of medicine to be purchased locally for meeting emergency needs of the hospital only when such medicine are not available in the Central Store. 2).Prescribed purchase procedure is adhered to by the Committee. 3)This delegation of power is applicable only for the purchase of medicines required for treating the patients in emergency cases and not for general use in the hospital. |
+|  | c) X-ray films Ultra sound films etc. | 1.Secretary | Full Powers | Provided purchase are made from approved agencies / manufacturers at prescribed rates. |
+|  |  | 2. .Suptd. S.T.N.M. Hospital | Full Power uoto Rs. 1,00,000 at a time. | Provided purchase are made from approved agencies / manufacturers at prescribed rate. |
+|  | d) Oxygen gas | Secretary | Full Powers | Provided purchase are made from approved agencies / manufacturers at prescribed rate. |
+|  | e) Bedding and linon for hospitals. | Secretary | Full Power | Subject to norms and scales fixed by the Government and observance of prescribed purchase procedure from agencies approved by the Govt. |
+|  | f).Diet charges in Hospitals. | 1.Secretary | Full Power | Subject to scales and rates approved on basis of open quotations/tenders. |
+|  |  | 2. Medical Suptd. S.T.N.M./ Namchi Hospital | Upto Rs. 1,00,000 at a time. | Subject to scales and rates approved on basis of open quotations / tenders. The expenditure will be limited to the funds allotted to each District Hospital inn the respective Demand for Grants. These Officers will be responsible for exercising effective control over the expenditure. |
+|  |  | 3. C.M.O. of District Hospital | Upto Rs. 55,000 at a time | Subject to scales and rates approved on basis of open quotations / tenders. The expenditure will be limited to the funds allotted to each District Hospital inn the respective Demand for Grants. These Officers will be responsible for exercising effective control over the expenditure. |
+|  | g).Repairs to hospital buildings/ hospital quarters. | Secretary | As per powerconferred by SPWD. Code. |  |
+|  | h).Repairs to Hospital equipments and accessories | 1.Secretary | Full power upto Rs. 2.00 lakh per annum | Subject to prescribed norms and restrictions as may be imposed by the Government. |
+|  |  | 2. Medical Suptd. S.T.N.M. Hospital | Full power upto Rs. 1.00 lakh per annum | Subject to prescribed norms and restrictions as may be imposed by the Government. |
+|  | i)100% Centrally Sponsored Family Planning / AIDS Programme. | Secretary | Full Powers | Subject to norms prescribed by the Govt. of India. This does not include creation of posts/purchase of vehicles. |
+|  | j) Uniforms to Doctors, Nurses, Ward attendants. | Secretary | Full Powers | Subject to such norms & scales as may be prescribed by the Govt. from time to time. |
+|  | k).Purchase of spare parts for Mechanical Workshop of Health Department. | Secretary | Full Powers | Subject to conditions as laid under para 10 of Appendix 3A. |
+| 5 | **TRANSPORT DEPARTMENT** |  |  |  |
+|  | a).Procurement of Petrol. | Secretary | Full Powers | Provided purchases are made from Government approved undertakings. |
+|  | b).Spare parts and such other articles for functional vehicles only. | Secretary | Full Powers | Provided purchases are made from Manufacturers under Association of State Road Transport Undertaking (ASRTU) Rate Contract & subject to such other restrictions as may be imposed by the Govt. from time to time. |
+|  | c).Registration fee of vehicles. | Secretary | Full Powers | As per rates fixed by the Government. |
+|  | d).Insurance premium of vehicles. | Secretary | Full Powers | As per rates fixed by the Insurance Company. |
+|  | e).Payment of hire charges to private truck owners. | Secretary | Full Powers | As per rates fixed by the Government. |
+| 6 | **POLICE DEPARTMENT** |  |  |  |
+|  | a)Diet charges for accused persons. | Suptd. of Police of Districts | Full Powers | As per rates/scales prescribed by the Govt. |
+|  | b).Hiring of Private vehicles for carrying Dead Bodies for investigation, Law and Order Duty. | Suptd. of Police of Districts | Full Powers | As per the rates fixed by the Govt. & certified by the RTO & subject to observances prescribed by DGP in consultation with Finance, Revenue & Expenditure Department.. |
+|  | c)Meal Charges for Police personnel (SAP, CRPF, India Reserved Battalion, Home Guard etc.) deployed on Emergency Duty for maintenance of Law and Order. | Director General of Police | Full Powers | Provided the duty period is stretched continuously for more than 8 hrs. |
+|  | d).Purchase of spare parts for mechanical workshop of Police Vehicles. | Director General of Police | Full Power | Subject to conditions as laid under para 10 of Appendix 3A. |
+|  | e).Reward to non-gazetted police personnel. | Director General of Police | Full Power upto Rs. 5,000/- in each case |  |
+|  | f).Reward to Private person for providing valuable information. | Director General of Police | Full Power upto Rs. 5,000/- in each case |  |
+|  | g).Payment of Duty allowances to Home Guards deployed for Law & Order Duty. | Director General of Police | Full Powers | Subject to procedure prescribed under O.O.No:32/HG/91-92 dated 20/04/91 |
+|  | h).Purchase of arms and payment of advance to the ordinance factory of Ministry of Home Affairs. | Director General of Police | Full Powers | Subject to restrictions as may be imposed by the Govt. &procurement being made solely from Govt. Ordinance Factories. |
+|  | i).Purchase of uniforms to non-gazetted police personnel. | Director General of Police | Full Powers | Provided procurement being made directly from manufacturers/ Authorised dealers or by open quotations/tenders duly abiding by the purchase procedure as per Sikkim Financial Rules 127 and subject to such other restrictions as may be imposed by the Govt. |
+|  | j).Petty repairs to Govt. (Police) family quarters/ buildings/Check Posts & Out Posts. | Director General of Police | Full Powers upto Rs. 50,000 for each unit /quarter | Work should be executed as per the provision of S.P.W.D.Code through Building & Housing Department. |
+|  | k).Purchase of Wireless and Equipments. | Director General of Police | Full Powers | Provided procurement is made directly from manufacturers/ Authorised dealers and subject to such other restrictions and may be imposed by the Government and also subject to observance of prescribed purchase procedure. |
+| 7 | **COMMERCE & INDUSTRIES DEPARTMENT** |  |  |  |
+|  | Payment of incentive to small scale Industries. | Secretary | Full Powers upto Rs. 20,000 in each case | Subject to observance of the procedure prescribed by the Government notification No 27/DI/88-89/2480 dated 23.08.88 |
+|  |  | Director | Full Power upto Rs. 20,000 in each case |  |
+| 8 | **PRINTING & STATIONERY DEPARTMENT** |  |  |  |
+|  | a)Purchase of Printing Ink | Secretary | Full Powers | Subject to purchase being made from manufacturers or Government undertakings at prescribed Government rates. |
+|  | b).Purchase of papers. | Secretary | Full Powers | -do- |
+| 9 | **TOURISM DEPARTMENT** |  |  |  |
+|  | a).Quarterly release of operational expenses of lodges, restaurants. | Secretary | Full Power | Subject to such norms fixed by the Government from time to time. |
+| 10 | **FORESTRY & ENVIRONMENT MANAGEMENT DEPERTMENT.** |  |  |  |
+|  | a). To accord technical sanction to detailed estimate of works. | Principal Chief Conservator of Forest | Full Power | Powers to be exercised in accordance with the Forest Code and Manual. |
+|  | b).Purchase of Arms & Payment of advance. | Principal Chief Conservator of Forest | Full Power | Provided the procurement is done through the Police Department. |
+|  | c). Purchase of wireless sets & equipments. | Principal Chief Conservator of Forest | Full Power | Provided procurement is made directly from the manufacturers /Authorized dealers & subject to such other restrictions as may be imposed by the Govt. & also subject to observance of prescribed purchase procedure. |
+| 11 | **FINANCE, REVENUE & EXPENDITURE DEPARTMENT** |  |  |  |
+|  | a).Sanction of House Building Advance, State loan, Motor Vehicle Advance, Gas Loan, etc. to Government Employee | Secretary | Full Powers | As per norms prescribed under Sikkim Financial Rules. |
+|  | b). Sanction of Interest and Principle payable to Government of India and Financial Institution (Rural Electrification Corporation, Power Finance Corporation,, Life Insurance Corporation of India, General Insurance Corporation, National Insurance Corporation ,Reserve Bank of India, NABARD, Market Borrowing, etc.) | Secretary | Full Powers | Subject to repayment and payment of interest schedule of Government of India and Financial Institute and agreement as amended from time to time. |
+|  | c). Sanction of GPF/GIS benefits to retired / diseased Govt. Employees.. | Director, Pension | Full Powers | Subject to rules as prescribed under GPF/GIS rules and certificate form GPF/GIS section and recommendation. |
+|  | d). Sanction of Retirement benefits. | Director, Pension | Full Power | As per norms prescribed under Sikkim Government Service (Pension) Rules. |
+| 12 | **ELECTION DEPARMTENT** |  |  |  |
+|  | a).Preparation for and conduct of Election to Lok Sabha/Rajya Sabha and State Legislature. | Chief Election Officer | Full Powers | Subject to the schedule and direction of Election Commission of India. The expenditure is to be incurred as per norms & guidelines issued from time to time. |
+|  | b).Purchase of Stationeries for conduct of Election. | Chief Election Officer | Full Powers | Subject to prescribed purchase norms as amended from time to time by the Government. |
+|  | c).Preparation of Photos ID Cards to voters and payment thereof. | Chief Election Officer | Full Powers | Provided the approval of Government through Finance, Revenue & Expenditure Department is obtained before undertaking such work. |
+|  | d).Preparation and conduct of Intensive /Summery/ Special provision of Electoral Rolls and printing thereof. | Chief Election Officer | Full Powers | Subject to time schedule and directions issued by Election Commission of India and observance of prescribed norms. |
+| 13 | **EXCISE (ABKARI) DEPARTMENT** |  |  |  |
+|  | a).Reimbursement of Export Pass Fee. | Commissioner / Secretary | Full Powers | Subject to provisions of Sikkim Foreign Liquor (Import, Export and Transport) Rules 1993 and other instructions issued by the Government time to time with the prior concurrence of Finance, Revenue & Expenditure Department |
+| 14 | **HORTICULTURE, CASH CROP DEVELOPMENT DEPARTMENT** |  |  |  |
+|  | Procurement of seeds, fertilizers, insecticides and planting materials | Secretary | Full Powers | Provided purchase are made from Government approved agencies at the current price of the manufactures under the scheme approved by the Government through Development Planning, Economics & North Eastern Council Affairs Department and Finance, Revenue & Expenditure Department. |
+| 15 | **ENERGY & POWER DEPARTMENT** |  |  |  |
+|  | Purchase of spare parts for mechanical workshop of Power Department. | Secretary | Full Powers | Subject to conditions as laid under para 10 of Appendix 3A. |
+| 16 | **S.P.W.D.(MECHANICAL)** |  |  |  |
+|  | Purchase of spare parts for mechanical workshop of SPWD. | Secretary | Full Powers | Subject to conditions as laid under para 10 of Appendix 3A. |
+| 17 | **CO-OPERATION DEPARTMENT** |  |  |  |
+|  | Payment of subsidies / Grants to Cooperative Societies. | Secretary | Full powers | Subject to observance of norms and criteria laid down in Departmental Notification No. 1/Coop. Dated 11.5.98 and such other norms fixed by the Government from time to time. |
+| 18 | **HOME DEPARTMENT** |  |  |  |
+|  | Quarterly release of resource to Sikkim House, Delhi. | Secretary | Full powers | Subject to timely submission of relevant vouchers & expenditure statement. |
+| 19 | Release of monthly Life Time State Appreciation Grant doe National awardees from Sikkim | Secretary | Full powers | Provided the norms of the awardees are approved & notified by the Govt. |
+| 20 | Release of monthly Pension to Secretary Sikkim Ratna Awardees. | Secretary | Full powers | Provided the norms of the awardees are approved & notified by the Govt. |
 
 ## Appendix  5
 
@@ -4941,24 +4032,13 @@ Subject:
              (b) Has  the  proposal  or any part of it been already considered by  the
                     Finance Department and if so, what is the decision taken?
 3\.      Expenditure involved in the proposal.
-Expenditure
-                                                            Non-recurring     Recurring     Budget provision
-(1)
-                    (2)
-(3)
-(4)
 
-(i)   During the first year
-                    ......
-.......
-.....
+| Expenditure | Non-recurring | Recurring | Budget provision |
+|---|---|---|---|
+| (i) During the first year | ...... | ....... | ..... |
+| (ii) During the subsequent year (year wise) | ....... | ...... | .... |
+| (iii) Total expenditure on the scheme | ...... | ...... | ..… |
 
-(ii)  During the subsequent year                 .......                 ......
-....
-(year wise)
-
-(iii) Total expenditure on the  scheme        ......                  ......
-..…
 4\.      State, briefly  the  estimated  yield  on  the  project  and  the  economic
 implication, indicating anticipated receipts.
 5\.      Is the  proposal  included  in the State Plan?  If so, state
@@ -5112,18 +4192,11 @@ details as it would have been  shown if it had been paid out of the Consolidated
  (See Rule 13 of Appendix 6)
 Sikkim Contingency Fund
 Amount of the  Fund Rs. 1.00 crores
-Sl.    Date of        Number      Number     Number     Amount   Supplementary   Amount  Balance    Initials       Remarks
-No.  transaction  and name    and date     and date     advanced Appropriation       of
-after       of officer-
-                            of grant      of applic    of order
-Act providing      advance  each        in-charge
-                 or  appr-     ation for     making                      for  the               resumed  transac-
-                 opriation     advance     the
-additional
-tion
-                                                 advance                      expenditure
-(1)     (2)                (3)            (4)              (5)              (6)            (7)
-(8)          (9)           (10)             (11)
+
+| Sl. No. | Date of transaction | Number and name of grant or appropriation | Number and date of application for advance | Number and date of order making the advance | Amount advanced | Supplementary Appropriation Act providing for the additional expenditure | Amount of advance resumed | Balance after each transaction | Initials of officer-in-charge | Remarks |
+|---|---|---|---|---|---|---|---|---|---|---|
+| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) |
+
 Note  1:- The balance should be struck after each transaction.
 Note  2:- The amount of the advances should be entered  in  black  ink when made and in red ink  when
 resumed.
@@ -5208,20 +4281,13 @@ h) Unexpired portion of Lease if not freehold   ..………….
          Note  : Copy  of Parcha / Lease / Sale Deed to be attached  with  this  application.
 
 B :  CONSTRUCTION
-————————————————————————————————
-Floor-wise area
-  Estimated      Amount of advance     No. of
-to be constructed                  Cost.          required for land
-instalments
-(in Sq. Ft.)
-            Construction/ Both.     for repayment.
-————————————————————————————————
-             1                                       2
-————————————————————————————————
-Ground Floor
-1st Floor
-2nd Floor
-————————————————————————————————
+
+| Floor-wise area to be constructed (in Sq. Ft.) | Estimated Cost | Amount of advance required for land/Construction/Both | No. of instalments for repayment |
+|---|---|---|---|
+| Ground Floor |  |  |  |
+| 1st Floor |  |  |  |
+| 2nd Floor |  |  |  |
+
 13.  If  advance is required for enlarging  the  existing  house, please state.
 a)   Plot No.                 ................................
 b)   Location                 ................................
@@ -5335,9 +4401,12 @@ the loan amount in full alongwith the interest.
 Government  servants  for  purchase  of  land/  purchase/ Construction of building etc.
 and agree  to  abide  by  the terms and conditions stipulated therein.
 3.  I certify that:
+
 (1) I have not taken any House Building Advance from the State Government
 under this rule.
-*(2) My wife/husband........................who  is  employed as  .....................  in the
+*
+
+(2) My wife/husband........................who  is  employed as  .....................  in the
 Department of ................  has not taken any H.B.A.  loan from State Government
 under this rule, nor shall she/he apply for the same in future if granted to me.
              (*3)  My wife/husband is not a Government servant.
@@ -5471,13 +4540,12 @@ Rs.
 ——————
  ——————
 Followed by payment of accrued interest as per rule 197 :
-Particulars of sureties :
-First
-Second
-Name
-(in block letters)
-Designation
-Address
+| Particulars of sureties | First | Second |
+|---|---|---|
+| Name (in block letters) |  |  |
+| Designation |  |  |
+| Address |  |  |
+
 I agree to repay the loan granted by the Government of Sikkim in the manner
 indicated above.  If at any time any instalment falls into arrear for more than two months,
 or if I cease to be in service or die before repayment of the entire loan, the Government of
@@ -5537,258 +4605,88 @@ destroyed from time to time.
 ### ANNEXURE
 
 The following shall be preserved for not less than the periods specified against them.
-Sl.No.
-1\.
-2\.
-3\.
-4\.
-5\.
-6\.
-7\.
-8\.
-9\.
-10\.
-Description Records
-Acquittance Rolls
-Advance Register:
-(a)  for  long term advance
-(b)for  short term advances
-Allotment Register.
-Attendance Register.
-Audit files and inspection
-Reports.
-Bank Pass Book.
-Bill Register.
-Board Sheet of G.P.Fund.
-Budget Estimates.
-Cash Book.
-Retention Period
-3 years or one year after completion of
-audit whichever is later.
-3 years after all the advance recorded in
-the register have been fully recovered:
-mortgage deeds and other agreements
-executed shall, however, be kept in  safe
-custody  for  the  period they are valid.
-One year after all the advances recorded in
-the register are fully recorded.
-3 years.
-One year.
-Till the objections are cleared by the
-Accountant General.
-3 years or one year after completion of
-audit which ever is later.
-5 years or one year after completion of
-audit whichever is early.
-6 years after the close of the year to which
-it pertains. However, the Broad Sheets
-which have not  been  proved  and
-balances in which have not been agreed
-with those in the P.F. ledger could
-continue to be preserved even after 6 years
-and weeded out only after the proving and
-agreement
-has
-been
-effected
-and
-discrepancies and difference in any fully
-settled.
-5 years.
-20 years.
 
-11\.
-12\.
-13\.
-14\.
-15\.
-16\.
-17\.
-18\.
-19\.
-20\.
-21\.
-22\.
-Casual Leave Register.
-Cheque Counterfoils.
-Circulars.
-Confidential sheets / reports etc.
-relating to retired or dismissed or
-deceased employees.
-Contingent Bills.
-Contingent Registers.
-Despatch register.
-Expenditure sanction not covered
-by  paragraph  1, (including
-sanction relating to grant-in-aids).
-Expenditure
-statements
-and
-correspondance.
-Files,
-papers
-and
-documents
-relating to contracts, agreements
-etc.
-General Provident Fund Schedules.
-Imprest Accounts.
-1 year.
-5 years (in cases where counter foils are
-required to be preserved in connection
-with settlement of some enquiry etc. those
-should not be destroyed unless otherwise
-advised by the authority conducting the
-enquiry).
-To be retained permanently.
-5 years after retirement or dismissal or
-resignation of the Government servant.
-3 years or one year after completion of
-audit whichever is later.
-3 years or one year after completion of
-audit whichever is later.
-5 years.
-3 years or one year after completion  of
-audit whichever is later.
-5 years.
-3  years  after   the contract/agreement is
-fulfilled or terminated. In cases where
-Audit Objections have been raised, the
-relevant files and documents shall not
-under any circumstances be allowed to be
-destroyed till such time as the objections
-have been   cleared   to   the satisfaction of
-the Audit authorities or  have been
-removed
-by
-the
-Public
-Accounts
-Committee.
-3 years or one year after completion of
-audit whichever is later.
-4 years.
-
-23\.
-24\.
-25\.
-26\.
-27\.
-28\.
-29\.
-30\.
-31\.
-32\.
-33\.
-34\.
-35\.
-36\.
-37\.
-Indent for stationary forms etc.
-Muster Rolls.
-Pay Bill Registers.
-Pay Bills.
-Postage Stamp register.
-Provident Fund Ledgers.
-Receipt Registers.
-Receipt Books.
-Rules and Orders.
-Service Books and Leave Accounts
-of-
-(a) Officials entitled to retirement
-benefits.
-(b) Other employees.
-Stock Register.
-T.A.Bills.
-Bills Received Registers.
-Bills Transit registers.
-Registers of Bills Returned
-3 years.
-3 years or one after completion of  audit
-whichever is later.
-35 years.
-6 years or one year after completion of
-audit whichever is later.
-3 years.
-35 years.
-To be retained permanently.
-3 years or one year after the completion of
-audit whichever is later.
-Permanent in case of departments issuing
-the rules, order and instructions; other
-departments need keep only rules and
-standing
-orders,
-weeding
-out
-the
-superceded ones as and when they become
-obsolete.
-3 years after issue of pension/ gratuity
-payment orders.
-3 years after they have ceased to be in
-service.
-5 years or one year after the compilation of
-audit whichever is later.
-3 years or one year after the completion of
-audit whichever is later.
-3 years.
-3 years.
-3 years.
-
-38\.
-39\.
-40\.
-41\.
-42\.
-43\.
-Register of Cheques Drawn.
-Register of Cheques Delivered
-Stock Register of Cheques Books.
-Allotment Check Register.
-Salary Per-Check Registers.
-Letters of Authority for cheques
-delivered.
-5 years.
-5 years.
-5 years or one year after completion of
-audit whichever is later.
-3 years.
-3 years.
-5 years ( in case these letters of authority
-are required to be preserved in connection
-with settlement of some enquiry etc. these
-should not be destroyed unless otherwise
-advised by the authorities conducting the
-enquiry).
+| Sl.No. | Description Records | Retention Period |
+|---|---|---|
+| 1. | Acquittance Rolls | 3 years or one year after completion of audit whichever is later. |
+| 2. (a) | Advance Register: (a) for long term advance | 3 years after all the advance recorded in the register have been fully recovered: mortgage deeds and other agreements executed shall, however, be kept in safe custody for the period they are valid. |
+| 2. (b) | (b)for short term advances | One year after all the advances recorded in the register are fully recorded. |
+| 3. | Allotment Register. | 3 years. |
+| 4. | Attendance Register. | One year. |
+| 5. | Audit files and inspection Reports. | Till the objections are cleared by the Accountant General. |
+| 6. | Bank Pass Book. | 3 years or one year after completion of audit which ever is later. |
+| 7. | Bill Register. | 5 years or one year after completion of audit whichever is early. |
+| 8. | Board Sheet of G.P.Fund. | 6 years after the close of the year to which it pertains. However, the Broad Sheets which have not been proved and balances in which have not been agreed with those in the P.F. ledger could continue to be preserved even after 6 years and weeded out only after the proving and agreement has been effected and discrepancies and difference in any fully settled. |
+| 9. | Budget Estimates. | 5 years. |
+| 10. | Cash Book. | 20 years. |
+| 11. | Casual Leave Register. | 1 year. |
+| 12. | Cheque Counterfoils. | 5 years (in cases where counter foils are required to be preserved in connection with settlement of some enquiry etc. those should not be destroyed unless otherwise advised by the authority conducting the enquiry). |
+| 13. | Circulars. | To be retained permanently. |
+| 14. | Confidential sheets / reports etc. relating to retired or dismissed or deceased employees. | 5 years after retirement or dismissal or resignation of the Government servant. |
+| 15. | Contingent Bills. | 3 years or one year after completion of audit whichever is later. |
+| 16. | Contingent Registers. | 3 years or one year after completion of audit whichever is later. |
+| 17. | Despatch register. | 5 years. |
+| 18. | Expenditure sanction not covered by paragraph 1, (including sanction relating to grant-in-aids). | 3 years or one year after completion of audit whichever is later. |
+| 19. | Expenditure statements and correspondance. | 5 years. |
+| 20. | Files, papers and documents relating to contracts, agreements etc. | 3 years after the contract/agreement is fulfilled or terminated. In cases where Audit Objections have been raised, the relevant files and documents shall not under any circumstances be allowed to be destroyed till such time as the objections have been cleared to the satisfaction of the Audit authorities or have been removed by the Public Accounts Committee. |
+| 21. | General Provident Fund Schedules. | 3 years or one year after completion of audit whichever is later. |
+| 22. | Imprest Accounts. | 4 years. |
+| 23. | Indent for stationary forms etc. | 3 years. |
+| 24. | Muster Rolls. | 3 years or one after completion of audit whichever is later. |
+| 25. | Pay Bill Registers. | 35 years. |
+| 26. | Pay Bills. | 6 years or one year after completion of audit whichever is later. |
+| 27. | Postage Stamp register. | 3 years. |
+| 28. | Provident Fund Ledgers. | 35 years. |
+| 29. | Receipt Registers. | To be retained permanently. |
+| 30. | Receipt Books. | 3 years or one year after the completion of audit whichever is later. |
+| 31. | Rules and Orders. | Permanent in case of departments issuing the rules, order and instructions; other departments need keep only rules and standing orders, weeding out the superceded ones as and when they become obsolete. |
+| 32. (a) | Service Books and Leave Accounts of- (a) Officials entitled to retirement benefits. | 3 years after issue of pension/ gratuity payment orders. |
+| 32. (b) | (b) Other employees. | 3 years after they have ceased to be in service. |
+| 33. | Stock Register. | 5 years or one year after the compilation of audit whichever is later. |
+| 34. | T.A.Bills. | 3 years or one year after the completion of audit whichever is later. |
+| 35. | Bills Received Registers. | 3 years. |
+| 36. | Bills Transit registers. | 3 years. |
+| 37. | Registers of Bills Returned | 3 years. |
+| 38. | Register of Cheques Drawn. | 5 years. |
+| 39. | Register of Cheques Delivered | 5 years. |
+| 40. | Stock Register of Cheques Books. | 5 years or one year after completion of audit whichever is later. |
+| 41. | Allotment Check Register. | 3 years. |
+| 42. | Salary Per-Check Registers. | 3 years. |
+| 43. | Letters of Authority for cheques delivered. | 5 years ( in case these letters of authority are required to be preserved in connection with settlement of some enquiry etc. these should not be destroyed unless otherwise advised by the authorities conducting the enquiry). |
 
 
 ## APPENDIX 11
 
 (Certain Articles of The Constitution of India - See Rule 2(x))
 Article 148:  Comptroller and Auditor General of India-
+
 (1) There shall be Comptroller & Auditor General of India who shall be
 appointed by the President by warrant under his hand and seal and shall only be
 removed from office in like manner and on the like ground as a judge of the Supreme
 Court.
+
 (2) Every person appointed to be the Comptroller & Auditor General of India
 shall, before he enters upon his office, make and subscribe before the President, or
 some person appointed in that behalf by him, an oath or affirmation according to the
 form set out for the purpose in the third Schedule.
+
 (3) The salary and other conditions of service of the Comptroller  & Auditor
 General shall be such as may be determined by Parliament by Law and, until they are
 so determined, shall be as specified in the Second Schedule.
 Provided that neither the salary of a Comptroller & Auditor General nor his
 rights in respect of leave of absence, pension or age of retirement shall be varied to
 his disadvantage after his appointment.
+
 (4) The Comptroller & Auditor General  shall  not  be  eligible  for  further
 office  either under the Government of India or under the  Government of any State
 after he has ceased to held his office.
+
 (5) Subject to the provisions of this Constitution or any law made by
 Parliament,  the  condition  of  service of persons serving in the  Indian Audit &
 Accounts Department and the  administrative  powers of  the  Comptroller  &  Auditor
 General  shall be such as may be  prescribed by rules made by the President after
 consultation  with  the Comptroller & Auditor General.
+
 (6) The  administrative  expenses  of  the office of the Comptroller &  Auditor
 General, including all salaries, allowances  and  pensions  payable  to or in respect of
 persons serving in that office, shall be charged upon the Consolidated Fund of India.
@@ -5805,28 +4703,38 @@ Article 150:  Form of accounts of the Union and of the States. The accounts  of
 the  Union and of the States shall be kept in such form as the  President may, on the
 advice of the Comptroller & Auditor  General  of India, prescribe.
 
-Article 151:  Audit reports - (1) The reports of the Comptroller & Auditor  General
+Article 151:  Audit reports
+
+(1) The reports of the Comptroller & Auditor  General
 of  India  relating to the accounts of the Union shall be  submitted to the President,
 who shall cause them to be laid before each House of Parliament.
+
 (2) The reports of the Comptroller & Auditor General of India relating  to the
 accounts of a State shall be submitted to the  Governor  of  the  State, who shall cause
 them to be laid before the Legislature of the State.
-Article 166: Conduct of business of the Government of a State: -(1)  All  executive
+Article 166: Conduct of business of the Government of a State: -
+
+(1)  All  executive
 action  of the Government of a State shall be expressed  to be taken in the name of the
 Governor.
+
 (2) Orders and other instruments made and executed in the name of the
 Governor  shall  be  authenticated  in  such  a  manner  as may be  specified in rules to
 be made by the Governor, and the validity of  an order or instrument which is  so
 authenticated  shall  not  be  called in question on the ground that it is an order or
 instrument  made or executed by the Governor.
+
 (3) The Governor shall make rules for the more convenient transaction of the
 business of the Government of the State, and for  the  allocation  among  Ministers of
 the said business in so far as it is not business with respect to which the Governor is
 by or  under  this Constitution required to act in his discretion.
-Articles202:   Annual  financial  statement  -(1)  The  Governor  shall in  respect of
+Articles202:   Annual  financial  statement  -
+
+(1)  The  Governor  shall in  respect of
 every financial year cause to be laid before the  House  or  Houses  of  the  Legislature
 of  the State a statement of the estimated receipts and expenditure of the State for that
 year,  in  this Part referred to as the “annual financial statement”.
+
 (2) The estimates of expenditure embodied in the annual financial statement
 shall show separately
 (a) the  sums  required  to  meet  expenditure   described   by   this
@@ -5854,18 +4762,24 @@ any High Court;
 any court or arbital tribunal;
 (f) any  other  expenditure  declared  by  this Constitution or by the
 Legislature of the State by law, to be so charged.
-Article 203 : Procedure in Legislature with respect to estimates: (1) So much of
+Article 203 : Procedure in Legislature with respect to estimates:
+
+(1) So much of
 the estimates as related to expenditure charged upon the Consolidated Fund of a State
 shall not be submitted to the vote of the Legislative Assembly, but nothing in this
 clause shall be construed as preventing the discussion in the Legislature of any of
 these estimates.
+
 (2) So much of the said estimates as relates to other expenditure shall be
 submitted in the form of demands for grants to the Legislative Assembly, and the
 Legislative Assembly shall have power to assent, or to refuse to assent, to any demand
 or to assent to any demand subject to a reduction of the amount specified therein.
+
 (3) No demand for a grant shall be made except on the recommendation of
 Governor.
-Article 204:  Appropriation Bills- (1) As soon as may be after the  grants  under
+Article 204:  Appropriation Bills-
+
+(1) As soon as may be after the  grants  under
 Article  203 have been made by the Assembly, there shall be  introduced a Bill to
 provide for  the  appropriation  out  of  the Consolidated  Fund of the State of all
 moneys required to meet
@@ -5873,12 +4787,14 @@ moneys required to meet
 (b) the expenditure charged on the Consolidated Fund of the State  but
 not  exceeding  in  any  case  the  amount  shown in the statement  previously
 laid before the House or Houses.
+
 (2)  No amendment shall be proposed to any such bill in  the  House  or  either
 House  of the Legislature of the State which will have the  effect of varying the
 amount or altering the destination of any grant so made or varying the amount of any
 expenditure  charged  on  the  Consolidated  Fund  of  the  State, and the decision of
 the person  presiding as to whether an amendment is inadmissible  under  this  clause
 shall be final.
+
 (3)   Subject  to the provisions of Articles 205 and 206, no money shall  be
 withdrawn from Consolidated Fund  of  the  State  except  under  appropriation made
 by law passed in accordance with the provisions  of this article.
@@ -5905,6 +4821,7 @@ therein  or to a demand for a grant and the law to be made  for the authorisatio
 appropriation  of  moneys  out  of  the  Consolidated Fund of the State to meet such
 expenditure or grant.
 Article 206: Votes on account, votes of credit and exceptional grants –
+
 (1) Notwithstanding anything  in  the  foregoing  provisions  of  this  Chapter,  the
 Legislative Assembly of a State shall have power –
 (a) to  make  any  grant  in  advance  in  respect  of  the  estimated
@@ -5921,7 +4838,8 @@ service of any financial year;
 and the Legislature of the State have power  to  authorise  by  law  the
 withdrawal of money from the Consolidated Fund of the  State for the
 purposes for which the said grants are made.
-            (2) The provisions of Articles 203  and  204  shall  have  effect  in  relation  to
+
+(2) The provisions of Articles 203  and  204  shall  have  effect  in  relation  to
 the  making of any grant under clause (1) and to any  law to be made under that clause
 as they have effect  in  relation  to  the making of a grant with regard to any
 
@@ -5933,15 +4851,18 @@ salaries, allowances and pensions payable to or in  respect  of  the  officers a
 servants of the Court, shall be charged upon the Consolidated Fund of the State, and
 any fees or other moneys taken  by the Court shall form part of that Fund.
 Article 258: Power of the Union to confer powers, etc. on States in certain cases-
+
 (1)   Not   withstanding  anything  in  this  Constitution,  the  President  may,
 with  the  consent   of   the  Government    of   a   State, entrust   either   conditionally
 or  unconditionally to that Government or to its officer functions in  relation to any
 matter to which the executive power of  the  Union  extends.
+
 (2) A law  made  by  Parliament  which  applies  in  any  State  may,
 notwithstanding that it relates to a matter with respect to  which the  Legislature  of
 the  State has no power to make laws, confer powers and impose duties, or authorise
 the  conferring  of  powers  and  the  imposition  of  duties,  upon  the State or officers
 and  authorities thereof.
+
 (3) Where by virtue of  this  Article  powers  and  duties  have  been  conferred
 or  imposed  upon  a  State  or officers or authorities  thereof, there shall be paid by
 the Government  of  India  to  the  State  such sums as may be agreed, or, in default of
@@ -5951,6 +4872,7 @@ connection with the exercise of those powers and duties.
 Article 265: Taxes  not  to  be  imposed save by authority of law - No tax  shall be
 levied or collected except by authority of law.
 Article 266: Consolidated Funds and public accounts of India and of  the  States
+
 (1)  Subject to the provision of Article 267 and to the  provisions of this
 Chapter with respect to the assignment  of  the whole  or  part  of the net proceed of
 certain taxes and duties to  States, all revenues received by  the  Government  of
@@ -5961,6 +4883,7 @@ India”, and all  revenues  received  by  the  Government of a State, all loans
 that  Government by issue of treasury bills, loans  or  ways  and  means  advances
 and  all moneys received by that Government in repayment  of loans shall form one
 consolidated  fund  to  be  entitled  the  “Consolidated Fund of the State”.
+
 (2) All other public moneys received by or on behalf of the Government of
 India or the Government of a State shall be credited to the public account of India or
 the public account of the State, as the case may be.
@@ -5968,7 +4891,9 @@ the public account of the State, as the case may be.
 (3) No moneys out of consolidated Fund of India or the Consolidated Fund of
 a State shall be appropriated in accordance with and for  the purpose and in manner
 provided in this Constitution.
-Article 267:  Contingency Fund - (2) The Legislature of a State may by law
+Article 267:  Contingency Fund
+
+(2) The Legislature of a State may by law
 establish a Contingency Fund in the nature of  an  imprest  to  be  entitled  “the
 Contingency Fund of the State” into which shall be  paid from time to time such sums
 as may be determined by such law,  and the said Fund shall be placed at the disposal
@@ -5977,7 +4902,8 @@ for   the  purposes  of  meeting  unforeseen  expenditure  pending  authorisatio
 such expenditure by the Legislature of the  State  by law under Article 205 or Article
 206\.
 Article 275:   Grants  from  the  Union to certain States –
-            (1) Such sums as Parliament may by law provide shall be charged on the
+
+(1) Such sums as Parliament may by law provide shall be charged on the
 Consolidated  Fund of India in each year as grants-in-aid of the revenues of such
 States as Parliament may determine to be in  need  of  assistance,  and different  sums
 may  be fixed for different States:
@@ -5988,6 +4914,7 @@ may be undertaken  by  the   State with the approval of the Government of India 
 the purpose   of  promoting the welfare of the Scheduled Tribes in that State or  rising
 the level of administration of the Scheduled  Areas  therein  to  that  of  the
 administration  of the rest of the areas of that  State.
+
 (2) Until provision is made by Parliament under clause (I), the powers
 conferred on Parliament under that clause shall  be  exercised  by  the  President  by
 order and any order made by the President under this clause shall have effect subject
@@ -6016,29 +4943,37 @@ State, as the case may be , or
 (b) any  court  within  territory of India to the credit of any cause,
 matter, account or persons, shall be paid into the public  account  of India or
 the public account of the State, as the case may be.
-Article 293: Borrowing  by States -(1) Subject to the provisions of this
+Article 293: Borrowing  by States -
+
+(1) Subject to the provisions of this
 Article the executive power of a State extends to borrowing within  the territory of
 India upon the security of the Consolidated  Fund of  the State within such limits, if
 any, as may from time to time  be fixed by the legislature of such State by law and to
 the giving  of guarantees within such limits, if any, as may be so fixed.
+
 (2) The Government of India may, subject conditions as may be laid down by
 or  under  any  law  made by Parliament, make loans to any  State or, so long as any
 limits fixed  under  Article292  are  not exceeded, give guarantees in respect of loans
 raised by any State,  and  any  sums required for the purpose of making such loans
 shall  be charged on the Consolidated Fund of India.
+
 (3) A State may not without the consent of the Government of India raise any
 loan  if  there  is still outstanding any part of loan  which has been made to the State
 by the Government of India or  by  its  predecessor Government or in respect of which
 a guarantee has  been given by the  Government  of  India  or  by  its  predecessor
 Government.
+
 (4) A consent under clause  (3) may be granted subject to such conditions, if,
 any, as the Government of India may think fit to impose.
-Article 299: Contracts  -  (1) All contracts made in the exercise of the executive
+Article 299: Contracts
+
+(1) All contracts made in the exercise of the executive
 power of the Union or of a State shall be expressed to be made by the President or by
 the Governor of the State, as the case may be, and all such contracts and all
 assurances or property made in the exercise of that power shall be executed on behalf
 of  the  President  or the Governor by such persons and in such manner  as he may
 direct or authorise.
+
 (2) Neither the President nor the Governor shall be personally liable in respect
 of any contract or assurance made or executed for the purpose of this Constitution, or
 for the purpose of any enactment relating to the Government of India heretofore in
@@ -6126,218 +5061,40 @@ are credited into Government account in whole rupees only.
 
 PROFORMA ‘A’
 (See para (I) of Annexure of Appendix 12)
-RECEIPT
-PAYEMENTS
-Amount
-Receive
-d
-Rs.
-Np.
-Date
-Sub-voucher
-No./Cheque
-No.
-Particulars
-Amount
-Paid
-Rs. Np.
-Conva
-yance
-Rs.Np.
-Posta
-ge &
-Stam
-ps
-Misc
-Rs.  Np.
-Remarks
- Rs      Np.
-1\.Permanent  cash imprest
-2\. Conveyance
-3\. Purchase of stationary
-4\. Conveyance
-  15.20
-  25.80
-  20.70
-15\.20
-20\.70
-25\.80
-500\.00
-1\.4.95
-2\.4.95
-2\.4.95
-2\.4.95
-Vr.No.1
-Vr.No.2
-Vr.No.3
-Vr.No.4
-Total
-  61.70
-35\.90
-25\.80
-500\.00
-Cash in hand   c/o
-Total at the end of the day
-438\.30
-500\.00
-438\.30
-  61.00
-10\.4.95
-Bill No.10
-Balance b/d (cash in hand)
-Recoupemt of permanent
-cash imprest
-Cash in hand  c/o
-499\.30
-499\.30
-Total at the end of the day
-499\.30
-         0.70
-unrecouped
-amount
-Balance b/d (cash in hand)
-Conveyance
-Local purchase of gum
-bottles
-  16.25
-  18.05
-  16.25
-18\.05
-499\.30
-15\.4.95
-15\.4.95
-Vr.No.20
-Vr.No.25
-Total
-  34.30
-  16.25
-18\.05
-         0.70
-unrecouped
-amount
-  35.00
-534\.30
-15\.4.95
-Bill No.26
-Recoupment of Permanent
-Cash Imprest
-Cash in Hand
-Total at the end of the day
-500\.00
-534\.40
-*
-includes
-Rs.0.70
-on
-account of Bill
-No.10
-recouped
-vide Bill No.26
 
-CASH BOOK
+| Amount Received Rs. Np. | Date | Sub-voucher No./Cheque No. | Particulars | Amount Paid Rs. Np. | Conveyance Rs.Np. | Postage & Stamps | Misc Rs. Np. | Remarks Rs Np. |
+|---|---|---|---|---|---|---|---|---|
+| 500.00 | 1.4.95<br>2.4.95<br>2.4.95<br>2.4.95 | Vr.No.1<br>Vr.No.2<br>Vr.No.3<br>Vr.No.4 | 1.Permanent cash imprest<br>2. Conveyance<br>3. Purchase of stationary<br>4. Conveyance | <br>15.20<br>25.80<br>20.70 | <br>15.20<br><br>20.70 |  | <br><br>25.80<br> |  |
+|  |  |  | Total | 61.70 | 35.90 |  | 25.80 |  |
+|  |  |  | Cash in hand c/o | 438.30 |  |  |  |  |
+| 500.00 |  |  | Total at the end of the day | 500.00 |  |  |  |  |
+| 438.30<br>61.00 | 10.4.95 | Bill No.10 | Balance b/d (cash in hand)<br>Recoupemt of permanent cash imprest<br>Cash in hand c/o | <br><br>499.30 |  |  |  |  |
+| 499.30 |  |  | Total at the end of the day | 499.30 |  |  |  | 0.70 unrecouped amount |
+| 499.30 | 15.4.95<br>15.4.95 | Vr.No.20<br>Vr.No.25 | Balance b/d (cash in hand)<br>Conveyance<br>Local purchase of gum bottles | <br>16.25<br>18.05 | <br>16.25<br> |  | <br><br>18.05 | 0.70 unrecouped amount |
+|  |  |  | Total | 34.30 | 16.25 |  | 18.05 |  |
+| 35.00 | 15.4.95 | Bill No.26 | Recoupment of Permanent Cash Imprest |  |  |  |  | * includes Rs.0.70 on account of Bill No.10 recouped vide Bill No.26 |
+| 534.30 |  |  | Cash in Hand<br>Total at the end of the day | 500.00<br>534.40 |  |  |  |  |
+
+
+CASH BOOK (continued — Proforma B)
+
 OFFICE OF …………………………………
-   MONTH OF  ………………………….
-                                    RECEIPT                                                                                                                      PAYEMENTS
-Date
-No. of
-receipt
-where
-necess
-ary
-Particulars
-Pay
-&
-Allo
-wan
-ce
-In
-recou
-pmen
-t of
-adva
-nce
-Advan
-ce
-Payme
-nt
-Mi
-sce
-lla
-ne
-ou
-s
-Total
-Cl
-ass
-ifi
-cat
-ion
-Date
-No. of
-receipt
-where
-necessa
-ry
-Particulars
-Pay &
-Allowa
-nce
-Out of
-money
-permanent
-advance
-Out of
-money
-drawn in
-anticipatio
-n
-Misc
-ellan
-eous
-Total
-Class
-ificat
-ion
-Closing Balance
-   61.70
- 438.30
-  61.70
-438\.30
-Balance c/d
- 500.00
-499\.30
-500\.00
-499\.30
-2\.4.95
-10\.4.95
-Recd.P.A.O.
-Balance b/d
-Rect.P.A.O.
-61\.00
-500\.00
-438\.30
-500\.00
-438\.30
-  61.00
-499\.30
-2\.4.95
-2,3&4
-Diference of
-0\.70 is
-On account
-Of Perma
-nent
-Advance
-Closing Balance
-b/d
-  34.30
-500\.00
-  34.30
-500\.00
-15\.4.95
-20 & 25
-534\.30
-534\.30
+
+MONTH OF …………………………. 
+
+| Date | No. of receipt where necessary | Particulars | Pay & allowances | In recoupment of permanent advance | Advance payment | Miscellaneous | Total | Classification |
+|---|---|---|---|---|---|---|---|---|
+| 2.4.95 | 1 | Recd.P.A.O. |  |  | 500.00 |  | 500.00 |  |
+| 10.4.95 | 10 | Rect.P.A.O. |  | 61.00 |  |  | 61.00 |  |
+
+**PAYEMENTS**
+
+| Date | No of receipt where necessary | Particulars | Pay & Allowance | Out of money permanent advance | Out of money drawn in anticipation | Miscellaneous | Total | Classification |
+|---|---|---|---|---|---|---|---|---|
+|  |  | Closing Balance | 61.70 | 438.30 |  |  | 500.00 |  |
+|  |  | Balance c/d | 500.00 |  |  |  | 499.30 |  |
+| 2.4.95 | 2,3&4 | Difference of 0.70 is On account Of Permanent Advance | 0.70 |  |  |  |  |  |
+| 15.4.95 | 20 & 25 | Closing Balance b/d | 34.30 | 500.00 |  |  | 534.30 |  |
 
 
 ## Appendix 3A
@@ -6575,53 +5332,10 @@ Date:
 ### FORM – II
 
 ( See paragraph 9(f) of Appendix 3A)
-Vehicle
-No.
-Particulars
-of Vehicle
-Valuation of
-vehicle by
-Chief
-Engineer,
-Transport
-Department
-(SNT
-Division)
-Name &
-Full
-Address
-of
-Purchaser
-Highest
-bid
-accepted
-Highest
-bid
-rejected
-Earnest
-Money
-realized
-Date on
-which
-the
-complet
-e
-amount
-is
-realized
-&
-credited
-into
-bank
-Whether the
-vehicle(s) was
-actually
-handed over
-on the spot. If
-not the actual
-date of
-handing over
-of the vehicle
+
+| Vehicle No. | Particulars of Vehicle | Valuation of vehicle by Chief Engineer, Transport Department (SNT Division) | Name & Full Address of Purchaser | Highest bid accepted | Highest bid rejected | Earnest Money realized | Date on which the complete amount is realized & credited into bank | Whether the vehicle(s) was actually handed over on the spot. If not, the actual date of handing over of the vehicle |
+|---|---|---|---|---|---|---|---|---|
+
 Signature:
 Designation:
 Date:
@@ -6689,12 +5403,15 @@ account pertaining to the reciept has risen.
              In  order to avoid such mistakes, the  following  procedures  will be adopted
 by the department as well as State Bank of Sikkim  for amounts exceeding
 Rs.10,000/- with immediate effect.
+
 (1)  All   Cash/Cheques/Drafts  shall  be  deposited   by   the   departments
 into  the  State  Bank  of  Sikkim  in   the  prescribed   challan   form
 attached  with   this   Office  Memorandum in triplicate.
+
 (2) The  departments  and  State  Bank  of  Sikkim  shall  keep  sufficient
 copies  of  this  challan  to  be  supplied  to  intending depositers free of
 charge.
+
 (3) All the three copies of the challan shall be  filled up  in  ink/or  type
 written showing distinctly the  name  of  the  payee,  nature of payments.
 The department, proper  account  classification  of the remittance duly
@@ -7005,47 +5722,22 @@ order, financial year wise and it should be noted on each indent.
 ### FORM – III
 
 (See Rule 133(2)(iii)
-REGISTER OF LIBRARY BOOKS
-Date
-Author
-Year of
-Publicati
-on
-Pages
-Book
-No.
-Cost
-Bill
-No. &
-Date
-Withdrawn
-date
-Remarks
+
+| Date | Author | Year of Publication | Pages | Book No. | Cost | Bill No. & Date | Withdrawn date | Remarks |
+|---|---|---|---|---|---|---|---|---|
 
 
 ### FORM – IV
 
 (See Rule 133(2)(iv)
-REGISTER OF ASSETS OF HISTORICAL/ARTICTIC VALUE
-Name of Asset __________________________
-Date of
-acquisition
-Source of
-acquisition
-Cost price,
-if any
-Particulars of the asset
-of historical/artistic
-value
-Particulars of
-the custodian of
-the asset
-Location of
-the asset
-Remarks
+
+| Name of Asset | Date of acquisition | Source of acquisition | Cost price, if any | Particulars of the asset of historical/artistic value | Particulars of the custodian of the asset | Location of the asset | Remarks |
+|---|---|---|---|---|---|---|---|
+
 NOTE 1: The custodian shall take appropriate measures for preservation of the assets.
 NOTE 2: The present value of the asset should be ascertained by obtaining appropriate valuation from an expert agency and the same is
 indicated in Column 3, every five years.
+
 
 
 ### FORM – I
@@ -7066,39 +5758,10 @@ Name and description of the Fixed Assets _____________________________
 ### FORM – V
 
 (See Rule 138(2)
-SALE ACCOUNT
-Item No.
-Particulars
-of Stores
-Quality/
-Weight
-Name & Full
-address of
-purchaser
-Highest bid
-rejected
-Earnest
-money
-realized
-on the
-spot
-Date on
-which the
-complete
-amount
-realized &
-BR/Challan
-No., Date &
-Amount
-Whether the
-articles were
-actually handed
-over on the spot. If
-not, the actual date
-of handing over of
-the articles with
-quantities
-Remarks
+
+| Item No. | Particulars of Stores | Quality/Weight | Name & Full address of purchaser | Highest bid rejected | Earnest money realized on the spot | Date on which the complete amount realized & BR/Challan No., Date & Amount | Whether the articles were actually handed over on the spot. If not, the actual date of handing over of the articles with quantities | Remarks |
+|---|---|---|---|---|---|---|---|---|
+
 Signature ________________________
 Designation ______________________
 Date ____________________

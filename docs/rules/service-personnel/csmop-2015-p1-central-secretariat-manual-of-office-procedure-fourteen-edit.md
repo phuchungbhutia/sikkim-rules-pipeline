@@ -529,8 +529,10 @@ of Financial Powers Rules, to  write off
 irrecoverable loss of Rs.5000 (Rupees 
 Five Thousand only) being the value of 
 the following articles belonging to this 
-department. 
-(1)   X X X X X 
+department.
+
+(1)   X X X X X
+
 (2)   X X X X X 
  (A.B.C.) 
 Under Secretary to the Govt. of India 
@@ -538,7 +540,7 @@ Tele.No/e-mail
 Copy  forwarded to: 
 1. The A.G.C.R., New Delhi. 
 2. Internal Finance  Section 
-3. Cash Section  
+3. Cash Section
 
 (vii) 
 Notification -  

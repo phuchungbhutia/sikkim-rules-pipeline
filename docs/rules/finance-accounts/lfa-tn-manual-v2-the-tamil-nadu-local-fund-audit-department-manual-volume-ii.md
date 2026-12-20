@@ -3330,6 +3330,7 @@ a) Under Section 90 of the Tamil Nadu District Municipalities Act remission of t
 The following checks are to be exercised in the case of the grant of remissions;-
 
 (1) If the date of inclusion of an area falls within the last two months of the half year no property tax is leviable for that half year. If the date falls in the first 4 months of the half year, a remission of the tax not exceeding half of the tax for that half year proportionate to the number of days in that half year preceding the date of inclusion is granted.
+
 (2) As regards exclusion of an area in the Municipality if the date of exclusion falls within the first two months of the half year the remission of the whole of the tax of the half year is permissible. If such date falls within the last four months of the half year the remission granted is proportionate to the number of days in that half year succeeding the date of exclusion subject to a maximum of half of the property tax payable for the half year. A remission is to be granted only if an application for such remission has been made to the Executive Authority within three months from the date of exclusion of the area.
 
 b) **Remission on Account of Demolition or Destruction of Building:** - Remission in the half yearly tax of any building is permissible under section 89 (2) of the Tamil Nadu District Municipalities Act 1920 if the building is demolished or destroyed during the course of the half year subject to the giving of a notice by the owner to the effect.
@@ -3498,10 +3499,15 @@ The following checks are to be exercised in the money value form stock register.
 **IN CONCURRENT AUDIT**
 
 (1) The correctness of collection shall be ensured in audit daily.
+
 (2) Separate register shall be maintained in the audit section to watch the correctness of receipt books.
+
 (3) Any omission in receipt number shall be brought to the notice of the commissioner immediately.
+
 (4) The cancelled receipts and its approval by the manager shall be produced to audit for verification.
+
 (5) The cancellation of receipts shall not be in a routine procedure. If it is a routine manner it shall be taken into the commissioner's notice.
+
 (6) Separate register shall be maintained in computer collection center/municipal treasury for this purpose.
 
 **GENERAL:**
@@ -4319,11 +4325,17 @@ Rubbish and night soil, etc., are collected and transported to Compost yard. In 
 **Registers.** - The following registers are maintained for proper accounting of compost.-
 
 (1) Deposit register
+
 (2) Stock register
+
 (3) Sales register
+
 (4) Results of analysis
+
 (5) Measurements of Trenches
+
 (6) Instruction Registers and
+
 (7) Stock Register of permit Books
 
 **Depot Register.** - This register is intended to record the quantities of raw materials collected daily for compost manufacture. This will also provide information as to how the total daily collection of raw compost is utilized.
@@ -4714,7 +4726,9 @@ The expenditure incurred towards the cost of milk and bread supplied to ante-nat
 (10) Expenditure on the following items should be excluded for purpose of claiming ¼ th grant.
 
 (1) Repairs to M C.W centre buildings
+
 (2) Cost of Blood-Pressure equipment, stethoscope, spirit lamps and pillow.
+
 (3) Advertisement charges for calling tenders for the supply of furniture to M & C.W centres.
 
 11. Government Letter No.9858/AC2/76-21 dated 9th May 1978 of the Deputy Secretary, Health Department addressed to the D.M.A Madras, Expenditure on the payment of uniform allowance may be included for purpose of claiming grant (Vide, Head Office K.Dis. EE/100365/88, dated 16th December 1988.)
@@ -4782,6 +4796,7 @@ Fines realized by the courts under the provisions of various acts are apportione
 b) Contribution from government under section 10 of the Tamil Nadu Motor Vehicles Taxation Act, 1931, municipal council receives a share of the proceeds of the tax collected under the Tamil Nadu Motor Vehicles Taxation act 1931, representing..
 
 (1) A sum equivalent to the average annual income derived by a municipal council during the three years ending on the 31st day of march immediately preceding the commencement of the Tamil Nadu Traffic Control Act, 1938, from fees on licenses granted to motor vehicles under section 174-A of the District Municipalities Act, 1920; and
+
 (2) A sum equivalent to the average income derived by a municipal council during the last three years ending on the 31st day of march 1931 from tolls or vehicle tax on motor vehicles.
 
 A. The amount due to each municipal council under each of the above heads has been fixed by government. It should be seen in audit that the amount due has been noted in the miscellaneous demand register to watch recovery.
@@ -5196,7 +5211,9 @@ Bill Collectors with S.S.L.C. failed qualification and who have put in 20 years 
 The following clarifications are issued in the scales of pay mentioned for the bill collectors working in Municipalities and Municipal Township committees.
 
 (1) Bill Collectors who have entered service prior to 1-10-1984 with educational qualification S.S.L.C. Passed or not, whether directly appointed to that post or promoted, their pay may be fixed in the scale of pay Rs.975-1660.
+
 (2) In the case of Bill collectors with S.S.L.C. passed educational qualification appointed or promoted as Bill Collectors on or after 1-10-1984, pay may fixed in the scale of Rs. 975_1660.
+
 (3) Scale of Pay of Revenue Assistant appointed prior to 1.10.84 10th standard passed/failed
 
 **Grade-I**
@@ -5362,8 +5379,11 @@ The action of sanction of increment and leave benefits to the holders of Health 
 The following items of work attended to by the CMA are delegated to the Municipal Commissioners.
 
 (1) Sanction of increments, declaration of probation, pay fixation and all other connected administrative matters of all Municipal staff.
+
 (2) Sanction of all advances including marriage advance, Educational advance etc., paid from Municipal funds to all staff.
+
 (3) Sanction of O.T. Allowance of water supply and other staff.
+
 (4) Sanction of Selection grade scales of pay to eligible persons as per rules in vogue.
 
 (Director of Municipal Administration Madras, Proceedings No.24372/89/Opl, dated 30th march 1989)
@@ -6046,7 +6066,9 @@ The above concession may be made subject to passing of suitable resolution by th
 Cash recoveries of Recurring Deposit installments should be curtailed. Only pay-bill recoveries should be effected. Cheque for the total amount of recoveries made every month should be issued in favour of the post office then and there along with the schedule of recoveries. Any delay in this regard should be avoided to prevent loss of interest to the depositors.
 
 (1) The work of collection and remittance of Recurring Deposits amount should be entrusted to the staff not lower than the cadre of cashier or Junior Assistant, but in any case it should not be entrusted to record-clerks. The work should not be entrusted to one particular clerk for more than one year.
+
 (2) Systematic verification of all Recurring Deposit pass Books of the depositors should be conducted every month by the Manager and the Accountant on alternate months.
+
 (3) The Recurring Deposit Pass Book should be shown to the depositors annually and their signature obtained in token of their acceptance of the balances at their credit.
 
 (Circular Roc.No. 5756/81/F2, dated 28th May 1981 of the Director of Municipal Administration Madras 1.)
@@ -6809,8 +6831,11 @@ Health Department, dated 7th June 1958.)
 (8) The following categories of municipal servants are also eligible for the supply of not more than 2 sets of uniform provided if they are borne or regular establishment and have put in a continuous service of one year:-
 
 (1) Office Assistants.
+
 (2) Gang Mazdoors.
+
 (3) Avenue Coolies.
+
 (4) Watchman, etc.
 
 (G.O.No.2737, R.D. and L.A Department, dated 29th December 1970.)
@@ -6919,6 +6944,7 @@ Similarly all the State-owned Corporation/Boards are exempted from payment of ea
 All the State Corporations and Statutory Boards should, however execute proper agreements incorporating among other things the following clauses.
 
 (1) Though the Public Sector undertaking is exempted from payment of Earnest money deposit, Security Deposit and tender fees, the undertaking should pay as penalty an amount equivalent to the amount fixed as Security deposit in the event of non-fulfillment or non-observance of any of the conditions stipulated in the contract.
+
 (2) In the event of any dispute arising out of the contract, the dispute should be sorted out at a meeting of the concerned Secretaries to Government. If they do not agree, the matter should be referred to the second secretary or the Chief Secretary for a final decision. (G.O.Ms.No.1344, Finance (CRCFC) Department, dated 27th September 1979.)
 
 In G.O.Ms.No.923, Industries Department, dated 29th August 1978 orders have been issued that the requirements of stores of all the local bodies should be purchased from the Tamil Nadu Khadi and Village Industries Board or from the Institutions assisted by the Board without calling for tenders. The Government also directed that for the articles which are not covered by the list furnished below and for cases where the Khadi and Village Industries Board or its assisted units are unable to supply, the local bodies shall place their orders with the following institutions in the priority mentioned below:-
@@ -6957,7 +6983,9 @@ The checks are to be exercised are:-
 (i) that the requirements of articles for a year such as stationary, furniture, oil, fodder are estimated before the commencement of the year and the Contract for the supply of articles is settled by the council or the contracts Committee as the case may be on the basis of the competitive tenders, when the cost of the estimated quantity exceeds the limit fixed by the Council with reference to the rules issued in G.O.No.2492, Local Administration, dated 11th September, 1941 and the following guide lines are followed in the matter of purchase of stationary articles by the Municipal Councils.
 
 (1) There should be budget provision for purchase of articles of stationary.
+
 (2) Yardstick for the quantity of various articles of stationary to be purchased every year should be prescribed by the Regional Director of Municipal Administration with due regard to the volume of work in Municipality and the articles already in stock. It should not however, be based on past consumption.
+
 (3) Tenders should be restricted to reputed dealer including Co-operative Super-Markets as per a list settled by the Regional Director of Municipal Administration. Sales Tax and Income Tax clearance certificate should be insisted upon to ensure that spurious firms are not included in the list.
 (4)
 
@@ -7445,7 +7473,9 @@ Certificate regarding the reasonableness of rent by the Executive Engineer may b
 The following procedure should be followed for fixing the quantum of contribution to be collected by the Municipalities from the religious institutions (temples, etc.) for making special Sanitary arrangements in respect of Public Health safety and conveniences during notified festivals.
 
 (1) Before commencement of the festivals, the executive authority of the local body concerned and the Executive Officer of the temple or the religions institution should meet, discuss and arrive at a decision regarding the arrangements to be made for the notified festival and the details of the expenditure likely to be incurred before sending a report to the Director of Public Health and Preventive Medicine.
+
 (2) The temple authorities should pay 50 percent of the differences between the receipts and expenditure incurred by the Municipality for providing sanitary arrangements during each notified festival.
+
 (3) If any religious institution considers that the above arrangement is not beneficial to it, it may have these festivals denotified subject to the condition that it should make its own arrangements for providing necessary sanitary facilities during these festivals.
 
 (G.O.Ms.No. 1912, R.D. and L.A Department, dated 5th December 1979.)
@@ -9058,15 +9088,21 @@ The scrutiny of estimates, invitation of tenders for execution of work are the s
 A close examination of the rates for the various items of work with reference to schedule of rates or data and their application to the works and utilization of the material with reference to data are essential. Some of the salient features are given below.
 
 (i) the following items are included in the contractors rates;
-   (1) Sheds for workmen and storing materials, scaffolding charges, carriages or conveyance for materials, temporary structure etc., these should be at contractors cost as they are included in the rates.
-   (2) Holes for water service, gas, electrical, sanitary fitting should be made by the contractor and after fitting the finishing should be done at contractor's cost. No deduction need be made in quantity for brick work for the openings (Clause 49 of M.D.S.S)
-   (3) No Extra payments are allowable for wooden bricks and plugs, wooden brick and plugs are to be supplied free of cost (Clause 22 of specification 31 of M.D.S.S)
-   (4) In the total quantity of brick work for walls, deduction on account of doors, windows, ventilators and similar items provided as may be verified from measurement of work should be made.
-   (5) No deduction need be made for small opening left in the masonry for ventilation or drainage purpose (Clause 23 of specification 31 of M.D.S.S)
+
+(1) Sheds for workmen and storing materials, scaffolding charges, carriages or conveyance for materials, temporary structure etc., these should be at contractors cost as they are included in the rates.
+
+(2) Holes for water service, gas, electrical, sanitary fitting should be made by the contractor and after fitting the finishing should be done at contractor's cost. No deduction need be made in quantity for brick work for the openings (Clause 49 of M.D.S.S)
+
+(3) No Extra payments are allowable for wooden bricks and plugs, wooden brick and plugs are to be supplied free of cost (Clause 22 of specification 31 of M.D.S.S)
+
+(4) In the total quantity of brick work for walls, deduction on account of doors, windows, ventilators and similar items provided as may be verified from measurement of work should be made.
+
+(5) No deduction need be made for small opening left in the masonry for ventilation or drainage purpose (Clause 23 of specification 31 of M.D.S.S)
 
 I. **Concrete Works**
 
 (1) Pre-measurement for grills should be measured and check –measured beforehand. It should be verified whether the grills provided are in accordance with the plans and the rates are as per estimate or tender.
+
 (2) Finishing the concrete, surface should be done when the concrete is green, using one part of cement and 2 parts sand and a real cement wash is to be given. No extra payment is allowed for finishing plastering on concrete works (Clause 15 of specification 30 M.D.S.S
 
 It should be verified whether the grills provided are in accordance with plans and the rates are as per estimates or tender.
@@ -13403,11 +13439,17 @@ vii. that the total under each head are made at the end of the month and tallied
 Note: The following Registers should be maintained in the form prescribed in G.O. Ms. No. 1688, Rural Development and Local Administration, dated 11th August 1972:-
 
 (1) Register of Wells
+
 (2) Register of repairs to panchayat equipments.
+
 (3) Register of Street lights
+
 (4) Register of Telephones.
+
 (5) Register of drains.
+
 (6) Register of Buildings exempted from levy of House tax.
+
 (7) Register of Casual leave.
 
 ### 62. Provident Fund Accounts: {#section-III-62}
@@ -13417,9 +13459,13 @@ According to the amendment to the Local Authorities Provident Fund Rules, 1970 m
 The Registers maintained are:-
 
 (1) Register of Subscribers and their Nominees
+
 (2) Cash Book
+
 (3) Provident Fund Ledger
+
 (4) Abstract of Provident Fund
+
 (5) Register of temporary advances and their recoveries
 
 ### 63. Compilation of Monthly and Annual Trial Balance: {#section-III-63}
@@ -17444,10 +17490,15 @@ In G.O.Ms.No.1300, RD and LA, dated 22nd may 1974 all panchayat union employees 
 The following registers are maintained in respect of provident fund transactions:
 
 (1) Cash book
+
 (2) T. Deposit pass book and cheque book
+
 (3) Abstract Register
+
 (4) Ledger
+
 (5) Register of temporary withdrawals.
+
 (6) Register of subscribers.
 
 The audit checks to be exercised in respect of the above registers in general are detailed below. The checks detailed in the Municipal chapter in respect of these registers should also be referred to.

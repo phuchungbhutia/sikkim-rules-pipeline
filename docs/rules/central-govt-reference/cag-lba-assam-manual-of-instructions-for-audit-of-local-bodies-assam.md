@@ -2674,7 +2674,11 @@ categories:
 (ii) National Family Benefit Scheme (NFBS)]
 (iii)National Maternity Benefit Scheme (NMBS)
 Out of the above schemes, the salient features and guidelines of two vital schemes
-namely, (1) National Rural Employment Guarantee Schemes (NREGS) and  (2) Indira
+namely,
+
+(1) National Rural Employment Guarantee Schemes (NREGS) and
+
+(2) Indira
 Awaas Yojana (IAY) and on the utilization of grants recommended by Twelfth Finance
 Commission (2005-10) and Thirteenth Finance Commission (2010-15) alongwith audit
 points are discussed in the succeeding paragraphs of this Chapter. In respect of other
@@ -4142,6 +4146,7 @@ and
 (vii)
 whether the said expenditure is in order.
 6.8.32 Inventory of houses:
+
 (1)
 With reference to para 5.9 of the Guidelines audit should verify that:
 (i)
@@ -4161,6 +4166,7 @@ the name of the village and Block in which the house (s) is/are located;
 occupation and category of beneficiaries and other relevant particulars etc., and
 (e)
 the said entries are in order
+
 (2)
 Audit may take the recourse to physical verification to confirm the facts recorded
 in the inventory.
@@ -7352,8 +7358,11 @@ Commissioners, CEO, Zilla Parishads).
 12.6.1 Amendment of schedule – I:
 Schedule - I of the National Rural Employment Guarantee Act 2005 was
 amended as follows:
-1. (1) It may be called the National Rural Employment Guarantee Act,
+1.
+
+(1) It may be called the National Rural Employment Guarantee Act,
 Schedule – I, Amendment order, 2007.
+
 (2)
 It shall come into force on the date of publication in the official Gazette.
 
@@ -7380,8 +7389,11 @@ In exercise of the powers conferred by sub-section (1) of Section 29 of the
 National Rural Employment Guarantee Act, 2005 (42 of 2005) and being satisfied that
 it is necessary and expedient to amend schedule-II of the Act, the central Government
 hereby makes the following amendments to Schedule-II of the Act, namely:-
-1 (1) It may be called the National Rural Employment Guarantee Act, Schedule-
+1
+
+(1) It may be called the National Rural Employment Guarantee Act, Schedule-
 II Amendment Order, 2007.
+
 (2) It shall come into force on the date of publication in the official Gazette.
 2. In Schedule II to the National Rural Employment Guarantee Act, 2005, for
 paragraph 13 the following paragraph shall be substituted namely:-

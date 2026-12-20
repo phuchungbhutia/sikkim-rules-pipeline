@@ -945,7 +945,15 @@ Ministries/Departments prepare proposals for “New” construction projects to 
 
 (3) Provisions for posts lying vacant, deputation, etc should be considered for making realistic demand provision in the Budget Estimates.
 
-(4) The demand under “Establishment” is shown in all cases under Sub-heads (1) Salary, which includes (a) Salary of Officers, (b) Salary of Staff (2) Allowances (Other than Travelling allowances) (3) Wages (4) Travelling Allowances.
+(4) The demand under “Establishment” is shown in all cases under Sub-heads
+
+(1) Salary, which includes (a) Salary of Officers, (b) Salary of Staff
+
+(2) Allowances (Other than Travelling allowances)
+
+(3) Wages
+
+(4) Travelling Allowances.
 
 ### 2.18 Revenue Estimates {#para-2-18}
 

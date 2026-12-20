@@ -8,10 +8,11 @@ Fixes (safe, conservative, body only - never the YAML frontmatter):
   * TOC page numbers: dot-leader lines ending in a page number or range lose
     both the leader and the page number ("SECTION 1 : ... ....... 1-5").
   * Inline enumerations: runs of >= 3 consecutive Roman ((i),(ii),(iii)...) or
-    letter ((a),(b),(c)... starting at a) markers each followed by a
-    capitalised sentence are split onto their own lines. Citations such as
-    "section 5(i)" or "clauses (i) and (ii)" are left untouched, and nested
-    markers inside a parent item stay inline.
+    letter ((a),(b),(c)... starting at a) markers, and runs of >= 2 consecutive
+    numbered ((1),(2)... starting at 1) markers, each followed by a capitalised
+    sentence are split onto their own lines. Citations such as
+    "section 5(i)", "sub-rule (8) of rule 84" or "clauses (i) and (ii)" are left
+    untouched, and nested Roman/letter markers inside a parent item stay inline.
   * Inline notes: "Note 1 :-", "Note 2 :" occurring mid-paragraph are split
     into separate blocks.
 
@@ -32,6 +33,7 @@ from pathlib import Path
 ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"]
 ROMAN_RE = re.compile(r"(?<![\w.])\((i|ii|iii|iv|v|vi|vii|viii|ix|x|xi|xii)\)\s+(?=[A-Z(‘“\"])")
 LETTER_RE = re.compile(r"(?<![\w.])\(([a-h])\)\s+(?=[A-Z(‘“\"])")
+NUMBERED_RE = re.compile(r"(?<![\w.])\((\d{1,2})\)\s+(?=[A-Z])")
 TOC_TAIL = re.compile(r"\d{1,4}(?:\s*[-–]\s*\d{1,4})?\s*$")
 TOC_LEADER = re.compile(r"(?:\.{4,}|…{2,}|(?:\.\s){5,})\s*$")
 
@@ -80,18 +82,23 @@ def longest_consecutive(values: list[int]) -> list[int]:
 
 
 def split_runs(par: str) -> list[str]:
-    """Split one paragraph at consecutive marker runs (Roman, then letters)."""
+    """Split one paragraph at consecutive marker runs (Roman, letters, numbers)."""
     out = [par]
-    for regex, index in ((ROMAN_RE, ROMAN), (LETTER_RE, [chr(c) for c in range(ord("a"), ord("i"))])):
+    passes = (
+        (ROMAN_RE, ROMAN, 3, None),
+        (LETTER_RE, [chr(c) for c in range(ord("a"), ord("i"))], 3, 0),
+        (NUMBERED_RE, [str(i) for i in range(1, 100)], 2, 0),
+    )
+    for regex, index, min_run, req_start in passes:
         new_out = []
         for piece in out:
             matches = list(regex.finditer(piece))
-            if len(matches) < 3:
+            if len(matches) < min_run:
                 new_out.append(piece)
                 continue
             vals = [index.index(m.group(1)) for m in matches]
             run = longest_consecutive(vals)
-            if len(run) < 3 or (regex is LETTER_RE and vals[run[0]] != 0):
+            if len(run) < min_run or (req_start is not None and vals[run[0]] != req_start):
                 new_out.append(piece)
                 continue
             cuts = [matches[i].start() for i in run]

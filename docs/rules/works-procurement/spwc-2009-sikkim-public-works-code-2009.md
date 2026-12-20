@@ -1434,7 +1434,9 @@ and the expenditure incurred is within the sanctioned estimate. In cases where t
 
 Expenditure on construction or maintenance of a work is broadly divided into two classes viz:
 
-(1) Cash and (2) Stock Charges In addition to the main charge, there are other charges affecting the cost of the works
+(1) Cash and
+
+(2) Stock Charges In addition to the main charge, there are other charges affecting the cost of the works
 
 e.g. charges for supplies made or service rendered by other Divisions. To account for all these transactions affecting the cost of the work, separate accounts are maintained in the Sub- Divisional /Circle Officer for recording (i) the cost of individual works and (ii) the transactions of individual Contractors / suppliers and the Divisional Engineer. These are known as Works Accounts.
 

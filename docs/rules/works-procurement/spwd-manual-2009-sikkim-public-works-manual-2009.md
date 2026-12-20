@@ -3009,9 +3009,13 @@ duplicate and all copies of an agreement should be properly sealed.
 
 For weeding out old agreements, a Committee consisting of the following shall be
 constituted by the Chief Engineer.
+
 (1)  Superintending Engineer.
+
 (2)  Pay and Accounts Officer.
+
 (3)  Divisional Engineer of the concerned Division.
+
 (4)  Accounts Officer of the Circle.
 
 ### Rule 16.18 {#rule-16-18}
@@ -3430,14 +3434,18 @@ such explanations and take remedial measures.
 ### Rule 19.16 {#rule-19-16}
 
 In order to have an effective control, the following drill should be observed:
+
 (1)  The cement godown should be properly and effectively double locked, keys of one
 of the locks remaining with the Department and that of the other with the contractors.
+
 (2) The pages of Site Account Register should be machined numbered and each page
 initialed by the Divisional Engineer. The cement godown and register should be
 checked by the Assistant Engineer/Divisional Engineer on visit to work site at
 prescribed frequency.
+
 (3) In case of large concentrated projects like bridges etc., the Divisional Engineer
 should check the cement register at least fortnightly.
+
 (4) For additional safe guard the following instructions should be followed:
 
 (a) For all works costing more than Rs. 10(Ten) lakhs and using cement, the contractors shall distinctly display a board at work site on the cement store
@@ -6705,9 +6713,12 @@ Be it enacted by the Legislature of Sikkim in the Fifty-ninth Year of the Republ
 of Indian as follows:-
 Short title, extent and commencement
 1.
+
 (1) This Act may be called The Sikkim District Based Entrepreneurs and
 Professional Incentive, Development and Promotional Act, 2008,
+
 (2) It extends to the whole of Sikkim.
+
 (3) It shall come into force on such date as the State Government may by
 notification in the Official Gazette appoint.
 Definition
@@ -6766,9 +6777,12 @@ Subject, the Governor of Sikkim is hereby pleased to make the following rules
 regarding Enlistments, Up-Gradation, Re-validation of enlistments of contractors, for
 execution of Civil Engineering works in the State of Sikkim, namely:-
 1. Short title, extent and commencement.
+
 (1)   These rules shall be called the Sikkim Government Enlistment of Contractors
 (Civil)   Rules 2009.
+
 (2) They shall extend to the whole of Sikkim.
+
 (3) They shall come into force on the date of publication of their in the Official
 Gazette.
 2. Definitions
